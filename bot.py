@@ -1,0 +1,140 @@
+"""eBay Schnaeppchen Bot: sucht ueber die offizielle eBay Browse API und schickt Treffer per Telegram."""
+import base64, html, json, os, re, sys, time
+from datetime import datetime, timedelta, timezone
+from zoneinfo import ZoneInfo
+import requests
+from products import PRODUCTS, NOISE
+
+BERLIN = ZoneInfo("Europe/Berlin")
+API = "https://api.ebay.com/buy/browse/v1/item_summary/search"
+SEEN_FILE = "seen.json"
+AUCTION_HOURS = 3  # Auktionen melden, die in den naechsten 3 Stunden enden
+COND_NAMES = {"1000": "Neu mit Etikett", "1500": "Neu ohne Etikett", "1750": "Neu mit Fehlern", "3000": "Gebraucht"}
+
+
+def ebay_token():
+    cid, sec = os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"]
+    r = requests.post("https://api.ebay.com/identity/v1/oauth2/token",
+                      headers={"Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode(),
+                               "Content-Type": "application/x-www-form-urlencoded"},
+                      data={"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=30)
+    r.raise_for_status()
+    return r.json()["access_token"]
+
+
+def search(token, p, mode, private=True):
+    max_total = p["median"] / 2
+    f = [f"buyingOptions:{{{'AUCTION' if mode == 'auction' else 'FIXED_PRICE'}}}",
+         f"price:[..{max_total:.2f}]", "priceCurrency:EUR", "itemLocationCountry:DE",
+         "conditionIds:{" + "|".join(str(c) for c in p["conditions"]) + "}"]
+    if private:
+        f.append("sellerAccountTypes:{INDIVIDUAL}")
+    params = {"q": p["q"], "filter": ",".join(f), "limit": "50",
+              "sort": "endingSoonest" if mode == "auction" else "newlyListed"}
+    r = requests.get(API, params=params, timeout=30,
+                     headers={"Authorization": f"Bearer {token}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_DE",
+                              "Accept-Language": "de-DE"})
+    if r.status_code == 400 and private:  # falls der Privat Filter in DE nicht geht
+        return search(token, p, mode, private=False)
+    r.raise_for_status()
+    return r.json().get("itemSummaries", [])
+
+
+def shipping(it):
+    opts = it.get("shippingOptions") or []
+    vals = [float(o["shippingCost"]["value"]) for o in opts if o.get("shippingCost")]
+    return min(vals) if vals else None
+
+
+def candidates(p, items, mode, now):
+    out = []
+    for it in items:
+        t = it.get("title", "")
+        tl = t.lower()
+        if not re.search(p["must"], tl) or re.search(p["exclude"], tl) or re.search(NOISE, tl):
+            continue
+        src = it.get("currentBidPrice") if mode == "auction" and it.get("currentBidPrice") else it.get("price")
+        if not src:
+            continue
+        price = float(src["value"])
+        ship = shipping(it)
+        total = price + (ship if ship is not None else 5.0)
+        if total > p["median"] / 2:
+            continue
+        end = None
+        if mode == "auction":
+            if not it.get("itemEndDate"):
+                continue
+            end = datetime.fromisoformat(it["itemEndDate"].replace("Z", "+00:00"))
+            if not (now < end <= now + timedelta(hours=AUCTION_HOURS)):
+                continue
+        out.append(dict(id=it["itemId"], title=t, price=price, ship=ship, total=total, end=end,
+                        bids=it.get("bidCount", 0), cond=COND_NAMES.get(str(it.get("conditionId")), it.get("condition", "?")),
+                        url=it.get("itemWebUrl", ""), p=p, mode=mode))
+    return out
+
+
+def eur(x):
+    return f"{x:.2f} €".replace(".", ",")
+
+
+def message(c):
+    p = c["p"]
+    ship = eur(c["ship"]) if c["ship"] is not None else "Versand ?"
+    lines = []
+    if c["mode"] == "auction":
+        max_bid = p["median"] / 2 - (c["ship"] if c["ship"] is not None else 5.0)
+        lines.append(f"🔨 <b>Auktion</b> | {p['name']}")
+        lines.append(f"Aktuell {eur(c['price'])} + {ship} Versand ({c['bids']} Gebote)")
+        lines.append(f"Endet um {c['end'].astimezone(BERLIN):%H:%M} Uhr")
+        lines.append(f"Dein Höchstgebot: <b>{eur(max(max_bid, 0))}</b>")
+    else:
+        lines.append(f"🛒 <b>Sofortkauf</b> | {p['name']}")
+        lines.append(f"{eur(c['price'])} + {ship} Versand = <b>{eur(c['total'])}</b>")
+    lines.append(f"Verkauf realistisch: {p['median']} € (Median, {p['n']} Verkäufe in 30 Tagen)")
+    lines.append(f"Zustand laut Angebot: {c['cond']}")
+    lines.append(f"<i>{html.escape(c['title'])}</i>")
+    lines.append("Vor dem Kauf prüfen: Beschreibung, Größe, Herren oder Damen, kein Defekt.")
+    lines.append(c["url"])
+    return "\n".join(lines)
+
+
+def telegram(text):
+    r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendMessage",
+                      data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": text, "parse_mode": "HTML"}, timeout=30)
+    if not r.ok:
+        print("Telegram Fehler:", r.text)
+
+
+def main():
+    now = datetime.now(timezone.utc)
+    seen = json.load(open(SEEN_FILE)) if os.path.exists(SEEN_FILE) else {}
+    cutoff = (now - timedelta(days=21)).isoformat()
+    seen = {k: v for k, v in seen.items() if v > cutoff}
+    token = ebay_token()
+    found = []
+    for p in PRODUCTS:
+        for mode in ("auction", "bin"):
+            try:
+                items = search(token, p, mode)
+            except Exception as e:
+                print(f"Fehler bei {p['name']} {mode}: {e}")
+                continue
+            found += [c for c in candidates(p, items, mode, now) if c["id"] not in seen]
+            time.sleep(0.5)
+    found.sort(key=lambda c: c["total"] / c["p"]["median"])
+    for c in found[:10]:
+        telegram(message(c))
+        seen[c["id"]] = now.isoformat()
+        time.sleep(1)
+    json.dump(seen, open(SEEN_FILE, "w"), indent=0)
+    print(f"{len(found)} neue Treffer, {min(len(found), 10)} gemeldet.")
+
+
+if __name__ == "__main__":
+    if len(sys.argv) > 1 and sys.argv[1] == "test":
+        telegram("✅ Dein eBay Schnäppchen Bot ist verbunden.")
+    elif not os.environ.get("EBAY_CLIENT_ID") or not os.environ.get("TELEGRAM_TOKEN"):
+        print("Schlüssel fehlen noch, Lauf übersprungen.")
+    else:
+        main()
