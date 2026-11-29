@@ -99,9 +99,25 @@ def message(c):
     return "\n".join(lines)
 
 
+def tg_token():
+    raw = os.environ.get("TELEGRAM_TOKEN", "")
+    m = re.search(r"\d{6,}:[A-Za-z0-9_-]{30,}", raw.replace("\n", "").replace(" ", ""))
+    return m.group(0) if m else raw.strip()
+
+
+def tg_check():
+    raw = os.environ.get("TELEGRAM_TOKEN", "")
+    tok = tg_token()
+    print(f"Token: {len(raw)} Zeichen eingetragen, Format {'ok' if re.fullmatch(r'\d{6,}:[A-Za-z0-9_-]{30,}', tok) else 'FALSCH'}")
+    r = requests.get(f"https://api.telegram.org/bot{tok}/getMe", timeout=30)
+    print("Telegram getMe:", "ok, Bot @" + r.json()["result"]["username"] if r.ok else r.text)
+    cid = os.environ.get("TELEGRAM_CHAT_ID", "").strip()
+    print(f"Chat ID: {len(cid)} Zeichen, {'nur Ziffern' if cid.lstrip('-').isdigit() else 'enthaelt andere Zeichen'}")
+
+
 def telegram(text):
-    r = requests.post(f"https://api.telegram.org/bot{os.environ['TELEGRAM_TOKEN']}/sendMessage",
-                      data={"chat_id": os.environ["TELEGRAM_CHAT_ID"], "text": text, "parse_mode": "HTML"}, timeout=30)
+    r = requests.post(f"https://api.telegram.org/bot{tg_token()}/sendMessage",
+                      data={"chat_id": re.sub(r"[^0-9-]", "", os.environ["TELEGRAM_CHAT_ID"]), "text": text, "parse_mode": "HTML"}, timeout=30)
     if not r.ok:
         print("Telegram Fehler:", r.text)
 
@@ -133,6 +149,7 @@ def main():
 
 if __name__ == "__main__":
     if len(sys.argv) > 1 and sys.argv[1] == "test":
+        tg_check()
         telegram("✅ Dein eBay Schnäppchen Bot ist verbunden.")
     elif not os.environ.get("EBAY_CLIENT_ID") or not os.environ.get("TELEGRAM_TOKEN"):
         print("Schlüssel fehlen noch, Lauf übersprungen.")
