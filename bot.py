@@ -40,6 +40,31 @@ def search(token, p, mode, private=True):
     return r.json().get("itemSummaries", [])
 
 
+BAD = re.compile(r"defekt|ersatzteil|bastler|funktioniert nicht|ohne funktion|nicht getestet|ungetestet|kaputt|gebrochen|wasserschaden|display(bruch| gesprungen)|nur geh(ä|ae)use|akku (ist )?(tot|defekt|kaputt)|als teile|for parts")
+
+
+def details_ok(token, c):
+    """Liest Beschreibung und Zustandsbeschreibung des Angebots und wirft Defekte raus."""
+    try:
+        r = requests.get(f"https://api.ebay.com/buy/browse/v1/item/{c['id']}", timeout=30,
+                         headers={"Authorization": f"Bearer {token}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_DE",
+                                  "Accept-Language": "de-DE"})
+        if not r.ok:
+            return True
+        d = r.json()
+        text = " ".join([d.get("conditionDescription", "") or "", re.sub(r"<[^>]+>", " ", d.get("description", "") or ""),
+                         d.get("shortDescription", "") or ""]).lower()
+        hit = BAD.search(text)
+        if hit:
+            print(f"Raus wegen '{hit.group(0)}': {c['title']}")
+            return False
+        c["cond_text"] = (d.get("conditionDescription") or "").strip()[:150]
+        return True
+    except Exception as e:
+        print("Detail Fehler:", e)
+        return True
+
+
 def shipping(it):
     opts = it.get("shippingOptions") or []
     vals = [float(o["shippingCost"]["value"]) for o in opts if o.get("shippingCost")]
@@ -93,8 +118,10 @@ def message(c):
         lines.append(f"{eur(c['price'])} + {ship} Versand = <b>{eur(c['total'])}</b>")
     lines.append(f"Verkauf realistisch: {p['median']} € (Median, {p['n']} Verkäufe in 30 Tagen)")
     lines.append(f"Zustand laut Angebot: {c['cond']}")
+    if c.get("cond_text"):
+        lines.append(f"Zustandsbeschreibung: {html.escape(c['cond_text'])}")
     lines.append(f"<i>{html.escape(c['title'])}</i>")
-    lines.append("Vor dem Kauf prüfen: Beschreibung, Größe, Herren oder Damen, kein Defekt.")
+    lines.append("Beschreibung ist automatisch auf Defekte geprüft. Fotos, Größe und Herren oder Damen prüfst du selbst.")
     lines.append(c["url"])
     return "\n".join(lines)
 
@@ -139,6 +166,7 @@ def main():
             found += [c for c in candidates(p, items, mode, now) if c["id"] not in seen]
             time.sleep(0.5)
     found.sort(key=lambda c: c["total"] / c["p"]["median"])
+    found = [c for c in found[:25] if details_ok(token, c)]
     for c in found[:10]:
         telegram(message(c))
         seen[c["id"]] = now.isoformat()
