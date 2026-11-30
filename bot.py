@@ -149,11 +149,80 @@ def telegram(text):
         print("Telegram Fehler:", r.text)
 
 
+WATCH_FILE = "watch.json"
+REMIND_MIN = [60, 30, 10, 5]   # Erinnerungen so viele Minuten vor Auktionsende
+LOOKAHEAD = 35                 # nur auf Erinnerungen warten, die in den naechsten 35 Minuten faellig sind
+
+
+def load(path):
+    return json.load(open(path)) if os.path.exists(path) else {}
+
+
+def live_price(token, item_id):
+    r = requests.get(f"https://api.ebay.com/buy/browse/v1/item/{item_id}", timeout=30,
+                     headers={"Authorization": f"Bearer {token}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_DE"})
+    if not r.ok:
+        return None, None
+    d = r.json()
+    src = d.get("currentBidPrice") or d.get("price") or {}
+    return (float(src["value"]) if src.get("value") else None), d.get("bidCount")
+
+
+def reminders(token, watch):
+    """Schickt 60, 30, 10 und 5 Minuten vor Ende eine Erinnerung mit aktuellem Preis."""
+    start = datetime.now(timezone.utc)
+    while True:
+        now = datetime.now(timezone.utc)
+        due = []
+        for iid, w in list(watch.items()):
+            end = datetime.fromisoformat(w["end"])
+            if end < now - timedelta(minutes=5):
+                del watch[iid]
+                continue
+            for m in REMIND_MIN:
+                t = end - timedelta(minutes=m)
+                if m in w["sent"]:
+                    continue
+                if t < now - timedelta(minutes=3):
+                    w["sent"].append(m)  # verpasst, ueberspringen
+                elif t <= start + timedelta(minutes=LOOKAHEAD):
+                    due.append((t, m, iid))
+        if not due:
+            return
+        t, m, iid = min(due)
+        wait = (t - datetime.now(timezone.utc)).total_seconds()
+        if wait > 0:
+            time.sleep(wait)
+        w = watch[iid]
+        price, bids = live_price(token, iid)
+        ship = w["ship"] if w["ship"] is not None else 5.0
+        max_bid = w["median"] / 2 - ship
+        lines = [f"⏰ <b>Noch {m} Minuten</b> | {w['name']}"]
+        if price is not None:
+            lines.append(f"Aktuell {eur(price)} + {eur(ship)} Versand ({bids} Gebote)")
+            if price > max_bid:
+                lines.append(f"❌ Schon über deinem Höchstgebot von {eur(max_bid)}. Lass es.")
+            else:
+                lines.append(f"✅ Dein Höchstgebot: <b>{eur(max_bid)}</b>")
+        else:
+            lines.append(f"Dein Höchstgebot: <b>{eur(max_bid)}</b>")
+        if m == 5:
+            lines.append("Tipp: Gib dein Höchstgebot in den letzten 10 bis 20 Sekunden ein. Nicht höher gehen.")
+        lines.append(f"Endet um {datetime.fromisoformat(w['end']).astimezone(BERLIN):%H:%M} Uhr")
+        lines.append(w["url"])
+        telegram("\n".join(lines))
+        w["sent"].append(m)
+        if price is not None and price > max_bid:
+            w["sent"] = list(REMIND_MIN)  # zu teuer, keine weiteren Erinnerungen
+        json.dump(watch, open(WATCH_FILE, "w"), indent=0)
+
+
 def main():
     now = datetime.now(timezone.utc)
-    seen = json.load(open(SEEN_FILE)) if os.path.exists(SEEN_FILE) else {}
+    seen = load(SEEN_FILE)
     cutoff = (now - timedelta(days=21)).isoformat()
     seen = {k: v for k, v in seen.items() if v > cutoff}
+    watch = load(WATCH_FILE)
     token = ebay_token()
     found = []
     for p in PRODUCTS:
@@ -170,9 +239,15 @@ def main():
     for c in found[:10]:
         telegram(message(c))
         seen[c["id"]] = now.isoformat()
+        if c["mode"] == "auction":
+            watch[c["id"]] = dict(end=c["end"].isoformat(), name=c["p"]["name"], url=c["url"],
+                                  median=c["p"]["median"], ship=c["ship"], sent=[])
         time.sleep(1)
     json.dump(seen, open(SEEN_FILE, "w"), indent=0)
-    print(f"{len(found)} neue Treffer, {min(len(found), 10)} gemeldet.")
+    json.dump(watch, open(WATCH_FILE, "w"), indent=0)
+    print(f"{len(found)} neue Treffer, {min(len(found), 10)} gemeldet, {len(watch)} Auktionen beobachtet.")
+    reminders(token, watch)
+    json.dump(watch, open(WATCH_FILE, "w"), indent=0)
 
 
 if __name__ == "__main__":
