@@ -49,26 +49,82 @@ def search(token, p, mode, private=True):
 BAD = re.compile(r"defekt|ersatzteil|bastler|funktioniert nicht|ohne funktion|nicht getestet|ungetestet|kaputt|gebrochen|wasserschaden|display(bruch| gesprungen)|nur geh(ä|ae)use|akku (ist )?(tot|defekt|kaputt)|als teile|for parts")
 
 
+# Woerter im Titel, die fast immer bedeuten: nicht das Produkt selbst, sondern Zubehoer oder Verpackung
+JUNK_TITLE = re.compile(
+    r"aufkleber|sticker|aufnäher|aufnaeher|patch|bügelbild|buegelbild|emblem|logo\s*schild|lederpatch|"
+    r"karton|schachtel|verpackung|leerkarton|nur\s*(die\s*|der\s*|das\s*)?(box|ovp|tüte|tuete)|leere?\s*(box|ovp)|\bbox\s*only|"
+    r"tüte|tuete|papiertüte|einkaufstüte|staubbeutel|dustbag|kleiderbügel|kleiderbuegel|"
+    r"etikett|hang\s*tag|label\b|schild\b|poster|katalog|prospekt|werbung|reklame|aufsteller|"
+    r"schlüsselanhänger|schluesselanhaenger|anhänger|pin\b|button\b|knöpfe|knoepfe|ersatzknopf|"
+    r"ladekabel|kabel|netzteil|adapter|dockingstation|\bdock\b|hülle|huelle|\bcase\b|cover\b|schutzfolie|displayfolie|panzerglas|"
+    r"kopfhörer|kopfhoerer|ohrhörer|earpods|fernbedienung|halterung|armband|clip\b|"
+    r"schnürsenkel|schnuersenkel|einlegesohle|sohlen|schuhcreme|pflegeset|imprägnier|"
+    r"anleitung|handbuch|manual|gutschein|miniatur|figur|deko\b|"
+    r"passend\s*für|passend\s*fuer|geeignet\s*für|kompatibel|compatible|\bfür\s*(apple|ipod|canon|ixus|levis|levi)|\bfor\s*(ipod|apple|canon)"
+)
+
+# "mit Ladekabel", "inkl. OVP", "neu mit Etikett" heisst: das Produkt PLUS Zubehoer. Das darf bleiben.
+BUNDLE = re.compile(
+    r"(mit|inkl\.?|inklusive|samt|plus|\+|&|und|incl\.?|with)\s+(\S+\s+){0,2}?"
+    r"(ladekabel|kabel|netzteil|ladegerät|ladegeraet|akku|adapter|hülle|huelle|case|tasche|ovp|box|karton|originalkarton|schachtel|verpackung|"
+    r"etikett|etiketten|label|anhänger|patch|badge|kopfhörer|earpods|dustbag|staubbeutel|tüte|tuete|kleiderbügel)"
+)
+
+
+def clean(t):
+    return BUNDLE.sub(" ", t.lower())
+
+
+# Kategorie Pfad bei eBay, der nie das echte Produkt ist
+BAD_CAT = re.compile(r"zubehör|zubehoer|ersatzteil|aufkleber|sticker|aufnäher|werbung|reklame|verpackung|sammeln|kabel|adapter|ladegerät|akkus|hüllen|schutzfolie|schnürsenkel|einlagen|pflege")
+
+# Saetze in der Beschreibung, die zeigen, dass nur ein Teil verkauft wird
+ONLY_PART = re.compile(
+    r"nur\s*(der|die|das|den)?\s*(original)?\s*(karton|box|verpackung|schachtel|kabel|ladekabel|aufkleber|sticker|patch|etikett|label|tüte|hülle)|"
+    r"leerkarton|leere\s*(box|schachtel|verpackung)|ohne\s*(inhalt|jacke|hose|jeans|ipod|kamera|gerät|geraet|schuhe)|"
+    r"(jacke|hose|jeans|ipod|kamera|gerät|schuhe)\s*(ist\s*)?nicht\s*(dabei|enthalten|inklusive)|"
+    r"es\s*handelt\s*sich\s*(nur|lediglich|ausschließlich|ausschliesslich)\s*um|"
+    r"(lediglich|ausschließlich|ausschliesslich)\s*(der|die|das)?\s*(karton|box|verpackung|kabel|aufkleber)"
+)
+
+
 def details_ok(token, c):
-    """Liest Beschreibung und Zustandsbeschreibung des Angebots und wirft Defekte raus."""
+    """Liest Titel, Kategorie, Beschreibung und Zustand des Angebots und wirft alles raus, was nicht das echte Produkt ist."""
     try:
         r = requests.get(f"https://api.ebay.com/buy/browse/v1/item/{c['id']}", timeout=30,
                          headers={"Authorization": f"Bearer {token}", "X-EBAY-C-MARKETPLACE-ID": "EBAY_DE",
                                   "Accept-Language": "de-DE"})
         if not r.ok:
-            return True
+            print(f"Raus, Details nicht lesbar ({r.status_code}): {c['title']}")
+            return False
         d = r.json()
-        text = " ".join([d.get("conditionDescription", "") or "", re.sub(r"<[^>]+>", " ", d.get("description", "") or ""),
-                         d.get("shortDescription", "") or ""]).lower()
-        hit = BAD.search(text)
+        p = c["p"]
+        path = (d.get("categoryPath") or "").lower()
+        leaf = path.split("|")[-1] if path else ""
+        below_root = "|".join(path.split("|")[1:])  # Hauptkategorie ignorieren (z. B. "... & Fotozubehör")
+        if BAD_CAT.search(leaf) or BAD_CAT.search(below_root):
+            print(f"Raus wegen Kategorie [{path}]: {c['title']}")
+            return False
+        if p.get("cats") and not re.search(p["cats"], path):
+            print(f"Raus, falsche Kategorie [{path}]: {c['title']}")
+            return False
+        title = (d.get("title") or c["title"]).lower()
+        if JUNK_TITLE.search(clean(title)) or not re.search(p["must"], title) or re.search(p["exclude"], clean(title)):
+            print(f"Raus wegen Titel: {c['title']}")
+            return False
+        desc = " ".join([d.get("conditionDescription", "") or "", re.sub(r"<[^>]+>", " ", d.get("description", "") or ""),
+                         d.get("shortDescription", "") or "", d.get("subtitle", "") or ""]).lower()
+        hit = BAD.search(desc) or ONLY_PART.search(desc)
         if hit:
-            print(f"Raus wegen '{hit.group(0)}': {c['title']}")
+            print(f"Raus wegen Beschreibung '{hit.group(0)}': {c['title']}")
             return False
         c["cond_text"] = (d.get("conditionDescription") or "").strip()[:150]
+        c["cat"] = path.split("|")[-1] if path else "?"
+        print(f"OK [{path}]: {c['title']}")
         return True
     except Exception as e:
-        print("Detail Fehler:", e)
-        return True
+        print(f"Raus, Detail Fehler {e}: {c['title']}")
+        return False
 
 
 def shipping(it):
@@ -82,7 +138,7 @@ def candidates(p, items, mode, now):
     for it in items:
         t = it.get("title", "")
         tl = t.lower()
-        if not re.search(p["must"], tl) or re.search(p["exclude"], tl) or re.search(NOISE, tl):
+        if not re.search(p["must"], tl) or re.search(p["exclude"], clean(tl)) or re.search(NOISE, tl) or JUNK_TITLE.search(clean(tl)):
             continue
         src = it.get("currentBidPrice") if mode == "auction" and it.get("currentBidPrice") else it.get("price")
         if not src:
@@ -91,6 +147,8 @@ def candidates(p, items, mode, now):
         ship = shipping(it)
         total = price + (ship if ship is not None else 5.0)
         if total > p["median"] / 2:
+            continue
+        if mode == "bin" and total < p["median"] / 6:  # viel zu billig fuer das echte Produkt: meist Zubehoer oder Fake
             continue
         end = None
         if mode == "auction":
@@ -123,11 +181,11 @@ def message(c):
         lines.append(f"🛒 <b>Sofortkauf</b> | {p['name']}")
         lines.append(f"{eur(c['price'])} + {ship} Versand = <b>{eur(c['total'])}</b>")
     lines.append(f"Verkauf realistisch: {p['median']} € (Median, {p['n']} Verkäufe in 30 Tagen)")
-    lines.append(f"Zustand laut Angebot: {c['cond']}")
+    lines.append(f"Zustand laut Angebot: {c['cond']} | Kategorie: {html.escape(c.get('cat', '?'))}")
     if c.get("cond_text"):
         lines.append(f"Zustandsbeschreibung: {html.escape(c['cond_text'])}")
     lines.append(f"<i>{html.escape(c['title'])}</i>")
-    lines.append("Beschreibung ist automatisch auf Defekte geprüft. Fotos, Größe und Herren oder Damen prüfst du selbst.")
+    lines.append("Titel, Kategorie und Beschreibung sind automatisch geprüft (keine Aufkleber, Kartons, Kabel, Defekte). Fotos prüfst du selbst.")
     lines.append(c["url"])
     return "\n".join(lines)
 
