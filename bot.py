@@ -75,6 +75,11 @@ def clean(t):
     return BUNDLE.sub(" ", t.lower())
 
 
+# Kindersachen: Kategorie Pfad oder Kindergroesse im Titel
+KIDS_CAT = re.compile(r"kinder|jungen|mädchen|maedchen|baby")
+KIDS_SIZE = re.compile(r"\b(gr\.?|größe|groesse|gr)\s*(50|56|62|68|74|80|86|92|98|104|110|116|122|128|134|140|146|152|158|164)\b|"
+                       r"\(\s*\d{1,2}\s*-\s*\d{1,2}\s*\)|\b\d{1,2}\s*(monate|jahre|months|years)\b|\b(1[0-8]|[1-9])\s*m\b|\bjunior\b")
+
 # Kategorie Pfad bei eBay, der nie das echte Produkt ist
 BAD_CAT = re.compile(r"zubehör|zubehoer|ersatzteil|aufkleber|sticker|aufnäher|werbung|reklame|verpackung|sammeln|kabel|adapter|ladegerät|akkus|hüllen|schutzfolie|schnürsenkel|einlagen|pflege")
 
@@ -104,6 +109,9 @@ def details_ok(token, c):
         below_root = "|".join(path.split("|")[1:])  # Hauptkategorie ignorieren (z. B. "... & Fotozubehör")
         if BAD_CAT.search(leaf) or BAD_CAT.search(below_root):
             print(f"Raus wegen Kategorie [{path}]: {c['title']}")
+            return False
+        if KIDS_CAT.search(path):
+            print(f"Raus, Kinder Kategorie [{path}]: {c['title']}")
             return False
         if p.get("cats") and not re.search(p["cats"], path):
             print(f"Raus, falsche Kategorie [{path}]: {c['title']}")
@@ -138,7 +146,8 @@ def candidates(p, items, mode, now):
     for it in items:
         t = it.get("title", "")
         tl = t.lower()
-        if not re.search(p["must"], tl) or re.search(p["exclude"], clean(tl)) or re.search(NOISE, tl) or JUNK_TITLE.search(clean(tl)):
+        if (not re.search(p["must"], tl) or re.search(p["exclude"], clean(tl)) or re.search(NOISE, tl)
+                or JUNK_TITLE.search(clean(tl)) or KIDS_SIZE.search(tl)):
             continue
         src = it.get("currentBidPrice") if mode == "auction" and it.get("currentBidPrice") else it.get("price")
         if not src:
