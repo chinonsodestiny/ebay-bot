@@ -1,1 +1,20 @@
-{}
+{
+"v1|840170175364|0": {
+"end": "2026-12-04T13:53:55+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/840170175364?_skw=adidas+samba+og&hash=itemc39e0b7b84:g:CgAAAeSwHohq7dmu",
+"limit": 30.0,
+"median": 60,
+"ship": 6.19,
+"sent": []
+},
+"v1|366847501731|0": {
+"end": "2026-12-04T14:11:27+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/366847501731?_skw=dr+martens+1460&hash=item5569d0a5a3:g:iJIAAeSwdEhrBZnk",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
+}
+}
