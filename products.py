@@ -71,6 +71,17 @@ dict(name="Stone Island Pullover", q="stone island pullover", median=70, n=70, c
 conditions=[1000, 1500, 3000], must=r"stone\s*island", exclude=r"damen|women|mütze|beanie|cap|patch|badge|aufnäher|button|jacke|weste|hose|shorts|t-shirt|tshirt|socken"),
 dict(name="Adidas Samba OG", q="adidas samba og", median=60, n=63, cats=CLOTHES,
 conditions=[1000, 1500, 3000], must=r"samba", exclude=r"socken|tasche|shirt|jacke|hose|trikot|pullover|hoodie|rose|platform|plateau|xlg"),
+# Kleine Markenteile (Stand 04.12.2026, Median 30 Tage, alle Zustaende, nur Einzelverkaeufe aus Deutschland)
+dict(name="Lacoste Pullover Herren", q="lacoste pullover herren", median=31, n=210, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"lacoste.*(pullover|strick|sweater|sweatshirt)|(pullover|strick|sweater|sweatshirt).*lacoste", exclude=r"damen|women|jacke|weste|kleid|set|paket|konvolut"),
+dict(name="Lacoste Jacke Herren", q="lacoste jacke herren", median=43, n=89, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"lacoste.*jacke|jacke.*lacoste", exclude=r"damen|women|weste|hose|set|paket|anzug"),
+dict(name="Ralph Lauren Strickpullover Herren", q="ralph lauren pullover herren", median=33, n=119, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(pullover|strick|sweater)|(pullover|strick|sweater).*(ralph|lauren)", exclude=r"damen|women|bear|bär|cable|zopf|half|quarter|1/4|zip|troyer|hoodie|kapuze|jacke|set|paket"),
+dict(name="Ralph Lauren Half Zip Herren", q="ralph lauren half zip herren", median=40, n=54, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(half|quarter|1/4|troyer|zip)|(half|quarter|1/4|troyer|zip).*(ralph|lauren)", exclude=r"damen|women|jacke|hoodie|kapuze|bear|bär|set|paket"),
+dict(name="Ralph Lauren Cable Knit Herren", q="ralph lauren cable knit herren", median=56, n=13, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(cable|zopf)|(cable|zopf).*(ralph|lauren)", exclude=r"damen|women|bear|bär|set|paket|mütze|schal"),
 # iPhones, Median 30 Tage, gebraucht, nur Einzelverkaeufe von Verkaeufern aus Deutschland, Stand 04.12.2026
 phone("iPhone 13 Pro 128GB", r"13\s*pro", r"(?!\s*max)", 128, 249, 107),
 phone("iPhone 14 128GB", "14", r"(?!\s*(pro|plus))", 128, 247, 107),
