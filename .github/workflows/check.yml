@@ -1,7 +1,10 @@
 name: Schnaeppchen Check
+# Ein Lauf dauert ca. 5,5 Stunden und prueft darin alle 30 Minuten (7 bis 22 Uhr deutscher Zeit).
+# Am Ende startet er sich selbst neu. Der Zeitplan unten ist nur Reserve, falls die Kette einmal abreisst
+# (GitHub laesst geplante Laeufe oft aus, deshalb diese Loesung).
 on:
   schedule:
-    - cron: "7,37 6-21 * * *"   # alle 30 Minuten (krumme Minuten, damit GitHub weniger Laeufe auslaesst), 7 bis 22 Uhr
+    - cron: "7 */6 * * *"
   workflow_dispatch:
     inputs:
       test:
@@ -10,18 +13,26 @@ on:
         default: false
 permissions:
   contents: write
+  actions: write
 concurrency: check
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 45
+    timeout-minutes: 355
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
       - run: pip install requests
-      - name: Bot starten
+      - name: Testnachricht
+        if: ${{ inputs.test == true }}
+        env:
+          TELEGRAM_TOKEN: ${{ secrets.DESTINYDEALZ_BOT }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python bot.py test
+      - name: Bot Schleife (alle 30 Minuten)
+        if: ${{ inputs.test != true }}
         env:
           EBAY_CLIENT_ID: ${{ secrets.EBAY_CLIENT_ID }}
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
@@ -29,10 +40,30 @@ jobs:
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           PYTHONUNBUFFERED: "1"
         run: |
-          if [ "${{ inputs.test }}" = "true" ]; then python bot.py test; else python bot.py; fi
-      - name: Gemeldete Angebote merken
-        run: |
           git config user.name "schnaeppchen-bot"
           git config user.email "bot@users.noreply.github.com"
-          git add seen.json watch.json
-          git diff --cached --quiet || (git commit -m "gemeldete Angebote" && git push)
+          start=$(date +%s)
+          end=$((start + 330*60))
+          slot=$start
+          while [ $(date +%s) -lt $end ]; do
+            hour=$(TZ=Europe/Berlin date +%H)
+            if [ $((10#$hour)) -ge 7 ] && [ $((10#$hour)) -lt 22 ]; then
+              echo "=== Lauf $(TZ=Europe/Berlin date '+%d.%m. %H:%M') ==="
+              git pull --rebase --autostash -q || true
+              python bot.py || echo "Bot Fehler, naechster Versuch in 30 Minuten"
+              git add seen.json watch.json
+              git diff --cached --quiet || git commit -q -m "gemeldete Angebote"
+              git pull --rebase -q || true
+              git push -q || echo "Push fehlgeschlagen, naechstes Mal"
+            fi
+            slot=$((slot + 30*60))
+            if [ $slot -ge $end ]; then break; fi
+            now=$(date +%s)
+            if [ $slot -gt $now ] && [ $slot -lt $end ]; then sleep $((slot - now)); fi
+            if [ $slot -le $now ]; then slot=$now; fi
+          done
+      - name: Naechsten Lauf starten
+        if: ${{ always() && inputs.test != true }}
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh workflow run check.yml --ref main
