@@ -13,12 +13,18 @@ COND_NAMES = {"1000": "Neu mit Etikett", "1500": "Neu ohne Etikett", "1750": "Ne
 
 
 def ebay_token():
-    cid, sec = os.environ["EBAY_CLIENT_ID"], os.environ["EBAY_CLIENT_SECRET"]
+    cid = os.environ["EBAY_CLIENT_ID"].strip().strip('"').strip()
+    sec = os.environ["EBAY_CLIENT_SECRET"].strip().strip('"').strip()
     r = requests.post("https://api.ebay.com/identity/v1/oauth2/token",
                       headers={"Authorization": "Basic " + base64.b64encode(f"{cid}:{sec}".encode()).decode(),
                                "Content-Type": "application/x-www-form-urlencoded"},
                       data={"grant_type": "client_credentials", "scope": "https://api.ebay.com/oauth/api_scope"}, timeout=30)
-    r.raise_for_status()
+    if r.status_code != 200:
+        # Diagnose ohne Geheimnisse: nur Laengen, Format und die Fehlermeldung von eBay
+        print(f"eBay Token Fehler {r.status_code}: {r.text[:300]}")
+        print(f"Client ID: Laenge {len(cid)}, enthaelt PRD: {'-PRD-' in cid}")
+        print(f"Cert ID: Laenge {len(sec)}, beginnt mit PRD: {sec.startswith('PRD-')}, endet auf 9e07: {sec.endswith('9e07')}")
+        sys.exit(1)
     return r.json()["access_token"]
 
 
