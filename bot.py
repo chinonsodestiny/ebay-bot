@@ -28,8 +28,13 @@ def ebay_token():
     return r.json()["access_token"]
 
 
+def limit(p):
+    """Hoechster Gesamtpreis (Preis plus Versand), bei dem der Bot meldet."""
+    return p.get("max_total", p["median"] / 2)
+
+
 def search(token, p, mode, private=True):
-    max_total = p["median"] / 2
+    max_total = limit(p)
     f = [f"buyingOptions:{{{'AUCTION' if mode == 'auction' else 'FIXED_PRICE'}}}",
          f"price:[..{max_total:.2f}]", "priceCurrency:EUR", "itemLocationCountry:DE",
          "conditionIds:{" + "|".join(str(c) for c in p["conditions"]) + "}"]
@@ -122,7 +127,7 @@ def details_ok(token, c):
             return False
         desc = " ".join([d.get("conditionDescription", "") or "", re.sub(r"<[^>]+>", " ", d.get("description", "") or ""),
                          d.get("shortDescription", "") or "", d.get("subtitle", "") or ""]).lower()
-        hit = BAD.search(desc) or ONLY_PART.search(desc)
+        hit = BAD.search(desc) or ONLY_PART.search(desc) or (re.search(p["bad_desc"], desc) if p.get("bad_desc") else None)
         if hit:
             print(f"Raus wegen Beschreibung '{hit.group(0)}': {c['title']}")
             return False
@@ -155,9 +160,9 @@ def candidates(p, items, mode, now):
         price = float(src["value"])
         ship = shipping(it)
         total = price + (ship if ship is not None else 5.0)
-        if total > p["median"] / 2:
+        if total > limit(p):
             continue
-        if mode == "bin" and total < p["median"] / 6:  # viel zu billig fuer das echte Produkt: meist Zubehoer oder Fake
+        if mode == "bin" and total < p.get("min_total", p["median"] / 6):  # viel zu billig fuer das echte Produkt: meist Zubehoer oder Fake
             continue
         end = None
         if mode == "auction":
@@ -181,7 +186,7 @@ def message(c):
     ship = eur(c["ship"]) if c["ship"] is not None else "Versand ?"
     lines = []
     if c["mode"] == "auction":
-        max_bid = p["median"] / 2 - (c["ship"] if c["ship"] is not None else 5.0)
+        max_bid = limit(p) - (c["ship"] if c["ship"] is not None else 5.0)
         lines.append(f"🔨 <b>Auktion</b> | {p['name']}")
         lines.append(f"Aktuell {eur(c['price'])} + {ship} Versand ({c['bids']} Gebote)")
         lines.append(f"Endet um {c['end'].astimezone(BERLIN):%H:%M} Uhr")
@@ -190,6 +195,10 @@ def message(c):
         lines.append(f"🛒 <b>Sofortkauf</b> | {p['name']}")
         lines.append(f"{eur(c['price'])} + {ship} Versand = <b>{eur(c['total'])}</b>")
     lines.append(f"Verkauf realistisch: {p['median']} € (Median, {p['n']} Verkäufe in 30 Tagen)")
+    if p.get("max_total"):
+        lines.append(f"Gewinn ca. <b>{eur(p['median'] - c['total'] - 7)}</b> (Median minus Einkauf minus 7 € Versand)")
+    if p.get("warn"):
+        lines.append(f"⚠️ {html.escape(p['warn'])}")
     lines.append(f"Zustand laut Angebot: {c['cond']} | Kategorie: {html.escape(c.get('cat', '?'))}")
     if c.get("cond_text"):
         lines.append(f"Zustandsbeschreibung: {html.escape(c['cond_text'])}")
@@ -269,7 +278,7 @@ def reminders(token, watch):
         w = watch[iid]
         price, bids = live_price(token, iid)
         ship = w["ship"] if w["ship"] is not None else 5.0
-        max_bid = w["median"] / 2 - ship
+        max_bid = w.get("limit", w["median"] / 2) - ship
         lines = [f"⏰ <b>Noch {m} Minuten</b> | {w['name']}"]
         if price is not None:
             lines.append(f"Aktuell {eur(price)} + {eur(ship)} Versand ({bids} Gebote)")
@@ -313,7 +322,7 @@ def main():
         telegram(message(c))
         seen[c["id"]] = now.isoformat()
         if c["mode"] == "auction":
-            watch[c["id"]] = dict(end=c["end"].isoformat(), name=c["p"]["name"], url=c["url"],
+            watch[c["id"]] = dict(end=c["end"].isoformat(), name=c["p"]["name"], url=c["url"], limit=limit(c["p"]),
                                   median=c["p"]["median"], ship=c["ship"], sent=[])
         time.sleep(1)
     json.dump(seen, open(SEEN_FILE, "w"), indent=0)
