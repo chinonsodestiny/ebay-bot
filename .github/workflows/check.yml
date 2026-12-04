@@ -1,7 +1,7 @@
 name: Schnaeppchen Check
 on:
   schedule:
-    - cron: "*/30 6-21 * * *"   # alle 30 Minuten, 7 bis 22 Uhr deutscher Winterzeit
+    - cron: "7,37 6-21 * * *"   # alle 30 Minuten (krumme Minuten, damit GitHub weniger Laeufe auslaesst), 7 bis 22 Uhr
   workflow_dispatch:
     inputs:
       test:
@@ -27,6 +27,7 @@ jobs:
           EBAY_CLIENT_SECRET: ${{ secrets.EBAY_CLIENT_SECRET }}
           TELEGRAM_TOKEN: ${{ secrets.DESTINYDEALZ_BOT }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          PYTHONUNBUFFERED: "1"
         run: |
           if [ "${{ inputs.test }}" = "true" ]; then python bot.py test; else python bot.py; fi
       - name: Gemeldete Angebote merken
