@@ -225,10 +225,16 @@ def tg_check():
 
 
 def telegram(text):
-    r = requests.post(f"https://api.telegram.org/bot{tg_token()}/sendMessage",
-                      data={"chat_id": re.sub(r"[^0-9-]", "", os.environ["TELEGRAM_CHAT_ID"]), "text": text, "parse_mode": "HTML"}, timeout=30)
-    if not r.ok:
-        print("Telegram Fehler:", r.text)
+    for versuch in range(3):  # bei Verbindungsabbruch bis zu 3 Versuche, Bot stuerzt nicht ab
+        try:
+            r = requests.post(f"https://api.telegram.org/bot{tg_token()}/sendMessage",
+                              data={"chat_id": re.sub(r"[^0-9-]", "", os.environ["TELEGRAM_CHAT_ID"]), "text": text, "parse_mode": "HTML"}, timeout=30)
+            if not r.ok:
+                print("Telegram Fehler:", r.text)
+            return
+        except requests.RequestException as e:
+            print(f"Telegram Verbindung fehlgeschlagen (Versuch {versuch + 1}): {e}")
+            time.sleep(5)
 
 
 WATCH_FILE = "watch.json"
