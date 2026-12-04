@@ -13,6 +13,27 @@ NOISE = r"kinder|kids|baby|boys|girls|junge|jungs|mädchen|defekt|bastler|ersatz
 CLOTHES = r"kleidung"          # Unisex oder Damen
 MEN = r"kleidung.*\|herren"     # nur Herren Kategorien
 
+# iPhones: eigene Regeln. Gemeldet wird nur, wenn ca. 60 € Gewinn drin sind (max_total = Median minus 80 €).
+# Viel zu billige Sofortkauf Angebote (unter min_total) sind fast immer Betrug, gesperrte Geraete oder Attrappen.
+PHONE = r"handys & smartphones|smartphones"
+PHONE_EXCLUDE = (r"defekt|icloud\W{0,3}(gesperrt|lock|sperre)|gesperrt|simlock|netlock|ohne face|face ?id\W{0,3}(defekt|geht nicht|kaputt|fehlt)|display|akku defekt|teile|platine|"
+                 r"rückseite|backcover|attrappe|dummy|ersatz|bastler|wasserschaden|riss|tausch|suche|ankauf|kaufe|mini|plus")
+PHONE_BAD = (r"icloud\W{0,3}(gesperrt|sperre|aktiv|verknüpft|lock)|nicht (von |aus )?(der )?icloud abgemeldet|aktivierungssperre (ist )?(aktiv|vorhanden|drin|an)|(handy|gerät|iphone) ist gesperrt|sim.?lock|net.?lock|blacklist|gestohlen|verloren gemeldet|"
+             r"nicht original|kein original(teil|display)?|unbekanntes teil|drittanbieter|"
+             r"face ?id (geht|funktioniert) nicht|ohne face ?id|face ?id (defekt|kaputt)|true ?tone (fehlt|geht nicht)|"
+             r"(akku|batterie)\w*[^.\d]{0,25}([1-7]\d)\s*%|riss|sprung im|gesprungen|displayschaden|kratzer im display|"
+             r"mdm|firmenhandy gesperrt|ratenkauf|finanziert")
+PHONE_WARN = "Vor dem Kauf: Akkuzustand (mind. 85 %), iCloud abgemeldet, Display original (Einstellungen > Allgemein > Info) per Foto zeigen lassen. Nur PayPal Waren und Dienstleistungen oder Abholung."
+
+
+def phone(name, model, neg, storage, median, n):
+    m = rf"iphone\s*{model}\b{neg}"
+    return dict(name=name, q=f"iphone {model.replace(chr(92) + 's*', ' ')} {storage}gb".replace("  ", " "),
+                median=median, n=n, cats=PHONE, conditions=[3000],
+                must=rf"({m}.*{storage})|({storage}.*{m})", exclude=PHONE_EXCLUDE,
+                max_total=median - 80, min_total=round(median * 0.45), bad_desc=PHONE_BAD, warn=PHONE_WARN)
+
+
 PRODUCTS = [
 dict(name="Ralph Lauren Hemd Herren", q="ralph lauren hemd herren", median=46, n=20, cats=MEN,
 conditions=[1000, 1500], must=r"(ralph|lauren).*hemd|hemd.*(ralph|lauren)", exclude=r"damen|bluse|kleid"),
@@ -50,4 +71,14 @@ dict(name="Stone Island Pullover", q="stone island pullover", median=70, n=70, c
 conditions=[1000, 1500, 3000], must=r"stone\s*island", exclude=r"damen|women|mütze|beanie|cap|patch|badge|aufnäher|button|jacke|weste|hose|shorts|t-shirt|tshirt|socken"),
 dict(name="Adidas Samba OG", q="adidas samba og", median=60, n=63, cats=CLOTHES,
 conditions=[1000, 1500, 3000], must=r"samba", exclude=r"socken|tasche|shirt|jacke|hose|trikot|pullover|hoodie|rose|platform|plateau|xlg"),
+# iPhones, Median 30 Tage, gebraucht, nur Einzelverkaeufe von Verkaeufern aus Deutschland, Stand 04.12.2026
+phone("iPhone 13 Pro 128GB", r"13\s*pro", r"(?!\s*max)", 128, 249, 107),
+phone("iPhone 14 128GB", "14", r"(?!\s*(pro|plus))", 128, 247, 107),
+phone("iPhone 14 Pro 128GB", r"14\s*pro", r"(?!\s*max)", 128, 320, 140),
+phone("iPhone 14 Pro Max 128GB", r"14\s*pro\s*max", "", 128, 353, 70),
+phone("iPhone 15 128GB", "15", r"(?!\s*(pro|plus))", 128, 356, 90),
+phone("iPhone 15 Pro 128GB", r"15\s*pro", r"(?!\s*max)", 128, 438, 204),
+phone("iPhone 15 Pro Max 256GB", r"15\s*pro\s*max", "", 256, 515, 198),
+phone("iPhone 16 128GB", "16", r"(?!\s*(pro|plus|e))", 128, 494, 109),
+phone("iPhone 16 Pro 128GB", r"16\s*pro", r"(?!\s*max)", 128, 567, 135),
 ]
