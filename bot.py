@@ -305,6 +305,36 @@ def reminders(token, watch):
         json.dump(watch, open(WATCH_FILE, "w"), indent=0)
 
 
+def send_vinted_hits():
+    """Vinted Treffer kommen als Dateien vinted/hits-*.json vom Vinted Check (Claude auf dem Laptop)
+    und werden hier per Telegram verschickt. Danach wird die Datei geloescht."""
+    import glob
+    for path in sorted(glob.glob("vinted/hits-*.json")):
+        try:
+            data = json.load(open(path, encoding="utf-8"))
+        except Exception as e:
+            print(f"Vinted Datei unlesbar {path}: {e}")
+            os.remove(path)
+            continue
+        for it in (data.get("items") or [])[:8]:
+            e = lambda k, d="?": html.escape(str(it.get(k, d)))
+            url = str(it.get("url", ""))
+            if not url.startswith("https://www.vinted.de/items/"):
+                continue
+            lines = [f"👕 <b>Vinted</b> | {e('product', '')}",
+                     f"<i>{e('title', '')}</i>",
+                     f"Größe {e('size')} | {e('condition')}",
+                     f"Gesamt inkl. Gebühr und Versand: <b>{e('total')} €</b>",
+                     f"Verkauf eBay realistisch: {e('median')} € (Faktor {e('factor')})"]
+            if it.get("risk"):
+                lines.append(f"⚠️ {e('risk')}")
+            lines.append(html.escape(url))
+            telegram("\n".join(lines))
+            time.sleep(1)
+        os.remove(path)
+        print(f"Vinted Treffer verschickt: {path}")
+
+
 def main():
     now = datetime.now(timezone.utc)
     seen = load(SEEN_FILE)
@@ -345,4 +375,8 @@ if __name__ == "__main__":
     elif not os.environ.get("EBAY_CLIENT_ID") or not os.environ.get("TELEGRAM_TOKEN"):
         print("Schlüssel fehlen noch, Lauf übersprungen.")
     else:
+        try:
+            send_vinted_hits()
+        except Exception as ex:
+            print("Vinted Versand Fehler:", ex)
         main()
