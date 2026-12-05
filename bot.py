@@ -331,6 +331,10 @@ def send_vinted_hits():
             lines.append(html.escape(url))
             telegram("\n".join(lines))
             time.sleep(1)
+            m = re.search(r"/items/(\d+)", url)
+            if m:
+                with open("vinted/seen.txt", "a", encoding="utf-8") as f:
+                    f.write(m.group(1) + "\n")
         os.remove(path)
         print(f"Vinted Treffer verschickt: {path}")
 
