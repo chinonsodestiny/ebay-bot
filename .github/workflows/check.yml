@@ -51,7 +51,7 @@ jobs:
               echo "=== Lauf $(TZ=Europe/Berlin date '+%d.%m. %H:%M') ==="
               git pull --rebase --autostash -q || true
               python bot.py || echo "Bot Fehler, naechster Versuch in 30 Minuten"
-              git add seen.json watch.json
+              git add -A seen.json watch.json vinted || true
               git diff --cached --quiet || git commit -q -m "gemeldete Angebote"
               git pull --rebase -q || true
               git push -q || echo "Push fehlgeschlagen, naechstes Mal"
