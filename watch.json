@@ -1,18 +1,4 @@
 {
-"v1|860184829098|0": {
-"end": "2026-12-05T14:00:01+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/860184829098?_skw=ralph+lauren+pullover+herren&hash=itemc84702dcaa:g:GBkAAeSwz-1rCtsA",
-"limit": 16.5,
-"median": 33,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|900129387733|0": {
 "end": "2026-12-05T14:22:02+00:00",
 "name": "Adidas Samba OG",
@@ -22,7 +8,9 @@
 "ship": 0.0,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 }
 }
