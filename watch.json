@@ -1,1 +1,20 @@
-{}
+{
+"v1|327489165413|0": {
+"end": "2026-12-05T18:00:12+00:00",
+"name": "Arc'teryx Jacke",
+"url": "https://www.ebay.de/itm/327489165413?_skw=arcteryx+jacke&hash=item4c3fe01865:g:pGUAAeSwabRq4j2z",
+"limit": 58.0,
+"median": 116,
+"ship": 5.19,
+"sent": []
+},
+"v1|880152283999|0": {
+"end": "2026-12-05T18:00:01+00:00",
+"name": "iPhone 14 128GB",
+"url": "https://www.ebay.de/itm/880152283999?_skw=iphone+14+128gb&hash=itemcced2a0b5f:g:Bp4AAeSwNg5rBwfR",
+"limit": 167,
+"median": 247,
+"ship": 5.0,
+"sent": []
+}
+}
