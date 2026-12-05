@@ -7,7 +7,10 @@
 "median": 31,
 "ship": 5.95,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|198830790757|0": {
@@ -18,7 +21,17 @@
 "median": 96,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|128221892017|0": {
+"end": "2026-12-05T12:32:22+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/128221892017?_skw=lacoste+jacke+herren&hash=item1dda9ecdb1:g:nucAAeSwTUhrCsla",
+"limit": 21.5,
+"median": 43,
+"ship": 4.19,
+"sent": []
 }
 }
