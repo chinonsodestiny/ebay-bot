@@ -1,18 +1,4 @@
 {
-"v1|257877817196|0": {
-"end": "2026-12-06T16:13:58+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/257877817196?_skw=lacoste+pullover+herren&hash=item3c0ab7376c:g:GbYAAeSweYtrDE5C",
-"limit": 15.5,
-"median": 31,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|257877852256|0": {
 "end": "2026-12-06T16:50:44+00:00",
 "name": "Lacoste Pullover Herren",
@@ -21,7 +7,9 @@
 "median": 31,
 "ship": 5.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|920198466453|0": {
@@ -32,19 +20,10 @@
 "median": 33,
 "ship": 6.19,
 "sent": [
-60
-]
-},
-"v1|920198438892|0": {
-"end": "2026-12-06T16:32:37+00:00",
-"name": "Ralph Lauren Half Zip Herren",
-"url": "https://www.ebay.de/itm/920198438892?_skw=ralph+lauren+half+zip+herren&hash=itemd64019dfec:g:wesAAeSw1p9q1OYS",
-"limit": 20.0,
-"median": 40,
-"ship": 6.19,
-"sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|880168848900|0": {
@@ -55,19 +34,10 @@
 "median": 46,
 "ship": 5.19,
 "sent": [
-60
-]
-},
-"v1|327483584256|0": {
-"end": "2026-12-06T16:30:33+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/327483584256?_skw=tommy+hilfiger+daunenjacke+herren&hash=item4c3f8aef00:g:FaAAAeSwTTRq9brv",
-"limit": 27.0,
-"median": 54,
-"ship": 6.99,
-"sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|267858171880|0": {
@@ -77,6 +47,15 @@
 "limit": 276,
 "median": 356,
 "ship": 6.19,
+"sent": []
+},
+"v1|117549408470|0": {
+"end": "2026-12-06T18:55:06+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/117549408470?_skw=adidas+samba+og&hash=item1b5e7da0d6:g:va4AAeSwV65q1NAI",
+"limit": 30.0,
+"median": 60,
+"ship": 6.99,
 "sent": []
 }
 }
