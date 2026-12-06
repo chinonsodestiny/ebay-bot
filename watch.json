@@ -1,46 +1,4 @@
 {
-"v1|257877852256|0": {
-"end": "2026-12-06T16:50:44+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/257877852256?_skw=lacoste+pullover+herren&hash=item3c0ab7c060:g:iYoAAeSwIOlrDFaZ",
-"limit": 15.5,
-"median": 31,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|920198466453|0": {
-"end": "2026-12-06T16:47:10+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/920198466453?_skw=ralph+lauren+pullover+herren&hash=itemd6401a4b95:g:-K8AAeSws~9q1Omf",
-"limit": 16.5,
-"median": 33,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|880168848900|0": {
-"end": "2026-12-06T16:47:57+00:00",
-"name": "Ralph Lauren Hemd Herren",
-"url": "https://www.ebay.de/itm/880168848900?_skw=ralph+lauren+hemd+herren&hash=itemccee26ce04:g:oMMAAeSwpv1rAclN",
-"limit": 23.0,
-"median": 46,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|267858171880|0": {
 "end": "2026-12-06T18:31:15+00:00",
 "name": "iPhone 15 128GB",
@@ -48,7 +6,12 @@
 "limit": 276,
 "median": 356,
 "ship": 6.19,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|117549408470|0": {
 "end": "2026-12-06T18:55:06+00:00",
@@ -75,6 +38,33 @@
 "limit": 15.5,
 "median": 31,
 "ship": 6.0,
+"sent": []
+},
+"v1|168896674378|0": {
+"end": "2026-12-06T20:00:01+00:00",
+"name": "Ralph Lauren Steppjacke Herren",
+"url": "https://www.ebay.de/itm/168896674378?_skw=ralph+lauren+steppjacke+herren&hash=item275306ba4a:g:uyQAAeSweptrDefv",
+"limit": 35.5,
+"median": 71,
+"ship": 7.69,
+"sent": []
+},
+"v1|940114093310|0": {
+"end": "2026-12-06T19:10:01+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/940114093310?_skw=iphone+14+pro+128gb&hash=itemdae32aa4fe:g:RpUAAeSwMchrAwKP",
+"limit": 240,
+"median": 320,
+"ship": 6.99,
+"sent": []
+},
+"v1|820414066890|0": {
+"end": "2026-12-06T19:09:51+00:00",
+"name": "iPhone 15 Pro 128GB",
+"url": "https://www.ebay.de/itm/820414066890?_skw=iphone+15+pro+128gb&hash=itembf047d30ca:g:36cAAeSwWEBrDHbg",
+"limit": 358,
+"median": 438,
+"ship": 6.19,
 "sent": []
 }
 }
