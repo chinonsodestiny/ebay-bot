@@ -7,21 +7,8 @@
 "median": 46,
 "ship": 2.9,
 "sent": [
-60
-]
-},
-"v1|366846918138|0": {
-"end": "2026-12-06T08:01:51+00:00",
-"name": "Lacoste Polo Herren",
-"url": "https://www.ebay.de/itm/366846918138?_skw=lacoste+polo+herren&hash=item5569c7bdfa:g:fOwAAeSwlZ9rC9ts",
-"limit": 20.0,
-"median": 40,
-"ship": 2.7,
-"sent": [
 60,
-30,
-10,
-5
+30
 ]
 }
 }
