@@ -1,30 +1,4 @@
 {
-"v1|366856738712|0": {
-"end": "2026-12-06T13:30:01+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/366856738712?_skw=iphone+16+pro+128gb&hash=item556a5d9798:g:ZJEAAeSw~iVrEWZH",
-"limit": 487,
-"median": 567,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|307308537162|0": {
-"end": "2026-12-06T13:44:47+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/307308537162?_skw=ralph+lauren+pullover+herren&hash=item478d04254a:g:dMoAAeSwge1rDCu~",
-"limit": 16.5,
-"median": 33,
-"ship": 4.2,
-"sent": [
-60,
-30
-]
-},
 "v1|206734736625|0": {
 "end": "2026-12-06T14:05:00+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -33,7 +7,9 @@
 "median": 33,
 "ship": 5.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|327478601819|0": {
@@ -43,7 +19,9 @@
 "limit": 16.5,
 "median": 33,
 "ship": 4.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|287767506679|0": {
 "end": "2026-12-06T15:12:04+00:00",
@@ -52,6 +30,33 @@
 "limit": 435,
 "median": 515,
 "ship": 0.0,
+"sent": []
+},
+"v1|257877817196|0": {
+"end": "2026-12-06T16:13:58+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/257877817196?_skw=lacoste+pullover+herren&hash=item3c0ab7376c:g:GbYAAeSweYtrDE5C",
+"limit": 15.5,
+"median": 31,
+"ship": 6.19,
+"sent": []
+},
+"v1|860194078297|0": {
+"end": "2026-12-06T15:56:47+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/860194078297?_skw=dr+martens+1460&hash=itemc8478ffe59:g:ImYAAeSwdE9rAb6n",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
+},
+"v1|267859989249|0": {
+"end": "2026-12-06T16:01:55+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/267859989249?_skw=iphone+15+128gb&hash=item3e5db31301:g:xDMAAeSwB1NrDu48",
+"limit": 276,
+"median": 356,
+"ship": 6.19,
 "sent": []
 }
 }
