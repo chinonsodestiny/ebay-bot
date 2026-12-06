@@ -6,7 +6,7 @@
 #   Herren Kleidung: MEN, Unisex oder Damen: CLOTHES, iPods: "mp3|ipod", Kameras: "digitalkamera".
 #   must = Regex fuer den Titel, immer mit Marke UND Modell. Kinder Kategorien und Kindergroessen fliegen immer raus.
 #   So fliegen Aufkleber, Kartons, Kabel und anderes Zubehoer raus, auch wenn der Titel passt.
-# Einmal im Monat die median Werte aktualisieren.
+# Einmal im Monat die median Werte aktualisieren. Letzte Ergaenzung: 06.12.2026 (Winter Markenteile).
 
 NOISE = r"kinder|kids|baby|boys|girls|junge|jungs|mädchen|defekt|bastler|ersatzteil|teile|attrappe|fake|replica|imitat"
 
@@ -82,6 +82,15 @@ dict(name="Ralph Lauren Half Zip Herren", q="ralph lauren half zip herren", medi
 conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(half|quarter|1/4|troyer|zip)|(half|quarter|1/4|troyer|zip).*(ralph|lauren)", exclude=r"damen|women|jacke|hoodie|kapuze|bear|bär|set|paket"),
 dict(name="Ralph Lauren Cable Knit Herren", q="ralph lauren cable knit herren", median=56, n=13, cats=MEN,
 conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(cable|zopf)|(cable|zopf).*(ralph|lauren)", exclude=r"damen|women|bear|bär|set|paket|mütze|schal"),
+# Winter Markenteile (Stand 06.12.2026, Median 30 Tage, alle Zustaende, nur Einzelverkaeufe aus Deutschland, Januar 2026 zum Vergleich)
+dict(name="Ralph Lauren Steppjacke Herren", q="ralph lauren steppjacke herren", median=71, n=56, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(stepp|daunen|puffer)|(stepp|daunen|puffer).*(ralph|lauren)", exclude=r"damen|women|weste|gilet|vest|chaps|u\.?s\.? polo|set|paket"),
+dict(name="Ralph Lauren Steppweste Herren", q="ralph lauren weste herren", median=65, n=33, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"(ralph|lauren).*(weste|gilet|vest)|(weste|gilet|vest).*(ralph|lauren)", exclude=r"damen|women|strick|wolle|pullunder|anzug|chaps|u\.?s\.? polo|set|paket"),
+dict(name="Tommy Hilfiger Daunenjacke Herren", q="tommy hilfiger daunenjacke herren", median=54, n=99, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"tommy.*(daunen|stepp|puffer)|(daunen|stepp|puffer).*tommy", exclude=r"damen|women|weste|gilet|vest|set|paket"),
+dict(name="Hugo Boss Daunenjacke Herren", q="hugo boss daunenjacke herren", median=67, n=21, cats=MEN,
+conditions=[1000, 1500, 3000], must=r"boss.*(daunen|stepp|puffer|winterjacke)|(daunen|stepp|puffer|winterjacke).*boss", exclude=r"damen|women|weste|gilet|vest|leder|sakko|anzug|set|paket"),
 # iPhones, Median 30 Tage, gebraucht, nur Einzelverkaeufe von Verkaeufern aus Deutschland, Stand 04.12.2026
 phone("iPhone 13 Pro 128GB", r"13\s*pro", r"(?!\s*max)", 128, 249, 107),
 phone("iPhone 14 128GB", "14", r"(?!\s*(pro|plus))", 128, 247, 107),
