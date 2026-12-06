@@ -1,18 +1,4 @@
 {
-"v1|198833010240|0": {
-"end": "2026-12-06T12:10:35+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/198833010240?_skw=lacoste+jacke+herren&hash=item2e4b5ef640:g:mwsAAeSwqIZrDBP2",
-"limit": 21.5,
-"median": 43,
-"ship": 5.89,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|366847394673|0": {
 "end": "2026-12-06T13:01:25+00:00",
 "name": "Adidas Samba OG",
@@ -21,7 +7,8 @@
 "median": 60,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|366856738712|0": {
@@ -31,7 +18,9 @@
 "limit": 487,
 "median": 567,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|307308537162|0": {
 "end": "2026-12-06T13:44:47+00:00",
@@ -40,7 +29,9 @@
 "limit": 16.5,
 "median": 33,
 "ship": 4.2,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|206734736625|0": {
 "end": "2026-12-06T14:05:00+00:00",
@@ -49,6 +40,15 @@
 "limit": 16.5,
 "median": 33,
 "ship": 5.19,
+"sent": []
+},
+"v1|327478601819|0": {
+"end": "2026-12-06T14:45:39+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/327478601819?_skw=ralph+lauren+pullover+herren&hash=item4c3f3ee85b:g:bTYAAeSwhYFrBaYw",
+"limit": 16.5,
+"median": 33,
+"ship": 4.19,
 "sent": []
 }
 }
