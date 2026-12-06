@@ -1,18 +1,4 @@
 {
-"v1|168894309548|0": {
-"end": "2026-12-06T19:14:31+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/168894309548?_skw=ralph+lauren+pullover+herren&hash=item2752e2a4ac:g:DoUAAeSw65BqVeeI",
-"limit": 16.5,
-"median": 33,
-"ship": 2.7,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|327483791914|0": {
 "end": "2026-12-06T19:38:55+00:00",
 "name": "Lacoste Pullover Herren",
@@ -22,7 +8,9 @@
 "ship": 6.0,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|168896674378|0": {
@@ -33,35 +21,8 @@
 "median": 71,
 "ship": 7.69,
 "sent": [
-60
-]
-},
-"v1|940114093310|0": {
-"end": "2026-12-06T19:10:01+00:00",
-"name": "iPhone 14 Pro 128GB",
-"url": "https://www.ebay.de/itm/940114093310?_skw=iphone+14+pro+128gb&hash=itemdae32aa4fe:g:RpUAAeSwMchrAwKP",
-"limit": 240,
-"median": 320,
-"ship": 6.99,
-"sent": [
 60,
-30,
-10,
-5
-]
-},
-"v1|820414066890|0": {
-"end": "2026-12-06T19:09:51+00:00",
-"name": "iPhone 15 Pro 128GB",
-"url": "https://www.ebay.de/itm/820414066890?_skw=iphone+15+pro+128gb&hash=itembf047d30ca:g:36cAAeSwWEBrDHbg",
-"limit": 358,
-"median": 438,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
+30
 ]
 },
 "v1|336918532488|0": {
@@ -71,7 +32,9 @@
 "limit": 20.5,
 "median": 41,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|336918536128|0": {
 "end": "2026-12-06T20:23:10+00:00",
@@ -80,7 +43,9 @@
 "limit": 20.5,
 "median": 41,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|336918540078|0": {
 "end": "2026-12-06T20:26:44+00:00",
@@ -89,6 +54,8 @@
 "limit": 20.5,
 "median": 41,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
