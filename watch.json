@@ -1,30 +1,4 @@
 {
-"v1|327483791914|0": {
-"end": "2026-12-06T19:38:55+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/327483791914?_skw=lacoste+pullover+herren&hash=item4c3f8e1a2a:g:KTsAAeSw4VZqttkK",
-"limit": 15.5,
-"median": 31,
-"ship": 6.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|168896674378|0": {
-"end": "2026-12-06T20:00:01+00:00",
-"name": "Ralph Lauren Steppjacke Herren",
-"url": "https://www.ebay.de/itm/168896674378?_skw=ralph+lauren+steppjacke+herren&hash=item275306ba4a:g:uyQAAeSweptrDefv",
-"limit": 35.5,
-"median": 71,
-"ship": 7.69,
-"sent": [
-60,
-30
-]
-},
 "v1|336918532488|0": {
 "end": "2026-12-06T20:19:59+00:00",
 "name": "Levi's 501 Herren",
@@ -33,7 +7,10 @@
 "median": 41,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|336918536128|0": {
@@ -44,7 +21,9 @@
 "median": 41,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|336918540078|0": {
@@ -55,7 +34,9 @@
 "median": 41,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 }
 }
