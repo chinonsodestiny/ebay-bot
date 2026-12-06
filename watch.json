@@ -1,29 +1,4 @@
 {
-"v1|267858171880|0": {
-"end": "2026-12-06T18:31:15+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/267858171880?_skw=iphone+15+128gb&hash=item3e5d9757e8:g:VvIAAeSw-0NrDG6~",
-"limit": 276,
-"median": 356,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|117549408470|0": {
-"end": "2026-12-06T18:55:06+00:00",
-"name": "Adidas Samba OG",
-"url": "https://www.ebay.de/itm/117549408470?_skw=adidas+samba+og&hash=item1b5e7da0d6:g:va4AAeSwV65q1NAI",
-"limit": 30.0,
-"median": 60,
-"ship": 6.99,
-"sent": [
-60
-]
-},
 "v1|168894309548|0": {
 "end": "2026-12-06T19:14:31+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -32,7 +7,10 @@
 "median": 33,
 "ship": 2.7,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|327483791914|0": {
@@ -42,7 +20,10 @@
 "limit": 15.5,
 "median": 31,
 "ship": 6.0,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|168896674378|0": {
 "end": "2026-12-06T20:00:01+00:00",
@@ -51,7 +32,9 @@
 "limit": 35.5,
 "median": 71,
 "ship": 7.69,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|940114093310|0": {
 "end": "2026-12-06T19:10:01+00:00",
@@ -75,7 +58,10 @@
 "median": 438,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|336918532488|0": {
