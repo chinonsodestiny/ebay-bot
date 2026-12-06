@@ -9,7 +9,8 @@
 "sent": [
 60,
 30,
-10
+10,
+5
 ]
 },
 "v1|920198466453|0": {
@@ -56,6 +57,24 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.99,
+"sent": []
+},
+"v1|168894309548|0": {
+"end": "2026-12-06T19:14:31+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/168894309548?_skw=ralph+lauren+pullover+herren&hash=item2752e2a4ac:g:DoUAAeSw65BqVeeI",
+"limit": 16.5,
+"median": 33,
+"ship": 2.7,
+"sent": []
+},
+"v1|327483791914|0": {
+"end": "2026-12-06T19:38:55+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/327483791914?_skw=lacoste+pullover+herren&hash=item4c3f8e1a2a:g:KTsAAeSw4VZqttkK",
+"limit": 15.5,
+"median": 31,
+"ship": 6.0,
 "sent": []
 }
 }
