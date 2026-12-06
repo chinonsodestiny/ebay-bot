@@ -1,16 +1,4 @@
 {
-"v1|366847394673|0": {
-"end": "2026-12-06T13:01:25+00:00",
-"name": "Adidas Samba OG",
-"url": "https://www.ebay.de/itm/366847394673?_skw=adidas+samba+og&hash=item5569cf0371:g:JyQAAeSwhLdq-azZ",
-"limit": 30.0,
-"median": 60,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|366856738712|0": {
 "end": "2026-12-06T13:30:01+00:00",
 "name": "iPhone 16 Pro 128GB",
@@ -19,7 +7,10 @@
 "median": 567,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|307308537162|0": {
@@ -30,7 +21,8 @@
 "median": 33,
 "ship": 4.2,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|206734736625|0": {
@@ -40,7 +32,9 @@
 "limit": 16.5,
 "median": 33,
 "ship": 5.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|327478601819|0": {
 "end": "2026-12-06T14:45:39+00:00",
@@ -49,6 +43,15 @@
 "limit": 16.5,
 "median": 33,
 "ship": 4.19,
+"sent": []
+},
+"v1|287767506679|0": {
+"end": "2026-12-06T15:12:04+00:00",
+"name": "iPhone 15 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/287767506679?_skw=iphone+15+pro+max+256gb&hash=item430047aef7:g:3R4AAeSw5BJrDD5b",
+"limit": 435,
+"median": 515,
+"ship": 0.0,
 "sent": []
 }
 }
