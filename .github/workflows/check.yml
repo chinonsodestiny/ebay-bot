@@ -43,7 +43,7 @@ jobs:
           git config user.name "schnaeppchen-bot"
           git config user.email "bot@users.noreply.github.com"
           start=$(date +%s)
-          end=$((start + 330*60))
+          end=$((start + 315*60))  # 40 Minuten Puffer bis zum Job Timeout, damit der letzte Durchlauf fertig wird
           slot=$start
           while [ $(date +%s) -lt $end ]; do
             hour=$(TZ=Europe/Berlin date +%H)
