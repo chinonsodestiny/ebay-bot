@@ -1,18 +1,4 @@
 {
-"v1|407396894068|0": {
-"end": "2026-12-06T09:00:17+00:00",
-"name": "Ralph Lauren Hemd Herren",
-"url": "https://www.ebay.de/itm/407396894068?_skw=ralph+lauren+hemd+herren&hash=item5edabf4574:g:vnUAAeSw-PRqBfTe",
-"limit": 23.0,
-"median": 46,
-"ship": 2.9,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|227638043847|0": {
 "end": "2026-12-06T11:31:10+00:00",
 "name": "Stone Island Pullover",
@@ -29,6 +15,15 @@
 "limit": 16.5,
 "median": 33,
 "ship": 2.9,
+"sent": []
+},
+"v1|198833010240|0": {
+"end": "2026-12-06T12:10:35+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/198833010240?_skw=lacoste+jacke+herren&hash=item2e4b5ef640:g:mwsAAeSwqIZrDBP2",
+"limit": 21.5,
+"median": 43,
+"ship": 5.89,
 "sent": []
 }
 }
