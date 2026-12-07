@@ -1,18 +1,4 @@
 {
-"v1|336923415555|0": {
-"end": "2026-12-07T15:40:55+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/336923415555?_skw=lacoste+pullover+herren&hash=item4e72335403:g:DJ4AAeSwJ~FrDZi4",
-"limit": 14.5,
-"median": 29,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|900134756952|0": {
 "end": "2026-12-07T18:00:01+00:00",
 "name": "Lacoste Pullover Herren",
@@ -29,6 +15,15 @@
 "limit": 20.5,
 "median": 41,
 "ship": 0.0,
+"sent": []
+},
+"v1|168899922625|0": {
+"end": "2026-12-07T19:00:01+00:00",
+"name": "Levi's Jeansjacke Herren",
+"url": "https://www.ebay.de/itm/168899922625?_skw=levis+jeansjacke+herren&hash=item2753384ac1:g:GpwAAeSw-Z5rD-l-",
+"limit": 23.0,
+"median": 46,
+"ship": 5.19,
 "sent": []
 }
 }
