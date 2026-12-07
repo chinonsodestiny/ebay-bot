@@ -1,1 +1,25 @@
-{}
+{
+"v1|206736553043|0": {
+"end": "2026-12-07T09:11:16+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/206736553043?_skw=lacoste+jacke+herren&hash=item3022757453:g:ol8AAeSwlvNrDT2V",
+"limit": 21.5,
+"median": 43,
+"ship": 5.19,
+"sent": []
+},
+"v1|840177959326|0": {
+"end": "2026-12-07T06:38:29+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/840177959326?_skw=lacoste+pullover+herren&hash=itemc39e82419e:g:8g4AAeSw2mhq25W2",
+"limit": 15.5,
+"median": 31,
+"ship": 0.0,
+"sent": [
+60,
+30,
+10,
+5
+]
+}
+}
