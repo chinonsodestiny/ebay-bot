@@ -1,18 +1,4 @@
 {
-"v1|128226860235|0": {
-"end": "2026-12-08T08:35:28+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/128226860235?_skw=lacoste+jacke+herren&hash=item1ddaea9ccb:g:yCcAAeSwlXRq8tcE",
-"limit": 21.0,
-"median": 42,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|267859696874|0": {
 "end": "2026-12-08T10:19:28+00:00",
 "name": "Barbour Jacke Herren",
@@ -20,6 +6,8 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
