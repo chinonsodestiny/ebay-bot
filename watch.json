@@ -7,7 +7,17 @@
 "median": 82,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|168911098704|0": {
+"end": "2026-12-08T12:03:11+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/168911098704?_skw=iphone+15+128gb&hash=item2753e2d350:g:Wc0AAeSwLnFrEVlC",
+"limit": 309,
+"median": 389,
+"ship": 5.79,
+"sent": []
 }
 }
