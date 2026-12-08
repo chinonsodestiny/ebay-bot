@@ -1,18 +1,4 @@
 {
-"v1|920206258654|0": {
-"end": "2026-12-08T16:38:27+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/920206258654?_skw=lacoste+jacke+herren&hash=itemd6409131de:g:eOMAAeSwnyJq14pe",
-"limit": 21.0,
-"median": 42,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|206739604018|0": {
 "end": "2026-12-08T17:11:25+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -21,7 +7,10 @@
 "median": 28,
 "ship": 5.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 }
 }
