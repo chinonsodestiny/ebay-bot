@@ -1,1 +1,24 @@
-{}
+{
+"v1|128226860235|0": {
+"end": "2026-12-08T08:35:28+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/128226860235?_skw=lacoste+jacke+herren&hash=item1ddaea9ccb:g:yCcAAeSwlXRq8tcE",
+"limit": 21.0,
+"median": 42,
+"ship": 5.19,
+"sent": []
+},
+"v1|920204438008|0": {
+"end": "2026-12-08T06:58:10+00:00",
+"name": "iPhone 15 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/920204438008?_skw=iphone+15+pro+max+256gb&hash=itemd6407569f8:g:2U0AAeSwdGtrDKBy",
+"limit": 434,
+"median": 514,
+"ship": 0.0,
+"sent": [
+60,
+30,
+10
+]
+}
+}
