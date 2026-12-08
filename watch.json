@@ -1,18 +1,4 @@
 {
-"v1|128227334981|0": {
-"end": "2026-12-08T13:42:47+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/128227334981?_skw=iphone+16+pro+128gb&hash=item1ddaf1db45:g:trMAAeSw8RtrDs2T",
-"limit": 497,
-"median": 577,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|900142986263|0": {
 "end": "2026-12-08T15:57:17+00:00",
 "name": "Lacoste Jacke Herren",
@@ -20,6 +6,15 @@
 "limit": 21.0,
 "median": 42,
 "ship": 5.95,
+"sent": []
+},
+"v1|920206258654|0": {
+"end": "2026-12-08T16:38:27+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/920206258654?_skw=lacoste+jacke+herren&hash=itemd6409131de:g:eOMAAeSwnyJq14pe",
+"limit": 21.0,
+"median": 42,
+"ship": 5.19,
 "sent": []
 }
 }
