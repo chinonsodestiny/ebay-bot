@@ -1,22 +1,16 @@
 {
-"v1|257881079637|0": {
-"end": "2026-12-08T22:00:41+00:00",
-"name": "iPhone 14 Pro 128GB",
-"url": "https://www.ebay.de/itm/257881079637?_skw=iphone+14+pro+128gb&hash=item3c0ae8ff55:g:hqoAAeSwOF1rBaF9",
-"limit": 257,
-"median": 337,
+"v1|307323982115|0": {
+"end": "2026-12-09T06:19:46+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/307323982115?_skw=dr+martens+1460&hash=item478defd123:g:3X8AAeSw7oNrF6E-",
+"limit": 35.5,
+"median": 71,
 "ship": 0.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
-},
-"v1|287772791836|0": {
-"end": "2026-12-08T22:42:17+00:00",
-"name": "iPhone 15 Pro 128GB",
-"url": "https://www.ebay.de/itm/287772791836?_skw=iphone+15+pro+128gb&hash=item430098541c:g:aXIAAeSwWEBrD0xC",
-"limit": 354,
-"median": 434,
-"ship": 6.19,
-"sent": []
 }
 }
