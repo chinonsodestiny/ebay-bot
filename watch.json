@@ -1,18 +1,4 @@
 {
-"v1|168900796336|0": {
-"end": "2026-12-09T17:06:31+00:00",
-"name": "iPhone 13 Pro 128GB",
-"url": "https://www.ebay.de/itm/168900796336?_skw=iphone+13+pro+128gb&hash=item2753459fb0:g:Je8AAeSwO59rEE~T",
-"limit": 181,
-"median": 261,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|377696917335|0": {
 "end": "2026-12-09T18:22:39+00:00",
 "name": "Tommy Hilfiger Daunenjacke Herren",
@@ -20,7 +6,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.99,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|327489233274|0": {
 "end": "2026-12-09T18:51:26+00:00",
@@ -29,6 +17,15 @@
 "limit": 35.5,
 "median": 71,
 "ship": 0.0,
+"sent": []
+},
+"v1|168901007991|0": {
+"end": "2026-12-09T19:59:29+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/168901007991?_skw=ralph+lauren+pullover+herren&hash=item275348da77:g:68IAAeSwsRlrEHhm",
+"limit": 14.0,
+"median": 28,
+"ship": 8.0,
 "sent": []
 }
 }
