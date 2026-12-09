@@ -1,18 +1,4 @@
 {
-"v1|327489233274|0": {
-"end": "2026-12-09T18:51:26+00:00",
-"name": "Dr. Martens 1460 Boots",
-"url": "https://www.ebay.de/itm/327489233274?_skw=dr+martens+1460&hash=item4c3fe1217a:g:1fsAAeSwjSJrEGeq",
-"limit": 35.5,
-"median": 71,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|168901007991|0": {
 "end": "2026-12-09T19:59:29+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -20,6 +6,8 @@
 "limit": 14.0,
 "median": 28,
 "ship": 8.0,
-"sent": []
+"sent": [
+60
+]
 }
 }
