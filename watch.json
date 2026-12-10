@@ -9,7 +9,17 @@
 "sent": [
 60,
 30,
-10
+10,
+5
 ]
+},
+"v1|168902571003|0": {
+"end": "2026-12-10T14:30:39+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/168902571003?_skw=iphone+16+pro+128gb&hash=item275360b3fb:g:ijcAAeSwz4FrDBKz",
+"limit": 497,
+"median": 577,
+"ship": 6.19,
+"sent": []
 }
 }
