@@ -6,7 +6,9 @@
 "limit": 497,
 "median": 577,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|168902675205|0": {
 "end": "2026-12-10T15:34:40+00:00",
@@ -15,6 +17,15 @@
 "limit": 603,
 "median": 683,
 "ship": 6.2,
+"sent": []
+},
+"v1|960257672225|0": {
+"end": "2026-12-10T15:53:05+00:00",
+"name": "Levi's Jeansjacke Herren",
+"url": "https://www.ebay.de/itm/960257672225?_skw=levis+jeansjacke+herren&hash=itemdf93d14421:g:UegAAeSwv~xrDZrL",
+"limit": 23.0,
+"median": 46,
+"ship": 0.0,
 "sent": []
 }
 }
