@@ -1,18 +1,4 @@
 {
-"v1|327490496107|0": {
-"end": "2026-12-10T10:11:54+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/327490496107?_skw=lacoste+pullover+herren&hash=item4c3ff4666b:g:rnYAAeSwPz5rET84",
-"limit": 14.5,
-"median": 29,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|267862173887|0": {
 "end": "2026-12-10T11:08:13+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -21,7 +7,8 @@
 "median": 71,
 "ship": 5.79,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|336923212150|0": {
