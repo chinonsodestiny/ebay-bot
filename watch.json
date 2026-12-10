@@ -1,18 +1,4 @@
 {
-"v1|168902571003|0": {
-"end": "2026-12-10T14:30:39+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/168902571003?_skw=iphone+16+pro+128gb&hash=item275360b3fb:g:ijcAAeSwz4FrDBKz",
-"limit": 497,
-"median": 577,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|168902675205|0": {
 "end": "2026-12-10T15:34:40+00:00",
 "name": "iPhone 16 Pro Max 256GB",
@@ -21,7 +7,10 @@
 "median": 683,
 "ship": 6.2,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|960257672225|0": {
@@ -31,6 +20,8 @@
 "limit": 23.0,
 "median": 46,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 }
 }
