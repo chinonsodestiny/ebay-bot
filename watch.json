@@ -1,16 +1,4 @@
 {
-"v1|860209552451|0": {
-"end": "2026-12-11T15:57:02+00:00",
-"name": "Dr. Martens 1460 Boots",
-"url": "https://www.ebay.de/itm/860209552451?_skw=dr+martens+1460&hash=itemc8487c1c43:g:ImYAAeSwdE9rAb6n",
-"limit": 35.5,
-"median": 71,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|880184051262|0": {
 "end": "2026-12-11T16:48:10+00:00",
 "name": "Ralph Lauren Hemd Herren",
@@ -18,7 +6,9 @@
 "limit": 20.5,
 "median": 41,
 "ship": 5.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|860204028374|0": {
 "end": "2026-12-11T17:09:11+00:00",
@@ -27,7 +17,9 @@
 "limit": 419,
 "median": 499,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|820453723592|0": {
 "end": "2026-12-11T17:27:01+00:00",
