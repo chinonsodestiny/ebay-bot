@@ -1,25 +1,14 @@
 {
-"v1|960257672225|0": {
-"end": "2026-12-10T15:53:05+00:00",
+"v1|257884869930|0": {
+"end": "2026-12-11T07:27:12+00:00",
 "name": "Levi's Jeansjacke Herren",
-"url": "https://www.ebay.de/itm/960257672225?_skw=levis+jeansjacke+herren&hash=itemdf93d14421:g:UegAAeSwv~xrDZrL",
+"url": "https://www.ebay.de/itm/257884869930?_skw=levis+jeansjacke+herren&hash=item3c0b22d52a:g:vz0AAeSwz9pp4PW0",
 "limit": 23.0,
 "median": 46,
-"ship": 0.0,
+"ship": 6.19,
 "sent": [
 60,
-30,
-10,
-5
+30
 ]
-},
-"v1|880175360467|0": {
-"end": "2026-12-10T18:10:04+00:00",
-"name": "iPhone 14 Pro 128GB",
-"url": "https://www.ebay.de/itm/880175360467?_skw=iphone+14+pro+128gb&hash=itemccee8a29d3:g:ev4AAeSwJUpq91I1",
-"limit": 257,
-"median": 337,
-"ship": 6.19,
-"sent": []
 }
 }
