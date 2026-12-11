@@ -1,16 +1,4 @@
 {
-"v1|267865358779|0": {
-"end": "2026-12-11T19:38:52+00:00",
-"name": "iPhone 13 Pro 128GB",
-"url": "https://www.ebay.de/itm/267865358779?_skw=iphone+13+pro+128gb&hash=item3e5e0501bb:g:uDEAAeSwIbdrFU3I",
-"limit": 181,
-"median": 261,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|137986516755|0": {
 "end": "2026-12-11T20:23:16+00:00",
 "name": "Adidas Samba OG",
@@ -19,7 +7,8 @@
 "median": 60,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 }
 }
