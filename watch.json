@@ -8,7 +8,18 @@
 "ship": 7.69,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
+},
+"v1|840191689749|0": {
+"end": "2026-12-11T13:54:04+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/840191689749?_skw=adidas+samba+og&hash=itemc39f53c415:g:CgAAAeSwHohq7dmu",
+"limit": 30.0,
+"median": 60,
+"ship": 6.19,
+"sent": []
 }
 }
