@@ -7,7 +7,10 @@
 "median": 41,
 "ship": 5.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|860204028374|0": {
@@ -18,7 +21,8 @@
 "median": 499,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|820453723592|0": {
@@ -28,6 +32,17 @@
 "limit": 603,
 "median": 683,
 "ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|880168168816|0": {
+"end": "2026-12-11T19:04:01+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/880168168816?_skw=dr+martens+1460&hash=itemccee1c6d70:g:1hwAAeSw6WBrDxUc",
+"limit": 35.5,
+"median": 71,
+"ship": 5.5,
 "sent": []
 }
 }
