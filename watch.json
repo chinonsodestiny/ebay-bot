@@ -1,18 +1,4 @@
 {
-"v1|840191689749|0": {
-"end": "2026-12-11T13:54:04+00:00",
-"name": "Adidas Samba OG",
-"url": "https://www.ebay.de/itm/840191689749?_skw=adidas+samba+og&hash=itemc39f53c415:g:CgAAAeSwHohq7dmu",
-"limit": 30.0,
-"median": 60,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|860209552451|0": {
 "end": "2026-12-11T15:57:02+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -20,6 +6,15 @@
 "limit": 35.5,
 "median": 71,
 "ship": 6.19,
+"sent": []
+},
+"v1|880184051262|0": {
+"end": "2026-12-11T16:48:10+00:00",
+"name": "Ralph Lauren Hemd Herren",
+"url": "https://www.ebay.de/itm/880184051262?_skw=ralph+lauren+hemd+herren&hash=itemccef0ec63e:g:oMMAAeSwpv1rAclN",
+"limit": 20.5,
+"median": 41,
+"ship": 5.19,
 "sent": []
 }
 }
