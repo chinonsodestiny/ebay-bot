@@ -7,7 +7,8 @@
 "median": 29,
 "ship": 5.95,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|147715022877|0": {
@@ -17,6 +18,17 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.99,
+"sent": [
+60
+]
+},
+"v1|880180447399|0": {
+"end": "2026-12-12T12:01:47+00:00",
+"name": "iPhone 15 Pro 128GB",
+"url": "https://www.ebay.de/itm/880180447399?_skw=iphone+15+pro+128gb&hash=itemcceed7c8a7:g:-x8AAeSwCm5rE~sJ",
+"limit": 354,
+"median": 434,
+"ship": 0.0,
 "sent": []
 }
 }
