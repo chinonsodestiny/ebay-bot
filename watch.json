@@ -1,18 +1,4 @@
 {
-"v1|147715022877|0": {
-"end": "2026-12-12T11:03:00+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/147715022877?_skw=barbour+jacke+herren&hash=item226480601d:g:Eg8AAeSwaSRrE-8b",
-"limit": 41.0,
-"median": 82,
-"ship": 6.99,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|880180447399|0": {
 "end": "2026-12-12T12:01:47+00:00",
 "name": "iPhone 15 Pro 128GB",
@@ -21,7 +7,8 @@
 "median": 434,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
 }
 }
