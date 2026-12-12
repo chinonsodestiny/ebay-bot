@@ -8,7 +8,27 @@
 "ship": 0.0,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
+},
+"v1|900148002818|0": {
+"end": "2026-12-12T14:22:12+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/900148002818?_skw=adidas+samba+og&hash=itemd195008002:g:ml4AAeSw4gJq7y5s",
+"limit": 30.0,
+"median": 60,
+"ship": 0.0,
+"sent": []
+},
+"v1|840194570659|0": {
+"end": "2026-12-12T14:09:05+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/840194570659?_skw=barbour+jacke+herren&hash=itemc39f7fb9a3:g:OUEAAeSw~G1rFBXr",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
 }
 }
