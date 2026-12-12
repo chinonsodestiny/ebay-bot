@@ -1,18 +1,4 @@
 {
-"v1|237228879347|0": {
-"end": "2026-12-12T18:35:01+00:00",
-"name": "Dr. Martens 1460 Boots",
-"url": "https://www.ebay.de/itm/237228879347?_skw=dr+martens+1460&hash=item373bf16df3:g:j84AAeSwwv9rE8lG",
-"limit": 35.5,
-"median": 71,
-"ship": 7.69,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|880181382977|0": {
 "end": "2026-12-12T20:05:19+00:00",
 "name": "iPhone 13 Pro 128GB",
@@ -20,7 +6,9 @@
 "limit": 181,
 "median": 261,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|198847504348|0": {
 "end": "2026-12-12T20:41:36+00:00",
@@ -29,6 +17,15 @@
 "limit": 14.5,
 "median": 29,
 "ship": 5.89,
+"sent": []
+},
+"v1|820441706222|0": {
+"end": "2026-12-12T21:29:46+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/820441706222?_skw=dr+martens+1460&hash=itembf0622eeee:g:4wsAAeSw9LJq8MAN",
+"limit": 35.5,
+"median": 71,
+"ship": 0.0,
 "sent": []
 }
 }
