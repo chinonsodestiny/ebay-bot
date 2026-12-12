@@ -1,18 +1,4 @@
 {
-"v1|880181382977|0": {
-"end": "2026-12-12T20:05:19+00:00",
-"name": "iPhone 13 Pro 128GB",
-"url": "https://www.ebay.de/itm/880181382977?_skw=iphone+13+pro+128gb&hash=itemcceee60f41:g:QTAAAeSw~9lrFG68",
-"limit": 181,
-"median": 261,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|198847504348|0": {
 "end": "2026-12-12T20:41:36+00:00",
 "name": "Lacoste Pullover Herren",
@@ -21,7 +7,8 @@
 "median": 29,
 "ship": 5.89,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|820441706222|0": {
