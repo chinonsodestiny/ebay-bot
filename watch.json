@@ -1,45 +1,4 @@
 {
-"v1|900155827614|0": {
-"end": "2026-12-13T16:53:28+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/900155827614?_skw=lacoste+jacke+herren&hash=itemd19577e59e:g:gj8AAOSwZxdl5HsB",
-"limit": 21.0,
-"median": 42,
-"ship": 5.95,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|336926150652|0": {
-"end": "2026-12-13T17:00:01+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/336926150652?_skw=barbour+jacke+herren&hash=item4e725d0ffc:g:k7MAAeSwKnRrECcl",
-"limit": 41.0,
-"median": 82,
-"ship": 7.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|206750863750|0": {
-"end": "2026-12-13T17:08:21+00:00",
-"name": "Stone Island Pullover",
-"url": "https://www.ebay.de/itm/206750863750?_skw=stone+island+pullover&hash=item30234fd186:g:c3EAAeSwshBrFZWq",
-"limit": 29.5,
-"median": 59,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|168909399587|0": {
 "end": "2026-12-13T17:33:33+00:00",
 "name": "iPhone 15 Pro Max 256GB",
@@ -62,7 +21,8 @@
 "median": 82,
 "ship": 6.2,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|820431305821|0": {
@@ -72,7 +32,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.2,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|128236973322|0": {
 "end": "2026-12-13T18:02:32+00:00",
@@ -81,7 +43,10 @@
 "limit": 21.0,
 "median": 42,
 "ship": 5.19,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|820431305904|0": {
 "end": "2026-12-13T18:04:00+00:00",
@@ -90,7 +55,10 @@
 "limit": 14.0,
 "median": 28,
 "ship": 3.2,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|860209195654|0": {
 "end": "2026-12-13T18:30:01+00:00",
@@ -99,7 +67,9 @@
 "limit": 35.5,
 "median": 71,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|820431305871|0": {
 "end": "2026-12-13T18:22:00+00:00",
@@ -108,7 +78,9 @@
 "limit": 21.0,
 "median": 42,
 "ship": 6.2,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|206760750785|0": {
 "end": "2026-12-13T18:26:01+00:00",
@@ -117,7 +89,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 7.69,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|117559619952|0": {
 "end": "2026-12-13T18:55:16+00:00",
@@ -134,6 +108,15 @@
 "url": "https://www.ebay.de/itm/267865341042?_skw=arcteryx+jacke&hash=item3e5e04bc72:g:upEAAeSwvLlrFVA7",
 "limit": 59.0,
 "median": 118,
+"ship": 6.19,
+"sent": []
+},
+"v1|860210058297|0": {
+"end": "2026-12-13T19:55:02+00:00",
+"name": "Ralph Lauren Steppweste Herren",
+"url": "https://www.ebay.de/itm/860210058297?_skw=ralph+lauren+weste+herren&hash=itemc84883d439:g:JvAAAeSwzXNrFbsF",
+"limit": 30.0,
+"median": 60,
 "ship": 6.19,
 "sent": []
 }
