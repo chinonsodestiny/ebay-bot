@@ -1,29 +1,4 @@
 {
-"v1|227649332696|0": {
-"end": "2026-12-13T11:31:18+00:00",
-"name": "Stone Island Pullover",
-"url": "https://www.ebay.de/itm/227649332696?_skw=stone+island+pullover&hash=item3500f525d8:g:a50AAeSwUS9q3edd",
-"limit": 29.5,
-"median": 59,
-"ship": 5.0,
-"sent": [
-60,
-30,
-10
-]
-},
-"v1|117559161638|0": {
-"end": "2026-12-13T11:36:38+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/117559161638?_skw=iphone+16+pro+128gb&hash=item1b5f127326:g:6VIAAeSwj9drFUGl",
-"limit": 497,
-"median": 577,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|407414852719|0": {
 "end": "2026-12-13T12:24:54+00:00",
 "name": "Ralph Lauren Steppweste Herren",
@@ -32,7 +7,8 @@
 "median": 60,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|900142677086|0": {
@@ -60,6 +36,24 @@
 "limit": 354,
 "median": 434,
 "ship": 6.19,
+"sent": []
+},
+"v1|840197163201|0": {
+"end": "2026-12-13T14:13:02+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/840197163201?_skw=barbour+jacke+herren&hash=itemc39fa748c1:g:g6cAAeSw7wVrFWx4",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
+},
+"v1|206750564387|0": {
+"end": "2026-12-13T14:05:09+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/206750564387?_skw=ralph+lauren+pullover+herren&hash=item30234b4023:g:h5YAAeSwWuJq3gwx",
+"limit": 14.0,
+"median": 28,
+"ship": 5.19,
 "sent": []
 }
 }
