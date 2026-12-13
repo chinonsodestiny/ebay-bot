@@ -21,7 +21,10 @@
 "median": 60,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|237231200412|0": {
@@ -32,7 +35,8 @@
 "median": 434,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|840197163201|0": {
@@ -51,7 +55,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|840197219117|0": {
 "end": "2026-12-13T14:46:53+00:00",
@@ -68,6 +74,15 @@
 "url": "https://www.ebay.de/itm/900150587171?_skw=iphone+15+pro+128gb&hash=itemd19527ef23:g:XuQAAeSwaxRrFW~L",
 "limit": 354,
 "median": 434,
+"ship": 6.19,
+"sent": []
+},
+"v1|287787257586|0": {
+"end": "2026-12-13T15:19:19+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/287787257586?_skw=iphone+15+128gb&hash=item4301750ef2:g:c-gAAeSwukZrGB7e",
+"limit": 309,
+"median": 389,
 "ship": 6.19,
 "sent": []
 }
