@@ -1,30 +1,4 @@
 {
-"v1|168909399587|0": {
-"end": "2026-12-13T17:33:33+00:00",
-"name": "iPhone 15 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/168909399587?_skw=iphone+15+pro+max+256gb&hash=item2753c8e623:g:uw4AAeSwjoZrFXOt",
-"limit": 434,
-"median": 514,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|820431305886|0": {
-"end": "2026-12-13T17:58:00+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/820431305886?_skw=barbour+jacke+herren&hash=itembf05843c9e:g:BjAAAeSwaaRrDriq",
-"limit": 41.0,
-"median": 82,
-"ship": 6.2,
-"sent": [
-60,
-30
-]
-},
 "v1|820431305821|0": {
 "end": "2026-12-13T18:13:00+00:00",
 "name": "Tommy Hilfiger Daunenjacke Herren",
@@ -33,19 +7,10 @@
 "median": 51,
 "ship": 6.2,
 "sent": [
-60
-]
-},
-"v1|128236973322|0": {
-"end": "2026-12-13T18:02:32+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/128236973322?_skw=lacoste+jacke+herren&hash=item1ddb84ed0a:g:p8wAAeSwLDhrFLC8",
-"limit": 21.0,
-"median": 42,
-"ship": 5.19,
-"sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|820431305904|0": {
@@ -57,7 +22,9 @@
 "ship": 3.2,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|860209195654|0": {
@@ -68,7 +35,8 @@
 "median": 71,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|820431305871|0": {
@@ -79,7 +47,8 @@
 "median": 42,
 "ship": 6.2,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|206760750785|0": {
@@ -90,7 +59,8 @@
 "median": 51,
 "ship": 7.69,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|117559619952|0": {
@@ -100,7 +70,9 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.99,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|267865341042|0": {
 "end": "2026-12-13T19:15:10+00:00",
@@ -117,6 +89,15 @@
 "url": "https://www.ebay.de/itm/860210058297?_skw=ralph+lauren+weste+herren&hash=itemc84883d439:g:JvAAAeSwzXNrFbsF",
 "limit": 30.0,
 "median": 60,
+"ship": 6.19,
+"sent": []
+},
+"v1|237231681266|0": {
+"end": "2026-12-13T20:18:27+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/237231681266?_skw=iphone+14+pro+128gb&hash=item373c1c2ef2:g:CBUAAeSwVhJrFcKn",
+"limit": 257,
+"median": 337,
 "ship": 6.19,
 "sent": []
 }
