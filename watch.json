@@ -1,17 +1,4 @@
 {
-"v1|860210058297|0": {
-"end": "2026-12-13T19:55:02+00:00",
-"name": "Ralph Lauren Steppweste Herren",
-"url": "https://www.ebay.de/itm/860210058297?_skw=ralph+lauren+weste+herren&hash=itemc84883d439:g:JvAAAeSwzXNrFbsF",
-"limit": 30.0,
-"median": 60,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|237231681266|0": {
 "end": "2026-12-13T20:18:27+00:00",
 "name": "iPhone 14 Pro 128GB",
@@ -20,7 +7,10 @@
 "median": 337,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|137990338914|0": {
@@ -30,7 +20,9 @@
 "limit": 497,
 "median": 577,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|801012070255|0": {
 "end": "2026-12-13T21:28:55+00:00",
