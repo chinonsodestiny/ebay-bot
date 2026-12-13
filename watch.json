@@ -1,18 +1,4 @@
 {
-"v1|267865341042|0": {
-"end": "2026-12-13T19:15:10+00:00",
-"name": "Arc'teryx Jacke",
-"url": "https://www.ebay.de/itm/267865341042?_skw=arcteryx+jacke&hash=item3e5e04bc72:g:upEAAeSwvLlrFVA7",
-"limit": 59.0,
-"median": 118,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|860210058297|0": {
 "end": "2026-12-13T19:55:02+00:00",
 "name": "Ralph Lauren Steppweste Herren",
@@ -21,7 +7,9 @@
 "median": 60,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|237231681266|0": {
@@ -31,7 +19,9 @@
 "limit": 257,
 "median": 337,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|137990338914|0": {
 "end": "2026-12-13T21:05:28+00:00",
