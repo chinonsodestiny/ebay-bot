@@ -1,18 +1,4 @@
 {
-"v1|840197219117|0": {
-"end": "2026-12-13T14:46:53+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/840197219117?_skw=ralph+lauren+pullover+herren&hash=itemc39fa8232d:g:6gAAAeSwxj1rCbe3",
-"limit": 14.0,
-"median": 28,
-"ship": 5.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|287787257586|0": {
 "end": "2026-12-13T15:19:19+00:00",
 "name": "iPhone 15 128GB",
@@ -21,7 +7,10 @@
 "median": 389,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|920225088361|0": {
@@ -75,6 +64,24 @@
 "url": "https://www.ebay.de/itm/960280854523?_skw=iphone+16+pro+max+256gb&hash=itemdf9532fffb:g:KgYAAeSwZc5rFY7H",
 "limit": 603,
 "median": 683,
+"ship": 6.19,
+"sent": []
+},
+"v1|206750863750|0": {
+"end": "2026-12-13T17:08:21+00:00",
+"name": "Stone Island Pullover",
+"url": "https://www.ebay.de/itm/206750863750?_skw=stone+island+pullover&hash=item30234fd186:g:c3EAAeSwshBrFZWq",
+"limit": 29.5,
+"median": 59,
+"ship": 5.19,
+"sent": []
+},
+"v1|168909399587|0": {
+"end": "2026-12-13T17:33:33+00:00",
+"name": "iPhone 15 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/168909399587?_skw=iphone+15+pro+max+256gb&hash=item2753c8e623:g:uw4AAeSwjoZrFXOt",
+"limit": 434,
+"median": 514,
 "ship": 6.19,
 "sent": []
 }
