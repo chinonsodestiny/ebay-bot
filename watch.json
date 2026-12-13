@@ -1,18 +1,4 @@
 {
-"v1|377702366229|0": {
-"end": "2026-12-13T09:40:01+00:00",
-"name": "Ralph Lauren Steppjacke Herren",
-"url": "https://www.ebay.de/itm/377702366229?_skw=ralph+lauren+steppjacke+herren&hash=item57f0d0bc15:g:JEAAAeSw2DVrEoej",
-"limit": 35.5,
-"median": 71,
-"ship": 2.9,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|227649332696|0": {
 "end": "2026-12-13T11:31:18+00:00",
 "name": "Stone Island Pullover",
@@ -29,7 +15,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 2.9,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|117559161638|0": {
 "end": "2026-12-13T11:36:38+00:00",
@@ -38,6 +26,15 @@
 "limit": 497,
 "median": 577,
 "ship": 0.0,
+"sent": []
+},
+"v1|407414852719|0": {
+"end": "2026-12-13T12:24:54+00:00",
+"name": "Ralph Lauren Steppweste Herren",
+"url": "https://www.ebay.de/itm/407414852719?_skw=ralph+lauren+weste+herren&hash=item5edbd14c6f:g:6nAAAeSw~gBq1KwP",
+"limit": 30.0,
+"median": 60,
+"ship": 6.19,
 "sent": []
 }
 }
