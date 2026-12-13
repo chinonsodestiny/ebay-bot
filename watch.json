@@ -1,30 +1,4 @@
 {
-"v1|920225088361|0": {
-"end": "2026-12-13T16:32:47+00:00",
-"name": "Ralph Lauren Half Zip Herren",
-"url": "https://www.ebay.de/itm/920225088361?_skw=ralph+lauren+half+zip+herren&hash=itemd641b08369:g:wesAAeSw1p9q1OYS",
-"limit": 20.0,
-"median": 40,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10
-]
-},
-"v1|327495434676|0": {
-"end": "2026-12-13T16:30:41+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/327495434676?_skw=tommy+hilfiger+daunenjacke+herren&hash=item4c403fc1b4:g:FaAAAeSwTTRq9brv",
-"limit": 25.5,
-"median": 51,
-"ship": 6.99,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|900155827614|0": {
 "end": "2026-12-13T16:53:28+00:00",
 "name": "Lacoste Jacke Herren",
@@ -34,19 +8,9 @@
 "ship": 5.95,
 "sent": [
 60,
-30
-]
-},
-"v1|920225110647|0": {
-"end": "2026-12-13T16:47:19+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/920225110647?_skw=ralph+lauren+pullover+herren&hash=itemd641b0da77:g:-K8AAeSws~9q1Omf",
-"limit": 14.0,
-"median": 28,
-"ship": 6.19,
-"sent": [
-60,
-30
+30,
+10,
+5
 ]
 },
 "v1|336926150652|0": {
@@ -57,19 +21,10 @@
 "median": 82,
 "ship": 7.0,
 "sent": [
-60
-]
-},
-"v1|960280854523|0": {
-"end": "2026-12-13T16:46:58+00:00",
-"name": "iPhone 16 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/960280854523?_skw=iphone+16+pro+max+256gb&hash=itemdf9532fffb:g:KgYAAeSwZc5rFY7H",
-"limit": 603,
-"median": 683,
-"ship": 6.19,
-"sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|206750863750|0": {
@@ -80,7 +35,9 @@
 "median": 59,
 "ship": 5.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|168909399587|0": {
@@ -90,7 +47,12 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|820431305886|0": {
 "end": "2026-12-13T17:58:00+00:00",
@@ -99,7 +61,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.2,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|820431305821|0": {
 "end": "2026-12-13T18:13:00+00:00",
@@ -153,6 +117,24 @@
 "limit": 25.5,
 "median": 51,
 "ship": 7.69,
+"sent": []
+},
+"v1|117559619952|0": {
+"end": "2026-12-13T18:55:16+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/117559619952?_skw=adidas+samba+og&hash=item1b5f197170:g:va4AAeSwV65q1NAI",
+"limit": 30.0,
+"median": 60,
+"ship": 6.99,
+"sent": []
+},
+"v1|267865341042|0": {
+"end": "2026-12-13T19:15:10+00:00",
+"name": "Arc'teryx Jacke",
+"url": "https://www.ebay.de/itm/267865341042?_skw=arcteryx+jacke&hash=item3e5e04bc72:g:upEAAeSwvLlrFVA7",
+"limit": 59.0,
+"median": 118,
+"ship": 6.19,
 "sent": []
 }
 }
