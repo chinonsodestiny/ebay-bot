@@ -1,58 +1,4 @@
 {
-"v1|860209195654|0": {
-"end": "2026-12-13T18:30:01+00:00",
-"name": "Ralph Lauren Steppjacke Herren",
-"url": "https://www.ebay.de/itm/860209195654?_skw=ralph+lauren+steppjacke+herren&hash=itemc84876aa86:g:O6YAAeSwWvhrFBZ7",
-"limit": 35.5,
-"median": 71,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|820431305871|0": {
-"end": "2026-12-13T18:22:00+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/820431305871?_skw=lacoste+jacke+herren&hash=itembf05843c8f:g:fkIAAeSwC1hrDXcP",
-"limit": 21.0,
-"median": 42,
-"ship": 6.2,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|206760750785|0": {
-"end": "2026-12-13T18:26:01+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/206760750785?_skw=tommy+hilfiger+daunenjacke+herren&hash=item3023e6aec1:g:PHwAAeSwjAFrGqTw",
-"limit": 25.5,
-"median": 51,
-"ship": 7.69,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|117559619952|0": {
-"end": "2026-12-13T18:55:16+00:00",
-"name": "Adidas Samba OG",
-"url": "https://www.ebay.de/itm/117559619952?_skw=adidas+samba+og&hash=item1b5f197170:g:va4AAeSwV65q1NAI",
-"limit": 30.0,
-"median": 60,
-"ship": 6.99,
-"sent": [
-60,
-30
-]
-},
 "v1|267865341042|0": {
 "end": "2026-12-13T19:15:10+00:00",
 "name": "Arc'teryx Jacke",
@@ -61,7 +7,10 @@
 "median": 118,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|860210058297|0": {
@@ -71,7 +20,9 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|237231681266|0": {
 "end": "2026-12-13T20:18:27+00:00",
@@ -89,6 +40,15 @@
 "limit": 497,
 "median": 577,
 "ship": 6.19,
+"sent": []
+},
+"v1|801012070255|0": {
+"end": "2026-12-13T21:28:55+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/801012070255?_skw=iphone+15+128gb&hash=itemba800a376f:g:czYAAeSwjzRrFdGi",
+"limit": 309,
+"median": 389,
+"ship": 5.19,
 "sent": []
 }
 }
