@@ -1,16 +1,4 @@
 {
-"v1|407414852719|0": {
-"end": "2026-12-13T12:24:54+00:00",
-"name": "Ralph Lauren Steppweste Herren",
-"url": "https://www.ebay.de/itm/407414852719?_skw=ralph+lauren+weste+herren&hash=item5edbd14c6f:g:6nAAAeSw~gBq1KwP",
-"limit": 30.0,
-"median": 60,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|900142677086|0": {
 "end": "2026-12-13T13:06:05+00:00",
 "name": "Levi's Jeansjacke Herren",
@@ -18,7 +6,12 @@
 "limit": 23.0,
 "median": 46,
 "ship": 0.0,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|366863488627|0": {
 "end": "2026-12-13T13:01:33+00:00",
@@ -27,7 +20,9 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|237231200412|0": {
 "end": "2026-12-13T13:31:20+00:00",
@@ -36,7 +31,9 @@
 "limit": 354,
 "median": 434,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|840197163201|0": {
 "end": "2026-12-13T14:13:02+00:00",
@@ -54,6 +51,24 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.19,
+"sent": []
+},
+"v1|840197219117|0": {
+"end": "2026-12-13T14:46:53+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/840197219117?_skw=ralph+lauren+pullover+herren&hash=itemc39fa8232d:g:6gAAAeSwxj1rCbe3",
+"limit": 14.0,
+"median": 28,
+"ship": 5.0,
+"sent": []
+},
+"v1|900150587171|0": {
+"end": "2026-12-13T14:29:04+00:00",
+"name": "iPhone 15 Pro 128GB",
+"url": "https://www.ebay.de/itm/900150587171?_skw=iphone+15+pro+128gb&hash=itemd19527ef23:g:XuQAAeSwaxRrFW~L",
+"limit": 354,
+"median": 434,
+"ship": 6.19,
 "sent": []
 }
 }
