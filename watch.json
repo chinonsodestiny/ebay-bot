@@ -1,32 +1,4 @@
 {
-"v1|840197163201|0": {
-"end": "2026-12-13T14:13:02+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/840197163201?_skw=barbour+jacke+herren&hash=itemc39fa748c1:g:g6cAAeSw7wVrFWx4",
-"limit": 41.0,
-"median": 82,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|206750564387|0": {
-"end": "2026-12-13T14:05:09+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/206750564387?_skw=ralph+lauren+pullover+herren&hash=item30234b4023:g:h5YAAeSwWuJq3gwx",
-"limit": 14.0,
-"median": 28,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|840197219117|0": {
 "end": "2026-12-13T14:46:53+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -35,19 +7,10 @@
 "median": 28,
 "ship": 5.0,
 "sent": [
-60
-]
-},
-"v1|900150587171|0": {
-"end": "2026-12-13T14:29:04+00:00",
-"name": "iPhone 15 Pro 128GB",
-"url": "https://www.ebay.de/itm/900150587171?_skw=iphone+15+pro+128gb&hash=itemd19527ef23:g:XuQAAeSwaxRrFW~L",
-"limit": 354,
-"median": 434,
-"ship": 6.19,
-"sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|287787257586|0": {
@@ -57,7 +20,9 @@
 "limit": 309,
 "median": 389,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|920225088361|0": {
 "end": "2026-12-13T16:32:47+00:00",
@@ -75,6 +40,42 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.99,
+"sent": []
+},
+"v1|900155827614|0": {
+"end": "2026-12-13T16:53:28+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/900155827614?_skw=lacoste+jacke+herren&hash=itemd19577e59e:g:gj8AAOSwZxdl5HsB",
+"limit": 21.0,
+"median": 42,
+"ship": 5.95,
+"sent": []
+},
+"v1|920225110647|0": {
+"end": "2026-12-13T16:47:19+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/920225110647?_skw=ralph+lauren+pullover+herren&hash=itemd641b0da77:g:-K8AAeSws~9q1Omf",
+"limit": 14.0,
+"median": 28,
+"ship": 6.19,
+"sent": []
+},
+"v1|336926150652|0": {
+"end": "2026-12-13T17:00:01+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/336926150652?_skw=barbour+jacke+herren&hash=item4e725d0ffc:g:k7MAAeSwKnRrECcl",
+"limit": 41.0,
+"median": 82,
+"ship": 7.0,
+"sent": []
+},
+"v1|960280854523|0": {
+"end": "2026-12-13T16:46:58+00:00",
+"name": "iPhone 16 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/960280854523?_skw=iphone+16+pro+max+256gb&hash=itemdf9532fffb:g:KgYAAeSwZc5rFY7H",
+"limit": 603,
+"median": 683,
+"ship": 6.19,
 "sent": []
 }
 }
