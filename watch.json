@@ -7,5 +7,23 @@
 "median": 41,
 "ship": 2.9,
 "sent": []
+},
+"v1|377702366229|0": {
+"end": "2026-12-13T09:40:01+00:00",
+"name": "Ralph Lauren Steppjacke Herren",
+"url": "https://www.ebay.de/itm/377702366229?_skw=ralph+lauren+steppjacke+herren&hash=item57f0d0bc15:g:JEAAAeSw2DVrEoej",
+"limit": 35.5,
+"median": 71,
+"ship": 2.9,
+"sent": []
+},
+"v1|267864924189|0": {
+"end": "2026-12-13T09:29:27+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/267864924189?_skw=ralph+lauren+pullover+herren&hash=item3e5dfe601d:g:OncAAeSwhnZrFSpz",
+"limit": 14.0,
+"median": 28,
+"ship": 5.19,
+"sent": []
 }
 }
