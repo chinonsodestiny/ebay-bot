@@ -1,32 +1,4 @@
 {
-"v1|900142677086|0": {
-"end": "2026-12-13T13:06:05+00:00",
-"name": "Levi's Jeansjacke Herren",
-"url": "https://www.ebay.de/itm/900142677086?_skw=levis+jeansjacke+herren&hash=itemd194af3c5e:g:FwgAAeSwBPZrEWZf",
-"limit": 23.0,
-"median": 46,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|366863488627|0": {
-"end": "2026-12-13T13:01:33+00:00",
-"name": "Adidas Samba OG",
-"url": "https://www.ebay.de/itm/366863488627?_skw=adidas+samba+og&hash=item556ac49673:g:JyQAAeSwhLdq-azZ",
-"limit": 30.0,
-"median": 60,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|237231200412|0": {
 "end": "2026-12-13T13:31:20+00:00",
 "name": "iPhone 15 Pro 128GB",
@@ -36,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|840197163201|0": {
@@ -46,7 +20,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|206750564387|0": {
 "end": "2026-12-13T14:05:09+00:00",
@@ -56,7 +32,8 @@
 "median": 28,
 "ship": 5.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|840197219117|0": {
@@ -75,7 +52,9 @@
 "limit": 354,
 "median": 434,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|287787257586|0": {
 "end": "2026-12-13T15:19:19+00:00",
