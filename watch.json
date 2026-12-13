@@ -1,18 +1,4 @@
 {
-"v1|237231200412|0": {
-"end": "2026-12-13T13:31:20+00:00",
-"name": "iPhone 15 Pro 128GB",
-"url": "https://www.ebay.de/itm/237231200412?_skw=iphone+15+pro+128gb&hash=item373c14d89c:g:Sk8AAeSwQ9ZrFWKS",
-"limit": 354,
-"median": 434,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|840197163201|0": {
 "end": "2026-12-13T14:13:02+00:00",
 "name": "Barbour Jacke Herren",
@@ -21,7 +7,10 @@
 "median": 82,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|206750564387|0": {
@@ -33,7 +22,9 @@
 "ship": 5.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|840197219117|0": {
@@ -43,7 +34,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|900150587171|0": {
 "end": "2026-12-13T14:29:04+00:00",
@@ -53,7 +46,8 @@
 "median": 434,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|287787257586|0": {
@@ -63,6 +57,24 @@
 "limit": 309,
 "median": 389,
 "ship": 6.19,
+"sent": []
+},
+"v1|920225088361|0": {
+"end": "2026-12-13T16:32:47+00:00",
+"name": "Ralph Lauren Half Zip Herren",
+"url": "https://www.ebay.de/itm/920225088361?_skw=ralph+lauren+half+zip+herren&hash=itemd641b08369:g:wesAAeSw1p9q1OYS",
+"limit": 20.0,
+"median": 40,
+"ship": 6.19,
+"sent": []
+},
+"v1|327495434676|0": {
+"end": "2026-12-13T16:30:41+00:00",
+"name": "Tommy Hilfiger Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/327495434676?_skw=tommy+hilfiger+daunenjacke+herren&hash=item4c403fc1b4:g:FaAAAeSwTTRq9brv",
+"limit": 25.5,
+"median": 51,
+"ship": 6.99,
 "sent": []
 }
 }
