@@ -1,18 +1,4 @@
 {
-"v1|287787257586|0": {
-"end": "2026-12-13T15:19:19+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/287787257586?_skw=iphone+15+128gb&hash=item4301750ef2:g:c-gAAeSwukZrGB7e",
-"limit": 309,
-"median": 389,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|920225088361|0": {
 "end": "2026-12-13T16:32:47+00:00",
 "name": "Ralph Lauren Half Zip Herren",
@@ -20,7 +6,9 @@
 "limit": 20.0,
 "median": 40,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|327495434676|0": {
 "end": "2026-12-13T16:30:41+00:00",
@@ -29,7 +17,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.99,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|900155827614|0": {
 "end": "2026-12-13T16:53:28+00:00",
@@ -47,7 +37,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|336926150652|0": {
 "end": "2026-12-13T17:00:01+00:00",
@@ -65,7 +57,9 @@
 "limit": 603,
 "median": 683,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|206750863750|0": {
 "end": "2026-12-13T17:08:21+00:00",
@@ -83,6 +77,42 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
+"sent": []
+},
+"v1|820431305886|0": {
+"end": "2026-12-13T17:58:00+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/820431305886?_skw=barbour+jacke+herren&hash=itembf05843c9e:g:BjAAAeSwaaRrDriq",
+"limit": 41.0,
+"median": 82,
+"ship": 6.2,
+"sent": []
+},
+"v1|820431305821|0": {
+"end": "2026-12-13T18:13:00+00:00",
+"name": "Tommy Hilfiger Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/820431305821?_skw=tommy+hilfiger+daunenjacke+herren&hash=itembf05843c5d:g:CFsAAeSwqJFrDZxK",
+"limit": 25.5,
+"median": 51,
+"ship": 6.2,
+"sent": []
+},
+"v1|128236973322|0": {
+"end": "2026-12-13T18:02:32+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/128236973322?_skw=lacoste+jacke+herren&hash=item1ddb84ed0a:g:p8wAAeSwLDhrFLC8",
+"limit": 21.0,
+"median": 42,
+"ship": 5.19,
+"sent": []
+},
+"v1|820431305904|0": {
+"end": "2026-12-13T18:04:00+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/820431305904?_skw=ralph+lauren+pullover+herren&hash=itembf05843cb0:g:ucYAAeSwkKtrDqx6",
+"limit": 14.0,
+"median": 28,
+"ship": 3.2,
 "sent": []
 }
 }
