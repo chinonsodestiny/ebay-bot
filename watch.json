@@ -1,16 +1,4 @@
 {
-"v1|407414547799|0": {
-"end": "2026-12-13T09:00:25+00:00",
-"name": "Ralph Lauren Hemd Herren",
-"url": "https://www.ebay.de/itm/407414547799?_skw=ralph+lauren+hemd+herren&hash=item5edbcca557:g:vnUAAeSw-PRqBfTe",
-"limit": 20.5,
-"median": 41,
-"ship": 2.9,
-"sent": [
-60,
-30
-]
-},
 "v1|377702366229|0": {
 "end": "2026-12-13T09:40:01+00:00",
 "name": "Ralph Lauren Steppjacke Herren",
@@ -19,7 +7,8 @@
 "median": 71,
 "ship": 2.9,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|267864924189|0": {
@@ -30,7 +19,36 @@
 "median": 28,
 "ship": 5.19,
 "sent": [
-60
+60,
+30,
+10
 ]
+},
+"v1|227649332696|0": {
+"end": "2026-12-13T11:31:18+00:00",
+"name": "Stone Island Pullover",
+"url": "https://www.ebay.de/itm/227649332696?_skw=stone+island+pullover&hash=item3500f525d8:g:a50AAeSwUS9q3edd",
+"limit": 29.5,
+"median": 59,
+"ship": 5.0,
+"sent": []
+},
+"v1|407414727679|0": {
+"end": "2026-12-13T11:18:31+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/407414727679?_skw=ralph+lauren+pullover+herren&hash=item5edbcf63ff:g:VroAAeSwrXprEU-b",
+"limit": 14.0,
+"median": 28,
+"ship": 2.9,
+"sent": []
+},
+"v1|117559161638|0": {
+"end": "2026-12-13T11:36:38+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/117559161638?_skw=iphone+16+pro+128gb&hash=item1b5f127326:g:6VIAAeSwj9drFUGl",
+"limit": 497,
+"median": 577,
+"ship": 0.0,
+"sent": []
 }
 }
