@@ -1,32 +1,4 @@
 {
-"v1|820431305821|0": {
-"end": "2026-12-13T18:13:00+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/820431305821?_skw=tommy+hilfiger+daunenjacke+herren&hash=itembf05843c5d:g:CFsAAeSwqJFrDZxK",
-"limit": 25.5,
-"median": 51,
-"ship": 6.2,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|820431305904|0": {
-"end": "2026-12-13T18:04:00+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/820431305904?_skw=ralph+lauren+pullover+herren&hash=itembf05843cb0:g:ucYAAeSwkKtrDqx6",
-"limit": 14.0,
-"median": 28,
-"ship": 3.2,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|860209195654|0": {
 "end": "2026-12-13T18:30:01+00:00",
 "name": "Ralph Lauren Steppjacke Herren",
@@ -36,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|820431305871|0": {
@@ -48,7 +22,9 @@
 "ship": 6.2,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|206760750785|0": {
@@ -60,7 +36,9 @@
 "ship": 7.69,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|117559619952|0": {
@@ -71,7 +49,8 @@
 "median": 60,
 "ship": 6.99,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|267865341042|0": {
@@ -81,7 +60,9 @@
 "limit": 59.0,
 "median": 118,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|860210058297|0": {
 "end": "2026-12-13T19:55:02+00:00",
@@ -98,6 +79,15 @@
 "url": "https://www.ebay.de/itm/237231681266?_skw=iphone+14+pro+128gb&hash=item373c1c2ef2:g:CBUAAeSwVhJrFcKn",
 "limit": 257,
 "median": 337,
+"ship": 6.19,
+"sent": []
+},
+"v1|137990338914|0": {
+"end": "2026-12-13T21:05:28+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/137990338914?_skw=iphone+16+pro+128gb&hash=item2020dd7962:g:kHgAAeSwHx5rFcrg",
+"limit": 497,
+"median": 577,
 "ship": 6.19,
 "sent": []
 }
