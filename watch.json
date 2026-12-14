@@ -7,7 +7,17 @@
 "median": 41,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|257889480753|0": {
+"end": "2026-12-14T20:09:31+00:00",
+"name": "iPhone 16 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/257889480753?_skw=iphone+16+pro+max+256gb&hash=item3c0b693031:g:nIkAAeSw6TRrFw-n",
+"limit": 603,
+"median": 683,
+"ship": 6.19,
+"sent": []
 }
 }
