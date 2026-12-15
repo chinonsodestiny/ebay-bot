@@ -6,7 +6,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|920232674572|0": {
 "end": "2026-12-15T16:38:35+00:00",
@@ -32,6 +34,15 @@
 "url": "https://www.ebay.de/itm/198847250076?_skw=canon+ixus+185&hash=item2e4c383e9c:g:P-IAAeSw8gFrFESi",
 "limit": 65.0,
 "median": 130,
+"ship": 6.19,
+"sent": []
+},
+"v1|880195506169|0": {
+"end": "2026-12-15T17:43:33+00:00",
+"name": "iPhone 16 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/880195506169?_skw=iphone+16+pro+max+256gb&hash=itemccefbd8ff9:g:aoQAAeSwwUZrGuKU",
+"limit": 603,
+"median": 683,
 "ship": 6.19,
 "sent": []
 }
