@@ -1,17 +1,4 @@
 {
-"v1|920232674572|0": {
-"end": "2026-12-15T16:38:35+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/920232674572?_skw=lacoste+jacke+herren&hash=itemd64224450c:g:eOMAAeSwnyJq14pe",
-"limit": 21.0,
-"median": 42,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|366868479868|0": {
 "end": "2026-12-15T16:54:27+00:00",
 "name": "Stone Island Pullover",
@@ -21,7 +8,9 @@
 "ship": 0.0,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|198847250076|0": {
@@ -32,7 +21,10 @@
 "median": 130,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|880195506169|0": {
@@ -42,6 +34,8 @@
 "limit": 603,
 "median": 683,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
