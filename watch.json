@@ -16,5 +16,23 @@
 "median": 42,
 "ship": 5.19,
 "sent": []
+},
+"v1|366868479868|0": {
+"end": "2026-12-15T16:54:27+00:00",
+"name": "Stone Island Pullover",
+"url": "https://www.ebay.de/itm/366868479868?_skw=stone+island+pullover&hash=item556b10bf7c:g:GW0AAeSw-MFrGDSu",
+"limit": 29.5,
+"median": 59,
+"ship": 0.0,
+"sent": []
+},
+"v1|198847250076|0": {
+"end": "2026-12-15T17:12:25+00:00",
+"name": "Canon IXUS 185",
+"url": "https://www.ebay.de/itm/198847250076?_skw=canon+ixus+185&hash=item2e4c383e9c:g:P-IAAeSw8gFrFESi",
+"limit": 65.0,
+"median": 130,
+"ship": 6.19,
+"sent": []
 }
 }
