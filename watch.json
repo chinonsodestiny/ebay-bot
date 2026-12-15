@@ -8,7 +8,18 @@
 "ship": 5.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
+},
+"v1|267866828137|0": {
+"end": "2026-12-15T10:54:51+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/267866828137?_skw=barbour+jacke+herren&hash=item3e5e1b6d69:g:tNIAAeSwge1rDpzi",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
 }
 }
