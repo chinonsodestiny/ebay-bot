@@ -1,18 +1,4 @@
 {
-"v1|377718668228|0": {
-"end": "2026-12-16T18:22:49+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/377718668228?_skw=tommy+hilfiger+daunenjacke+herren&hash=item57f1c97bc4:g:rJkAAeSw6zhq~eup",
-"limit": 25.5,
-"median": 51,
-"ship": 6.99,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|820445290798|0": {
 "end": "2026-12-16T18:44:32+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -22,7 +8,9 @@
 "ship": 3.2,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|880184352784|0": {
@@ -34,7 +22,9 @@
 "ship": 3.2,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 }
 }
