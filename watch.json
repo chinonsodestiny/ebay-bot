@@ -6,7 +6,9 @@
 "limit": 35.5,
 "median": 71,
 "ship": 4.5,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|880204853825|0": {
 "end": "2026-12-17T09:12:25+00:00",
@@ -14,6 +16,15 @@
 "url": "https://www.ebay.de/itm/880204853825?_skw=iphone+15+128gb&hash=itemccf04c3241:g:7tsAAeSwwMhq7ZcE",
 "limit": 309,
 "median": 389,
+"ship": 6.19,
+"sent": []
+},
+"v1|147722448367|0": {
+"end": "2026-12-17T10:10:11+00:00",
+"name": "iPhone 14 Pro Max 128GB",
+"url": "https://www.ebay.de/itm/147722448367?_skw=iphone+14+pro+max+128gb&hash=item2264f1adef:g:QzMAAeSwOL5rGnnD",
+"limit": 290,
+"median": 370,
 "ship": 6.19,
 "sent": []
 }
