@@ -1,18 +1,4 @@
 {
-"v1|267870912104|0": {
-"end": "2026-12-17T19:20:26+00:00",
-"name": "iPhone 13 Pro 128GB",
-"url": "https://www.ebay.de/itm/267870912104?_skw=iphone+13+pro+128gb&hash=item3e5e59be68:g:e-AAAeSwb5hrHXAt",
-"limit": 181,
-"median": 261,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|336937255565|0": {
 "end": "2026-12-17T19:47:20+00:00",
 "name": "iPhone 15 Pro Max 256GB",
@@ -22,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|147729552779|0": {
