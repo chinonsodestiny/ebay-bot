@@ -12,5 +12,23 @@
 10,
 5
 ]
+},
+"v1|128247826207|0": {
+"end": "2026-12-17T18:04:30+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/128247826207?_skw=iphone+15+128gb&hash=item1ddc2a871f:g:v2wAAeSwMytrHPhY",
+"limit": 309,
+"median": 389,
+"ship": 6.19,
+"sent": []
+},
+"v1|307334985070|0": {
+"end": "2026-12-17T18:17:01+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/307334985070?_skw=iphone+16+pro+128gb&hash=item478e97b56e:g:ZU0AAeSwSC1rH-sh",
+"limit": 497,
+"median": 577,
+"ship": 6.19,
+"sent": []
 }
 }
