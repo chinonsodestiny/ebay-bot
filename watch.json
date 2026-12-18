@@ -8,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|880200289917|0": {
@@ -19,7 +21,8 @@
 "median": 389,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|960299719366|0": {
@@ -43,6 +46,24 @@
 "limit": 603,
 "median": 683,
 "ship": 0.0,
+"sent": []
+},
+"v1|820485673410|0": {
+"end": "2026-12-18T18:48:22+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/820485673410?_skw=ralph+lauren+pullover+herren&hash=itembf08c1d1c2:g:e-EAAeSwBchrIYoJ",
+"limit": 14.0,
+"median": 28,
+"ship": 5.2,
+"sent": []
+},
+"v1|940160968803|0": {
+"end": "2026-12-18T19:00:01+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/940160968803?_skw=iphone+15+128gb&hash=itemdae5f5e863:g:zroAAeSwmnxrHHY6",
+"limit": 309,
+"median": 389,
+"ship": 6.19,
 "sent": []
 }
 }
