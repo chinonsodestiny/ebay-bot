@@ -7,7 +7,17 @@
 "median": 82,
 "ship": 7.0,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|168920013938|0": {
+"end": "2026-12-18T10:30:33+00:00",
+"name": "Tommy Hilfiger Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/168920013938?_skw=tommy+hilfiger+daunenjacke+herren&hash=item27546adc72:g:EqsAAeSwLTdrG83k",
+"limit": 25.5,
+"median": 51,
+"ship": 7.69,
+"sent": []
 }
 }
