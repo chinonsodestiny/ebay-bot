@@ -1,16 +1,4 @@
 {
-"v1|920243452797|0": {
-"end": "2026-12-18T11:22:25+00:00",
-"name": "Dr. Martens 1460 Boots",
-"url": "https://www.ebay.de/itm/920243452797?_skw=dr+martens+1460&hash=itemd642c8bb7d:g:MTMAAeSwmDdrG9zV",
-"limit": 35.5,
-"median": 71,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|840222871401|0": {
 "end": "2026-12-18T11:43:14+00:00",
 "name": "iPhone 16 Pro 128GB",
@@ -19,7 +7,9 @@
 "median": 577,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|198861380253|0": {
@@ -30,7 +20,19 @@
 "median": 683,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
+},
+"v1|840212192537|0": {
+"end": "2026-12-18T13:54:12+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/840212192537?_skw=adidas+samba+og&hash=itemc3a08c9d19:g:CgAAAeSwHohq7dmu",
+"limit": 30.0,
+"median": 60,
+"ship": 6.19,
+"sent": []
 }
 }
