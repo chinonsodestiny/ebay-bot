@@ -1,11 +1,22 @@
 {
-"v1|960313041079|0": {
-"end": "2026-12-17T23:06:03+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/960313041079?_skw=iphone+16+pro+128gb&hash=itemdf971e20b7:g:1nQAAeSwv9hrH7ln",
-"limit": 497,
-"median": 577,
+"v1|257893876839|0": {
+"end": "2026-12-18T07:27:20+00:00",
+"name": "Levi's Jeansjacke Herren",
+"url": "https://www.ebay.de/itm/257893876839?_skw=levis+jeansjacke+herren&hash=item3c0bac4467:g:vz0AAeSwz9pp4PW0",
+"limit": 23.0,
+"median": 46,
 "ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|327502907256|0": {
+"end": "2026-12-18T08:53:19+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/327502907256?_skw=barbour+jacke+herren&hash=item4c40b1c778:g:EwEAAeSw9dpq0feZ",
+"limit": 41.0,
+"median": 82,
+"ship": 7.0,
 "sent": []
 }
 }
