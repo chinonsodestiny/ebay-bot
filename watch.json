@@ -1,18 +1,4 @@
 {
-"v1|940160968803|0": {
-"end": "2026-12-18T19:00:01+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/940160968803?_skw=iphone+15+128gb&hash=itemdae5f5e863:g:zroAAeSwmnxrHHY6",
-"limit": 309,
-"median": 389,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|267870094061|0": {
 "end": "2026-12-18T19:47:07+00:00",
 "name": "Arc'teryx Jacke",
@@ -21,7 +7,10 @@
 "median": 118,
 "ship": 5.5,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|227657869938|0": {
@@ -32,7 +21,10 @@
 "median": 434,
 "ship": 0.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|138001263454|0": {
@@ -42,7 +34,9 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|801046732981|0": {
 "end": "2026-12-18T20:08:55+00:00",
@@ -51,6 +45,17 @@
 "limit": 603,
 "median": 683,
 "ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|900168400980|0": {
+"end": "2026-12-18T21:39:07+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/900168400980?_skw=lacoste+jacke+herren&hash=itemd19637c054:g:gj8AAOSwZxdl5HsB",
+"limit": 21.0,
+"median": 42,
+"ship": 5.95,
 "sent": []
 }
 }
