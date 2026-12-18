@@ -7,7 +7,8 @@
 "median": 683,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|820485673410|0": {
@@ -17,7 +18,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.2,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|940160968803|0": {
 "end": "2026-12-18T19:00:01+00:00",
@@ -26,7 +29,9 @@
 "limit": 309,
 "median": 389,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|267870094061|0": {
 "end": "2026-12-18T19:47:07+00:00",
@@ -44,6 +49,24 @@
 "limit": 354,
 "median": 434,
 "ship": 0.0,
+"sent": []
+},
+"v1|138001263454|0": {
+"end": "2026-12-18T20:23:30+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/138001263454?_skw=adidas+samba+og&hash=item2021842b5e:g:MbwAAeSwH3JqR3Is",
+"limit": 30.0,
+"median": 60,
+"ship": 6.19,
+"sent": []
+},
+"v1|801046732981|0": {
+"end": "2026-12-18T20:08:55+00:00",
+"name": "iPhone 16 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/801046732981?_skw=iphone+16+pro+max+256gb&hash=itemba821b20b5:g:0rMAAeSw71ZrIZ0V",
+"limit": 603,
+"median": 683,
+"ship": 6.19,
 "sent": []
 }
 }
