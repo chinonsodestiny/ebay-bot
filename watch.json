@@ -1,32 +1,4 @@
 {
-"v1|880200289917|0": {
-"end": "2026-12-18T17:00:03+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/880200289917?_skw=iphone+15+128gb&hash=itemccf0068e7d:g:-QUAAeSwUCFrHUDo",
-"limit": 309,
-"median": 389,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|960299719366|0": {
-"end": "2026-12-18T17:13:20+00:00",
-"name": "iPhone 16 128GB",
-"url": "https://www.ebay.de/itm/960299719366?_skw=iphone+16+128gb&hash=itemdf9652dac6:g:GEEAAeSwPzBrHC40",
-"limit": 419,
-"median": 499,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|227660531241|0": {
 "end": "2026-12-18T18:23:31+00:00",
 "name": "iPhone 16 Pro Max 256GB",
@@ -34,7 +6,9 @@
 "limit": 603,
 "median": 683,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|820485673410|0": {
 "end": "2026-12-18T18:48:22+00:00",
@@ -52,6 +26,24 @@
 "limit": 309,
 "median": 389,
 "ship": 6.19,
+"sent": []
+},
+"v1|267870094061|0": {
+"end": "2026-12-18T19:47:07+00:00",
+"name": "Arc'teryx Jacke",
+"url": "https://www.ebay.de/itm/267870094061?_skw=arcteryx+jacke&hash=item3e5e4d42ed:g:FZAAAeSwRhNrHFIR",
+"limit": 59.0,
+"median": 118,
+"ship": 5.5,
+"sent": []
+},
+"v1|227657869938|0": {
+"end": "2026-12-18T19:46:15+00:00",
+"name": "iPhone 15 Pro 128GB",
+"url": "https://www.ebay.de/itm/227657869938?_skw=iphone+15+pro+128gb&hash=item3501776a72:g:Dw0AAeSwko5rHFJR",
+"limit": 354,
+"median": 434,
+"ship": 0.0,
 "sent": []
 }
 }
