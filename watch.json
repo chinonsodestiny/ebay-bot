@@ -1,18 +1,4 @@
 {
-"v1|327502907256|0": {
-"end": "2026-12-18T08:53:19+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/327502907256?_skw=barbour+jacke+herren&hash=item4c40b1c778:g:EwEAAeSw9dpq0feZ",
-"limit": 41.0,
-"median": 82,
-"ship": 7.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|168920013938|0": {
 "end": "2026-12-18T10:30:33+00:00",
 "name": "Tommy Hilfiger Daunenjacke Herren",
@@ -20,7 +6,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 7.69,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|920243452797|0": {
 "end": "2026-12-18T11:22:25+00:00",
@@ -29,6 +17,15 @@
 "limit": 35.5,
 "median": 71,
 "ship": 0.0,
+"sent": []
+},
+"v1|840222871401|0": {
+"end": "2026-12-18T11:43:14+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/840222871401?_skw=iphone+16+pro+128gb&hash=itemc3a12f8f69:g:tukAAeSw8W1rFtN6",
+"limit": 497,
+"median": 577,
+"ship": 6.19,
 "sent": []
 }
 }
