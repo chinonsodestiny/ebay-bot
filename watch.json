@@ -6,6 +6,17 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|801031412218|0": {
+"end": "2026-12-18T15:09:14+00:00",
+"name": "Stone Island Pullover",
+"url": "https://www.ebay.de/itm/801031412218?_skw=stone+island+pullover&hash=itemba813159fa:g:ZqIAAeSw7PNrG9Fy",
+"limit": 29.5,
+"median": 59,
+"ship": 4.0,
 "sent": []
 }
 }
