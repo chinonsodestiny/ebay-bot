@@ -7,7 +7,26 @@
 "median": 59,
 "ship": 4.0,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|920244344898|0": {
+"end": "2026-12-18T16:37:05+00:00",
+"name": "iPhone 14 128GB",
+"url": "https://www.ebay.de/itm/920244344898?_skw=iphone+14+128gb&hash=itemd642d65842:g:ssEAAeSwPLtrHCUB",
+"limit": 188,
+"median": 268,
+"ship": 6.19,
+"sent": []
+},
+"v1|880200289917|0": {
+"end": "2026-12-18T17:00:03+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/880200289917?_skw=iphone+15+128gb&hash=itemccf0068e7d:g:-QUAAeSwUCFrHUDo",
+"limit": 309,
+"median": 389,
+"ship": 6.19,
+"sent": []
 }
 }
