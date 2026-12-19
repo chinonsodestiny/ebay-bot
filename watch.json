@@ -1,32 +1,4 @@
 {
-"v1|960302522226|0": {
-"end": "2026-12-19T09:16:51+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/960302522226?_skw=lacoste+pullover+herren&hash=itemdf967d9f72:g:8bQAAeSw8VlrHRFR",
-"limit": 14.5,
-"median": 29,
-"ship": 3.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|960302522588|0": {
-"end": "2026-12-19T09:17:04+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/960302522588?_skw=iphone+15+128gb&hash=itemdf967da0dc:g:V-wAAeSwef1rHRAs",
-"limit": 309,
-"median": 389,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|940163557903|0": {
 "end": "2026-12-19T11:02:06+00:00",
 "name": "Lacoste Pullover Herren",
@@ -40,6 +12,15 @@
 "end": "2026-12-19T11:15:27+00:00",
 "name": "iPhone 16 Pro 128GB",
 "url": "https://www.ebay.de/itm/940163573375?_skw=iphone+16+pro+128gb&hash=itemdae61da67f:g:VGoAAeSwfItrGqld",
+"limit": 497,
+"median": 577,
+"ship": 6.19,
+"sent": []
+},
+"v1|307331664164|0": {
+"end": "2026-12-19T11:37:25+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/307331664164?_skw=iphone+16+pro+128gb&hash=item478e650924:g:lIYAAeSw9w9rHS4T",
 "limit": 497,
 "median": 577,
 "ship": 6.19,
