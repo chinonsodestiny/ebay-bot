@@ -1,17 +1,4 @@
 {
-"v1|336939969389|0": {
-"end": "2026-12-19T19:25:17+00:00",
-"name": "iPhone 15 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/336939969389?_skw=iphone+15+pro+max+256gb&hash=item4e732feb6d:g:7SwAAeSwdOJrHZ07",
-"limit": 434,
-"median": 514,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|801035821794|0": {
 "end": "2026-12-19T19:38:59+00:00",
 "name": "Birkenstock Boston Taupe",
@@ -33,6 +20,8 @@
 "limit": 603,
 "median": 683,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
