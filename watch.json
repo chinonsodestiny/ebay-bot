@@ -1,18 +1,4 @@
 {
-"v1|117573888329|0": {
-"end": "2026-12-19T18:45:09+00:00",
-"name": "Canon IXUS 185",
-"url": "https://www.ebay.de/itm/117573888329?_skw=canon+ixus+185&hash=item1b5ff32949:g:N-gAAeSws9ZrJX4R",
-"limit": 65.0,
-"median": 130,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|336939969389|0": {
 "end": "2026-12-19T19:25:17+00:00",
 "name": "iPhone 15 Pro Max 256GB",
@@ -21,7 +7,9 @@
 "median": 514,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|801035821794|0": {
