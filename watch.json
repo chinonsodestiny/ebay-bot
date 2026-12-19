@@ -1,18 +1,4 @@
 {
-"v1|801035821794|0": {
-"end": "2026-12-19T19:38:59+00:00",
-"name": "Birkenstock Boston Taupe",
-"url": "https://www.ebay.de/itm/801035821794?_skw=birkenstock+boston+taupe&hash=itemba8174a2e2:g:~bsAAeSwp~NrGANc",
-"limit": 41.5,
-"median": 83,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|920255471951|0": {
 "end": "2026-12-19T20:36:55+00:00",
 "name": "iPhone 16 Pro Max 256GB",
@@ -21,7 +7,8 @@
 "median": 683,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 }
 }
