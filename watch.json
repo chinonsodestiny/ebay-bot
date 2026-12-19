@@ -1,16 +1,4 @@
 {
-"v1|237244282591|0": {
-"end": "2026-12-19T15:15:17+00:00",
-"name": "Stone Island Pullover",
-"url": "https://www.ebay.de/itm/237244282591?_skw=stone+island+pullover&hash=item373cdc76df:g:eG4AAeSwd3JrHWTh",
-"limit": 29.5,
-"median": 59,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|168922751834|0": {
 "end": "2026-12-19T15:33:42+00:00",
 "name": "iPhone 16 Pro 128GB",
@@ -19,7 +7,10 @@
 "median": 577,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|257895779713|0": {
@@ -38,6 +29,15 @@
 "limit": 419,
 "median": 499,
 "ship": 6.19,
+"sent": []
+},
+"v1|960319894112|0": {
+"end": "2026-12-19T17:45:37+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/960319894112?_skw=iphone+16+pro+128gb&hash=itemdf9786b260:g:MPcAAeSwODdrIswK",
+"limit": 497,
+"median": 577,
+"ship": 5.0,
 "sent": []
 }
 }
