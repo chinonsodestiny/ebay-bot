@@ -8,7 +8,9 @@
 "ship": 0.0,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|237244282591|0": {
@@ -17,6 +19,17 @@
 "url": "https://www.ebay.de/itm/237244282591?_skw=stone+island+pullover&hash=item373cdc76df:g:eG4AAeSwd3JrHWTh",
 "limit": 29.5,
 "median": 59,
+"ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|168922751834|0": {
+"end": "2026-12-19T15:33:42+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/168922751834?_skw=iphone+16+pro+128gb&hash=item275494a35a:g:kTkAAeSwBhNrHWfs",
+"limit": 497,
+"median": 577,
 "ship": 6.19,
 "sent": []
 }
