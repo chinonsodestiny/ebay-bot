@@ -1,17 +1,4 @@
 {
-"v1|257895779713|0": {
-"end": "2026-12-19T17:14:19+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/257895779713?_skw=iphone+16+pro+128gb&hash=item3c0bc94d81:g:x0AAAeSwxl9rHX5e",
-"limit": 497,
-"median": 577,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|960319894112|0": {
 "end": "2026-12-19T17:45:37+00:00",
 "name": "iPhone 16 Pro 128GB",
@@ -20,7 +7,10 @@
 "median": 577,
 "ship": 5.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|900165102516|0": {
@@ -31,7 +21,8 @@
 "median": 82,
 "ship": 7.69,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|960312273232|0": {
@@ -41,7 +32,10 @@
 "limit": 497,
 "median": 577,
 "ship": 5.79,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|117573888329|0": {
 "end": "2026-12-19T18:45:09+00:00",
@@ -59,6 +53,15 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
+"sent": []
+},
+"v1|801035821794|0": {
+"end": "2026-12-19T19:38:59+00:00",
+"name": "Birkenstock Boston Taupe",
+"url": "https://www.ebay.de/itm/801035821794?_skw=birkenstock+boston+taupe&hash=itemba8174a2e2:g:~bsAAeSwp~NrGANc",
+"limit": 41.5,
+"median": 83,
+"ship": 5.19,
 "sent": []
 }
 }
