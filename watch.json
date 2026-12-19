@@ -1,13 +1,20 @@
 {
-"v1|900168400980|0": {
-"end": "2026-12-18T21:39:07+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/900168400980?_skw=lacoste+jacke+herren&hash=itemd19637c054:g:gj8AAOSwZxdl5HsB",
-"limit": 21.0,
-"median": 42,
-"ship": 5.95,
-"sent": [
-60
-]
+"v1|287794797113|0": {
+"end": "2026-12-19T08:49:33+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/287794797113?_skw=barbour+jacke+herren&hash=item4301e81a39:g:1E0AAeSwjMZrHQpd",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
+},
+"v1|168926229031|0": {
+"end": "2026-12-19T08:29:16+00:00",
+"name": "Ralph Lauren Steppjacke Herren",
+"url": "https://www.ebay.de/itm/168926229031?_skw=ralph+lauren+steppjacke+herren&hash=item2754c9b227:g:uyQAAeSweptrDefv",
+"limit": 35.5,
+"median": 71,
+"ship": 7.69,
+"sent": []
 }
 }
