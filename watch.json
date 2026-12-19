@@ -1,18 +1,4 @@
 {
-"v1|168922751834|0": {
-"end": "2026-12-19T15:33:42+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/168922751834?_skw=iphone+16+pro+128gb&hash=item275494a35a:g:kTkAAeSwBhNrHWfs",
-"limit": 497,
-"median": 577,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|257895779713|0": {
 "end": "2026-12-19T17:14:19+00:00",
 "name": "iPhone 16 Pro 128GB",
@@ -29,7 +15,10 @@
 "limit": 419,
 "median": 499,
 "ship": 6.19,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|960319894112|0": {
 "end": "2026-12-19T17:45:37+00:00",
@@ -38,6 +27,24 @@
 "limit": 497,
 "median": 577,
 "ship": 5.0,
+"sent": []
+},
+"v1|900165102516|0": {
+"end": "2026-12-19T18:00:01+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/900165102516?_skw=barbour+jacke+herren&hash=itemd196056bb4:g:DIEAAeSwcfZrHSEH",
+"limit": 41.0,
+"median": 82,
+"ship": 7.69,
+"sent": []
+},
+"v1|960312273232|0": {
+"end": "2026-12-19T18:09:21+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/960312273232?_skw=iphone+16+pro+128gb&hash=itemdf97126950:g:K0oAAeSwBXJrIC-q",
+"limit": 497,
+"median": 577,
+"ship": 5.79,
 "sent": []
 }
 }
