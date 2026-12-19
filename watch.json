@@ -1,32 +1,4 @@
 {
-"v1|900165102516|0": {
-"end": "2026-12-19T18:00:01+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/900165102516?_skw=barbour+jacke+herren&hash=itemd196056bb4:g:DIEAAeSwcfZrHSEH",
-"limit": 41.0,
-"median": 82,
-"ship": 7.69,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|960312273232|0": {
-"end": "2026-12-19T18:09:21+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/960312273232?_skw=iphone+16+pro+128gb&hash=itemdf97126950:g:K0oAAeSwBXJrIC-q",
-"limit": 497,
-"median": 577,
-"ship": 5.79,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|117573888329|0": {
 "end": "2026-12-19T18:45:09+00:00",
 "name": "Canon IXUS 185",
@@ -48,7 +20,9 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|801035821794|0": {
 "end": "2026-12-19T19:38:59+00:00",
@@ -57,7 +31,12 @@
 "limit": 41.5,
 "median": 83,
 "ship": 5.19,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|920255471951|0": {
 "end": "2026-12-19T20:36:55+00:00",
