@@ -1,18 +1,4 @@
 {
-"v1|900165477165|0": {
-"end": "2026-12-19T14:22:27+00:00",
-"name": "Adidas Samba OG",
-"url": "https://www.ebay.de/itm/900165477165?_skw=adidas+samba+og&hash=itemd1960b232d:g:ml4AAeSw4gJq7y5s",
-"limit": 30.0,
-"median": 60,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|237244282591|0": {
 "end": "2026-12-19T15:15:17+00:00",
 "name": "Stone Island Pullover",
@@ -21,7 +7,8 @@
 "median": 59,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|168922751834|0": {
@@ -30,6 +17,26 @@
 "url": "https://www.ebay.de/itm/168922751834?_skw=iphone+16+pro+128gb&hash=item275494a35a:g:kTkAAeSwBhNrHWfs",
 "limit": 497,
 "median": 577,
+"ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|257895779713|0": {
+"end": "2026-12-19T17:14:19+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/257895779713?_skw=iphone+16+pro+128gb&hash=item3c0bc94d81:g:x0AAAeSwxl9rHX5e",
+"limit": 497,
+"median": 577,
+"ship": 0.0,
+"sent": []
+},
+"v1|880192656962|0": {
+"end": "2026-12-19T16:30:06+00:00",
+"name": "iPhone 16 128GB",
+"url": "https://www.ebay.de/itm/880192656962?_skw=iphone+16+128gb&hash=itemccef921642:g:FjcAAeSwc1hrGYEF",
+"limit": 419,
+"median": 499,
 "ship": 6.19,
 "sent": []
 }
