@@ -8,18 +8,6 @@
 "ship": 6.19,
 "sent": [
 60,
-30
-]
-},
-"v1|168926229031|0": {
-"end": "2026-12-19T08:29:16+00:00",
-"name": "Ralph Lauren Steppjacke Herren",
-"url": "https://www.ebay.de/itm/168926229031?_skw=ralph+lauren+steppjacke+herren&hash=item2754c9b227:g:uyQAAeSweptrDefv",
-"limit": 35.5,
-"median": 71,
-"ship": 7.69,
-"sent": [
-60,
 30,
 10,
 5
@@ -33,7 +21,8 @@
 "median": 29,
 "ship": 3.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|960302522588|0": {
@@ -44,7 +33,26 @@
 "median": 389,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|940163557903|0": {
+"end": "2026-12-19T11:02:06+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/940163557903?_skw=lacoste+pullover+herren&hash=itemdae61d6a0f:g:SQsAAOSw8zJm4WSw",
+"limit": 14.5,
+"median": 29,
+"ship": 5.95,
+"sent": []
+},
+"v1|940163573375|0": {
+"end": "2026-12-19T11:15:27+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/940163573375?_skw=iphone+16+pro+128gb&hash=itemdae61da67f:g:VGoAAeSwfItrGqld",
+"limit": 497,
+"median": 577,
+"ship": 6.19,
+"sent": []
 }
 }
