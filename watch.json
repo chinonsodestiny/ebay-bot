@@ -7,21 +7,9 @@
 "median": 577,
 "ship": 0.0,
 "sent": [
-60
-]
-},
-"v1|880192656962|0": {
-"end": "2026-12-19T16:30:06+00:00",
-"name": "iPhone 16 128GB",
-"url": "https://www.ebay.de/itm/880192656962?_skw=iphone+16+128gb&hash=itemccef921642:g:FjcAAeSwc1hrGYEF",
-"limit": 419,
-"median": 499,
-"ship": 6.19,
-"sent": [
 60,
 30,
-10,
-5
+10
 ]
 },
 "v1|960319894112|0": {
@@ -31,7 +19,9 @@
 "limit": 497,
 "median": 577,
 "ship": 5.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|900165102516|0": {
 "end": "2026-12-19T18:00:01+00:00",
@@ -40,7 +30,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 7.69,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|960312273232|0": {
 "end": "2026-12-19T18:09:21+00:00",
@@ -58,6 +50,15 @@
 "limit": 65.0,
 "median": 130,
 "ship": 0.0,
+"sent": []
+},
+"v1|336939969389|0": {
+"end": "2026-12-19T19:25:17+00:00",
+"name": "iPhone 15 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/336939969389?_skw=iphone+15+pro+max+256gb&hash=item4e732feb6d:g:7SwAAeSwdOJrHZ07",
+"limit": 434,
+"median": 514,
+"ship": 6.19,
 "sent": []
 }
 }
