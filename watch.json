@@ -1,74 +1,4 @@
 {
-"v1|940166166431|0": {
-"end": "2026-12-20T12:24:12+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/940166166431?_skw=barbour+jacke+herren&hash=itemdae645379f:g:waYAAeSwR7lrHo4X",
-"limit": 41.0,
-"median": 82,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|940166194651|0": {
-"end": "2026-12-20T12:34:04+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/940166194651?_skw=barbour+jacke+herren&hash=itemdae645a5db:g:Ly8AAeSwk-9rHpBG",
-"limit": 41.0,
-"median": 82,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|940166191995|0": {
-"end": "2026-12-20T12:31:13+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/940166191995?_skw=barbour+jacke+herren&hash=itemdae6459b7b:g:tTQAAeSwVH1rHo-i",
-"limit": 41.0,
-"median": 82,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|407430653971|0": {
-"end": "2026-12-20T12:25:03+00:00",
-"name": "Ralph Lauren Steppweste Herren",
-"url": "https://www.ebay.de/itm/407430653971?_skw=ralph+lauren+weste+herren&hash=item5edcc26813:g:6nAAAeSw~gBq1KwP",
-"limit": 30.0,
-"median": 60,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|147727408005|0": {
-"end": "2026-12-20T13:00:01+00:00",
-"name": "iPhone 15 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/147727408005?_skw=iphone+15+pro+max+256gb&hash=item22653d5b85:g:ieEAAeSwmDdrHoK6",
-"limit": 434,
-"median": 514,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|366883659615|0": {
 "end": "2026-12-20T14:04:17+00:00",
 "name": "Ralph Lauren Steppjacke Herren",
@@ -76,7 +6,9 @@
 "limit": 35.5,
 "median": 71,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|206767103133|0": {
 "end": "2026-12-20T14:05:18+00:00",
@@ -85,7 +17,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|366883633255|0": {
 "end": "2026-12-20T13:51:05+00:00",
@@ -94,7 +28,12 @@
 "limit": 21.0,
 "median": 42,
 "ship": 5.19,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|880202953830|0": {
 "end": "2026-12-20T14:54:26+00:00",
