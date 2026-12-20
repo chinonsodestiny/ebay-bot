@@ -1,32 +1,4 @@
 {
-"v1|880202953830|0": {
-"end": "2026-12-20T14:54:26+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/880202953830?_skw=iphone+15+128gb&hash=itemccf02f3466:g:VaMAAeSwmDdrHrB7",
-"limit": 309,
-"median": 389,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|267871551717|0": {
-"end": "2026-12-20T15:00:09+00:00",
-"name": "iPhone 15 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/267871551717?_skw=iphone+15+pro+max+256gb&hash=item3e5e6380e5:g:6YYAAeSwSwxrHrJN",
-"limit": 434,
-"median": 514,
-"ship": 5.9,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|960295341034|0": {
 "end": "2026-12-20T15:53:13+00:00",
 "name": "Levi's Jeansjacke Herren",
@@ -35,7 +7,8 @@
 "median": 46,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|920250896727|0": {
@@ -45,7 +18,9 @@
 "limit": 20.0,
 "median": 40,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|327506606876|0": {
 "end": "2026-12-20T16:30:48+00:00",
@@ -54,7 +29,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.99,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|920250918603|0": {
 "end": "2026-12-20T16:47:29+00:00",
@@ -62,6 +39,33 @@
 "url": "https://www.ebay.de/itm/920250918603?_skw=ralph+lauren+pullover+herren&hash=itemd6433aa6cb:g:-K8AAeSws~9q1Omf",
 "limit": 14.0,
 "median": 28,
+"ship": 6.19,
+"sent": []
+},
+"v1|206775676304|0": {
+"end": "2026-12-20T17:36:39+00:00",
+"name": "Arc'teryx Jacke",
+"url": "https://www.ebay.de/itm/206775676304?_skw=arcteryx+jacke&hash=item3024ca6d90:g:g3oAAeSwfTtrJBvx",
+"limit": 59.0,
+"median": 118,
+"ship": 0.0,
+"sent": []
+},
+"v1|307327660869|0": {
+"end": "2026-12-20T18:00:02+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/307327660869?_skw=iphone+14+pro+128gb&hash=item478e27f345:g:R6AAAeSwjAFrGlFm",
+"limit": 257,
+"median": 337,
+"ship": 0.0,
+"sent": []
+},
+"v1|307333500672|0": {
+"end": "2026-12-20T18:00:23+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/307333500672?_skw=iphone+14+pro+128gb&hash=item478e810f00:g:VJwAAeSwt~prAywv",
+"limit": 257,
+"median": 337,
 "ship": 6.19,
 "sent": []
 }
