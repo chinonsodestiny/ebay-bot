@@ -7,7 +7,8 @@
 "median": 337,
 "ship": 7.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|327506845539|0": {
@@ -18,7 +19,8 @@
 "median": 389,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|267871800051|0": {
@@ -36,6 +38,17 @@
 "url": "https://www.ebay.de/itm/336941215853?_skw=iphone+13+pro+128gb&hash=item4e7342f06d:g:z68AAeSwlQ5rHv1N",
 "limit": 181,
 "median": 261,
+"ship": 7.0,
+"sent": [
+60
+]
+},
+"v1|377722061675|0": {
+"end": "2026-12-20T22:00:56+00:00",
+"name": "Ralph Lauren Steppjacke Herren",
+"url": "https://www.ebay.de/itm/377722061675?_skw=ralph+lauren+steppjacke+herren&hash=item57f1fd436b:g:GvEAAeSwEJBrGdsf",
+"limit": 35.5,
+"median": 71,
 "ship": 7.0,
 "sent": []
 }
