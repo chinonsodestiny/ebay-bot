@@ -7,5 +7,32 @@
 "median": 41,
 "ship": 2.9,
 "sent": []
+},
+"v1|147727267796|0": {
+"end": "2026-12-20T09:17:51+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/147727267796?_skw=barbour+jacke+herren&hash=item22653b37d4:g:EpAAAeSwAdpqITlK",
+"limit": 41.0,
+"median": 82,
+"ship": 4.19,
+"sent": []
+},
+"v1|377728812539|0": {
+"end": "2026-12-20T09:40:09+00:00",
+"name": "Ralph Lauren Steppjacke Herren",
+"url": "https://www.ebay.de/itm/377728812539?_skw=ralph+lauren+steppjacke+herren&hash=item57f26445fb:g:JEAAAeSw2DVrEoej",
+"limit": 35.5,
+"median": 71,
+"ship": 2.9,
+"sent": []
+},
+"v1|267871366267|0": {
+"end": "2026-12-20T09:29:36+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/267871366267?_skw=ralph+lauren+pullover+herren&hash=item3e5e60ac7b:g:OncAAeSwhnZrFSpz",
+"limit": 14.0,
+"median": 28,
+"ship": 5.19,
+"sent": []
 }
 }
