@@ -1,31 +1,4 @@
 {
-"v1|920250896727|0": {
-"end": "2026-12-20T16:32:59+00:00",
-"name": "Ralph Lauren Half Zip Herren",
-"url": "https://www.ebay.de/itm/920250896727?_skw=ralph+lauren+half+zip+herren&hash=itemd6433a5157:g:wesAAeSw1p9q1OYS",
-"limit": 20.0,
-"median": 40,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|920250918603|0": {
-"end": "2026-12-20T16:47:29+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/920250918603?_skw=ralph+lauren+pullover+herren&hash=itemd6433aa6cb:g:-K8AAeSws~9q1Omf",
-"limit": 14.0,
-"median": 28,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|206775676304|0": {
 "end": "2026-12-20T17:36:39+00:00",
 "name": "Arc'teryx Jacke",
@@ -34,7 +7,8 @@
 "median": 118,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|307327660869|0": {
@@ -44,7 +18,9 @@
 "limit": 257,
 "median": 337,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|307333500672|0": {
 "end": "2026-12-20T18:00:23+00:00",
@@ -53,7 +29,9 @@
 "limit": 257,
 "median": 337,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|940166781304|0": {
 "end": "2026-12-20T18:15:21+00:00",
@@ -79,6 +57,24 @@
 "url": "https://www.ebay.de/itm/287796794345?_skw=iphone+16+pro+128gb&hash=item43020693e9:g:m-0AAeSw6K1rHruy",
 "limit": 497,
 "median": 577,
+"ship": 6.19,
+"sent": []
+},
+"v1|336937218301|0": {
+"end": "2026-12-20T19:11:07+00:00",
+"name": "Tommy Hilfiger Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/336937218301?_skw=tommy+hilfiger+daunenjacke+herren&hash=item4e7305f0fd:g:AB4AAeSwt4dpdjHP",
+"limit": 25.5,
+"median": 51,
+"ship": 5.0,
+"sent": []
+},
+"v1|227660582787|0": {
+"end": "2026-12-20T19:10:00+00:00",
+"name": "iPhone 14 128GB",
+"url": "https://www.ebay.de/itm/227660582787?_skw=iphone+14+128gb&hash=item3501a0cf83:g:5FsAAeSwzdlrHuyz",
+"limit": 188,
+"median": 268,
 "ship": 6.19,
 "sent": []
 }
