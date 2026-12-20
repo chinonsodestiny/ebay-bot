@@ -1,32 +1,4 @@
 {
-"v1|940166781304|0": {
-"end": "2026-12-20T18:15:21+00:00",
-"name": "iPhone 14 128GB",
-"url": "https://www.ebay.de/itm/940166781304?_skw=iphone+14+128gb&hash=itemdae64e9978:g:U1UAAeSwuNdrDAkH",
-"limit": 188,
-"median": 268,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|900174456534|0": {
-"end": "2026-12-20T18:15:01+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/900174456534?_skw=iphone+16+pro+128gb&hash=itemd1969426d6:g:IR8AAeSw0j9rInPT",
-"limit": 497,
-"median": 577,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|287796794345|0": {
 "end": "2026-12-20T19:00:01+00:00",
 "name": "iPhone 16 Pro 128GB",
@@ -35,7 +7,8 @@
 "median": 577,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|336937218301|0": {
@@ -46,7 +19,8 @@
 "median": 51,
 "ship": 5.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|227660582787|0": {
@@ -57,7 +31,8 @@
 "median": 268,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|336941207434|0": {
@@ -76,6 +51,24 @@
 "limit": 309,
 "median": 389,
 "ship": 6.19,
+"sent": []
+},
+"v1|267871800051|0": {
+"end": "2026-12-20T21:09:45+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/267871800051?_skw=iphone+14+pro+128gb&hash=item3e5e674af3:g:7RwAAeSw6CJrFWn4",
+"limit": 257,
+"median": 337,
+"ship": 6.19,
+"sent": []
+},
+"v1|336941215853|0": {
+"end": "2026-12-20T20:25:36+00:00",
+"name": "iPhone 13 Pro 128GB",
+"url": "https://www.ebay.de/itm/336941215853?_skw=iphone+13+pro+128gb&hash=item4e7342f06d:g:z68AAeSwlQ5rHv1N",
+"limit": 181,
+"median": 261,
+"ship": 7.0,
 "sent": []
 }
 }
