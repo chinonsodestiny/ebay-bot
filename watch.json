@@ -1,17 +1,4 @@
 {
-"v1|227660116504|0": {
-"end": "2026-12-20T11:31:28+00:00",
-"name": "Stone Island Pullover",
-"url": "https://www.ebay.de/itm/227660116504?_skw=stone+island+pullover&hash=item350199b218:g:a50AAeSwUS9q3edd",
-"limit": 29.5,
-"median": 59,
-"ship": 5.0,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|940166166431|0": {
 "end": "2026-12-20T12:24:12+00:00",
 "name": "Barbour Jacke Herren",
@@ -20,7 +7,8 @@
 "median": 82,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|940166194651|0": {
@@ -30,7 +18,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|940166191995|0": {
 "end": "2026-12-20T12:31:13+00:00",
@@ -39,7 +29,10 @@
 "limit": 41.0,
 "median": 82,
 "ship": 6.19,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|407430653971|0": {
 "end": "2026-12-20T12:25:03+00:00",
@@ -49,7 +42,8 @@
 "median": 60,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|147727408005|0": {
@@ -59,6 +53,38 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
+"sent": [
+60,
+30,
+10,
+5
+]
+},
+"v1|366883659615|0": {
+"end": "2026-12-20T14:04:17+00:00",
+"name": "Ralph Lauren Steppjacke Herren",
+"url": "https://www.ebay.de/itm/366883659615?_skw=ralph+lauren+steppjacke+herren&hash=item556bf85f5f:g:u1EAAeSwKBNrIUhU",
+"limit": 35.5,
+"median": 71,
+"ship": 6.19,
+"sent": []
+},
+"v1|206767103133|0": {
+"end": "2026-12-20T14:05:18+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/206767103133?_skw=ralph+lauren+pullover+herren&hash=item3024479c9d:g:h5YAAeSwWuJq3gwx",
+"limit": 14.0,
+"median": 28,
+"ship": 5.19,
+"sent": []
+},
+"v1|366883633255|0": {
+"end": "2026-12-20T13:51:05+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/366883633255?_skw=lacoste+jacke+herren&hash=item556bf7f867:g:X6MAAeSw2Z9rIUTS",
+"limit": 21.0,
+"median": 42,
+"ship": 5.19,
 "sent": []
 }
 }
