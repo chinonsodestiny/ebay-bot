@@ -1,16 +1,4 @@
 {
-"v1|960295341034|0": {
-"end": "2026-12-20T15:53:13+00:00",
-"name": "Levi's Jeansjacke Herren",
-"url": "https://www.ebay.de/itm/960295341034?_skw=levis+jeansjacke+herren&hash=itemdf96100bea:g:UegAAeSwv~xrDZrL",
-"limit": 23.0,
-"median": 46,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|920250896727|0": {
 "end": "2026-12-20T16:32:59+00:00",
 "name": "Ralph Lauren Half Zip Herren",
@@ -19,7 +7,8 @@
 "median": 40,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|327506606876|0": {
@@ -30,7 +19,8 @@
 "median": 51,
 "ship": 6.99,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|920250918603|0": {
@@ -40,7 +30,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|206775676304|0": {
 "end": "2026-12-20T17:36:39+00:00",
@@ -66,6 +58,24 @@
 "url": "https://www.ebay.de/itm/307333500672?_skw=iphone+14+pro+128gb&hash=item478e810f00:g:VJwAAeSwt~prAywv",
 "limit": 257,
 "median": 337,
+"ship": 6.19,
+"sent": []
+},
+"v1|940166781304|0": {
+"end": "2026-12-20T18:15:21+00:00",
+"name": "iPhone 14 128GB",
+"url": "https://www.ebay.de/itm/940166781304?_skw=iphone+14+128gb&hash=itemdae64e9978:g:U1UAAeSwuNdrDAkH",
+"limit": 188,
+"median": 268,
+"ship": 0.0,
+"sent": []
+},
+"v1|900174456534|0": {
+"end": "2026-12-20T18:15:01+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/900174456534?_skw=iphone+16+pro+128gb&hash=itemd1969426d6:g:IR8AAeSw0j9rInPT",
+"limit": 497,
+"median": 577,
 "ship": 6.19,
 "sent": []
 }
