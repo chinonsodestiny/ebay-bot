@@ -8,18 +8,6 @@
 "ship": 2.9,
 "sent": [
 60,
-30
-]
-},
-"v1|267871366267|0": {
-"end": "2026-12-20T09:29:36+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/267871366267?_skw=ralph+lauren+pullover+herren&hash=item3e5e60ac7b:g:OncAAeSwhnZrFSpz",
-"limit": 14.0,
-"median": 28,
-"ship": 5.19,
-"sent": [
-60,
 30,
 10,
 5
@@ -41,6 +29,15 @@
 "limit": 14.0,
 "median": 28,
 "ship": 2.9,
+"sent": []
+},
+"v1|940166166431|0": {
+"end": "2026-12-20T12:24:12+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/940166166431?_skw=barbour+jacke+herren&hash=itemdae645379f:g:waYAAeSwR7lrHo4X",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
 "sent": []
 }
 }
