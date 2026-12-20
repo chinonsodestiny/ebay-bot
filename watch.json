@@ -6,7 +6,9 @@
 "limit": 29.5,
 "median": 59,
 "ship": 5.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|407430548413|0": {
 "end": "2026-12-20T11:18:38+00:00",
@@ -16,7 +18,8 @@
 "median": 28,
 "ship": 2.9,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|940166166431|0": {
@@ -52,6 +55,15 @@
 "url": "https://www.ebay.de/itm/407430653971?_skw=ralph+lauren+weste+herren&hash=item5edcc26813:g:6nAAAeSw~gBq1KwP",
 "limit": 30.0,
 "median": 60,
+"ship": 6.19,
+"sent": []
+},
+"v1|147727408005|0": {
+"end": "2026-12-20T13:00:01+00:00",
+"name": "iPhone 15 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/147727408005?_skw=iphone+15+pro+max+256gb&hash=item22653d5b85:g:ieEAAeSwmDdrHoK6",
+"limit": 434,
+"median": 514,
 "ship": 6.19,
 "sent": []
 }
