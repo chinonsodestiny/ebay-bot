@@ -1,40 +1,4 @@
 {
-"v1|287796794345|0": {
-"end": "2026-12-20T19:00:01+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/287796794345?_skw=iphone+16+pro+128gb&hash=item43020693e9:g:m-0AAeSw6K1rHruy",
-"limit": 497,
-"median": 577,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
-"v1|336937218301|0": {
-"end": "2026-12-20T19:11:07+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/336937218301?_skw=tommy+hilfiger+daunenjacke+herren&hash=item4e7305f0fd:g:AB4AAeSwt4dpdjHP",
-"limit": 25.5,
-"median": 51,
-"ship": 5.0,
-"sent": [
-60,
-30
-]
-},
-"v1|227660582787|0": {
-"end": "2026-12-20T19:10:00+00:00",
-"name": "iPhone 14 128GB",
-"url": "https://www.ebay.de/itm/227660582787?_skw=iphone+14+128gb&hash=item3501a0cf83:g:5FsAAeSwzdlrHuyz",
-"limit": 188,
-"median": 268,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|336941207434|0": {
 "end": "2026-12-20T20:16:12+00:00",
 "name": "iPhone 14 Pro 128GB",
@@ -42,7 +6,9 @@
 "limit": 257,
 "median": 337,
 "ship": 7.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|327506845539|0": {
 "end": "2026-12-20T20:08:49+00:00",
@@ -51,7 +17,9 @@
 "limit": 309,
 "median": 389,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|267871800051|0": {
 "end": "2026-12-20T21:09:45+00:00",
