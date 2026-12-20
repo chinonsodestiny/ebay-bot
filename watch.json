@@ -1,42 +1,4 @@
 {
-"v1|206775676304|0": {
-"end": "2026-12-20T17:36:39+00:00",
-"name": "Arc'teryx Jacke",
-"url": "https://www.ebay.de/itm/206775676304?_skw=arcteryx+jacke&hash=item3024ca6d90:g:g3oAAeSwfTtrJBvx",
-"limit": 59.0,
-"median": 118,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|307327660869|0": {
-"end": "2026-12-20T18:00:02+00:00",
-"name": "iPhone 14 Pro 128GB",
-"url": "https://www.ebay.de/itm/307327660869?_skw=iphone+14+pro+128gb&hash=item478e27f345:g:R6AAAeSwjAFrGlFm",
-"limit": 257,
-"median": 337,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
-"v1|307333500672|0": {
-"end": "2026-12-20T18:00:23+00:00",
-"name": "iPhone 14 Pro 128GB",
-"url": "https://www.ebay.de/itm/307333500672?_skw=iphone+14+pro+128gb&hash=item478e810f00:g:VJwAAeSwt~prAywv",
-"limit": 257,
-"median": 337,
-"ship": 6.19,
-"sent": [
-60,
-30
-]
-},
 "v1|940166781304|0": {
 "end": "2026-12-20T18:15:21+00:00",
 "name": "iPhone 14 128GB",
@@ -45,7 +7,10 @@
 "median": 268,
 "ship": 0.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|900174456534|0": {
@@ -56,7 +21,10 @@
 "median": 577,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|287796794345|0": {
@@ -66,7 +34,9 @@
 "limit": 497,
 "median": 577,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|336937218301|0": {
 "end": "2026-12-20T19:11:07+00:00",
@@ -75,7 +45,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 5.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|227660582787|0": {
 "end": "2026-12-20T19:10:00+00:00",
@@ -83,6 +55,26 @@
 "url": "https://www.ebay.de/itm/227660582787?_skw=iphone+14+128gb&hash=item3501a0cf83:g:5FsAAeSwzdlrHuyz",
 "limit": 188,
 "median": 268,
+"ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|336941207434|0": {
+"end": "2026-12-20T20:16:12+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/336941207434?_skw=iphone+14+pro+128gb&hash=item4e7342cf8a:g:J6oAAeSw0I1rHuxx",
+"limit": 257,
+"median": 337,
+"ship": 7.0,
+"sent": []
+},
+"v1|327506845539|0": {
+"end": "2026-12-20T20:08:49+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/327506845539?_skw=iphone+15+128gb&hash=item4c40eddf63:g:LZoAAeSwSr1rDHa2",
+"limit": 309,
+"median": 389,
 "ship": 6.19,
 "sent": []
 }
