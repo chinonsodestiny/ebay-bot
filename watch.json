@@ -1,32 +1,4 @@
 {
-"v1|366883659615|0": {
-"end": "2026-12-20T14:04:17+00:00",
-"name": "Ralph Lauren Steppjacke Herren",
-"url": "https://www.ebay.de/itm/366883659615?_skw=ralph+lauren+steppjacke+herren&hash=item556bf85f5f:g:u1EAAeSwKBNrIUhU",
-"limit": 35.5,
-"median": 71,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|206767103133|0": {
-"end": "2026-12-20T14:05:18+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/206767103133?_skw=ralph+lauren+pullover+herren&hash=item3024479c9d:g:h5YAAeSwWuJq3gwx",
-"limit": 14.0,
-"median": 28,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|880202953830|0": {
 "end": "2026-12-20T14:54:26+00:00",
 "name": "iPhone 15 128GB",
@@ -35,7 +7,8 @@
 "median": 389,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|267871551717|0": {
@@ -46,21 +19,8 @@
 "median": 514,
 "ship": 5.9,
 "sent": [
-60
-]
-},
-"v1|407435296866|0": {
-"end": "2026-12-20T14:16:30+00:00",
-"name": "iPhone 15 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/407435296866?_skw=iphone+15+pro+max+256gb&hash=item5edd094062:g:y3cAAeSwIPJrIUne",
-"limit": 434,
-"median": 514,
-"ship": 6.19,
-"sent": [
 60,
-30,
-10,
-5
+30
 ]
 },
 "v1|960295341034|0": {
@@ -88,6 +48,15 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.99,
+"sent": []
+},
+"v1|920250918603|0": {
+"end": "2026-12-20T16:47:29+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/920250918603?_skw=ralph+lauren+pullover+herren&hash=itemd6433aa6cb:g:-K8AAeSws~9q1Omf",
+"limit": 14.0,
+"median": 28,
+"ship": 6.19,
 "sent": []
 }
 }
