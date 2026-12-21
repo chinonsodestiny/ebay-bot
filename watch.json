@@ -1,32 +1,4 @@
 {
-"v1|128245674020|0": {
-"end": "2026-12-21T15:35:57+00:00",
-"name": "iPod nano 7. Generation",
-"url": "https://www.ebay.de/itm/128245674020?_skw=ipod+nano+7.+generation&hash=item1ddc09b024:g:NIwAAeSwn1lrG-IU",
-"limit": 42.5,
-"median": 85,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|287798335014|0": {
-"end": "2026-12-21T15:36:07+00:00",
-"name": "iPhone 15 128GB",
-"url": "https://www.ebay.de/itm/287798335014?_skw=iphone+15+128gb&hash=item43021e1626:g:iPYAAeSw0cBrIAol",
-"limit": 309,
-"median": 389,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|860239106281|0": {
 "end": "2026-12-21T15:57:18+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -36,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|366881477317|0": {
@@ -48,7 +22,27 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
+},
+"v1|860233655065|0": {
+"end": "2026-12-21T18:12:04+00:00",
+"name": "Levi's 501 Herren",
+"url": "https://www.ebay.de/itm/860233655065?_skw=levis+501+jeans&hash=itemc849ebe319:g:UPsAAeSwiWRrDbrR",
+"limit": 20.5,
+"median": 41,
+"ship": 0.0,
+"sent": []
+},
+"v1|257894296831|0": {
+"end": "2026-12-21T18:00:01+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/257894296831?_skw=lacoste+pullover+herren&hash=item3c0bb2acff:g:TEAAAeSwbIdrHBL0",
+"limit": 14.5,
+"median": 29,
+"ship": 5.0,
+"sent": []
 }
 }
