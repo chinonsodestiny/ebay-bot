@@ -6,7 +6,9 @@
 "limit": 20.5,
 "median": 41,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|257894296831|0": {
 "end": "2026-12-21T18:00:01+00:00",
@@ -16,7 +18,19 @@
 "median": 29,
 "ship": 5.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
+},
+"v1|138007314292|0": {
+"end": "2026-12-21T20:00:01+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/138007314292?_skw=iphone+16+pro+128gb&hash=item2021e07f74:g:kHgAAeSwHx5rFcrg",
+"limit": 497,
+"median": 577,
+"ship": 6.19,
+"sent": []
 }
 }
