@@ -1,18 +1,4 @@
 {
-"v1|227661427048|0": {
-"end": "2026-12-21T10:58:17+00:00",
-"name": "iPhone 16 128GB",
-"url": "https://www.ebay.de/itm/227661427048?_skw=iphone+16+128gb&hash=item3501adb168:g:zZMAAeSw-YlrH8t4",
-"limit": 419,
-"median": 499,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|227667564920|0": {
 "end": "2026-12-21T11:26:41+00:00",
 "name": "iPhone 16 Pro Max 256GB",
@@ -26,5 +12,14 @@
 10,
 5
 ]
+},
+"v1|900163052904|0": {
+"end": "2026-12-21T13:55:48+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/900163052904?_skw=barbour+jacke+herren&hash=itemd195e62568:g:fV4AAeSwFVlq-u1l",
+"limit": 41.0,
+"median": 82,
+"ship": 6.19,
+"sent": []
 }
 }
