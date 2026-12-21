@@ -8,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|128245674020|0": {
@@ -26,6 +28,24 @@
 "url": "https://www.ebay.de/itm/287798335014?_skw=iphone+15+128gb&hash=item43021e1626:g:iPYAAeSw0cBrIAol",
 "limit": 309,
 "median": 389,
+"ship": 6.19,
+"sent": []
+},
+"v1|860239106281|0": {
+"end": "2026-12-21T15:57:18+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/860239106281?_skw=dr+martens+1460&hash=itemc84a3f10e9:g:ImYAAeSwdE9rAb6n",
+"limit": 35.5,
+"median": 71,
+"ship": 6.19,
+"sent": []
+},
+"v1|366881477317|0": {
+"end": "2026-12-21T15:59:30+00:00",
+"name": "iPhone 14 Pro 128GB",
+"url": "https://www.ebay.de/itm/366881477317?_skw=iphone+14+pro+128gb&hash=item556bd712c5:g:WmYAAeSw9xRrIBHw",
+"limit": 257,
+"median": 337,
 "ship": 6.19,
 "sent": []
 }
