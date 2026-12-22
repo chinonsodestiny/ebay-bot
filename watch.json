@@ -1,17 +1,4 @@
 {
-"v1|920247884015|0": {
-"end": "2026-12-22T17:32:09+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/920247884015?_skw=barbour+jacke+herren&hash=itemd6430c58ef:g:jtgAAeSwjqZqJnZa",
-"limit": 41.0,
-"median": 82,
-"ship": 5.9,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|327513138820|0": {
 "end": "2026-12-22T17:44:52+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -21,7 +8,9 @@
 "ship": 3.0,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|307337039669|0": {
@@ -31,6 +20,8 @@
 "limit": 188,
 "median": 268,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
