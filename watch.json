@@ -1,44 +1,4 @@
 {
-"v1|920258876157|0": {
-"end": "2026-12-22T16:38:44+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/920258876157?_skw=lacoste+jacke+herren&hash=itemd643b412fd:g:eOMAAeSwnyJq14pe",
-"limit": 21.0,
-"median": 42,
-"ship": 5.19,
-"sent": [
-60,
-30
-]
-},
-"v1|900172540488|0": {
-"end": "2026-12-22T16:15:05+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/900172540488?_skw=barbour+jacke+herren&hash=itemd19676ea48:g:y60AAeSwzcJq01bh",
-"limit": 41.0,
-"median": 82,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|168929248638|0": {
-"end": "2026-12-22T16:23:25+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/168929248638?_skw=ralph+lauren+pullover+herren&hash=item2754f7c57e:g:68IAAeSwsRlrEHhm",
-"limit": 14.0,
-"median": 28,
-"ship": 8.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|920247884015|0": {
 "end": "2026-12-22T17:32:09+00:00",
 "name": "Barbour Jacke Herren",
@@ -46,7 +6,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 5.9,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|327513138820|0": {
 "end": "2026-12-22T17:44:52+00:00",
@@ -55,7 +17,9 @@
 "limit": 35.5,
 "median": 71,
 "ship": 3.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|307337039669|0": {
 "end": "2026-12-22T18:40:04+00:00",
