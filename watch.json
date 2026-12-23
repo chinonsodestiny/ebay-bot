@@ -1,18 +1,4 @@
 {
-"v1|227670402964|0": {
-"end": "2026-12-23T15:19:50+00:00",
-"name": "iPhone 16 Pro 128GB",
-"url": "https://www.ebay.de/itm/227670402964?_skw=iphone+16+pro+128gb&hash=item350236a794:g:Q6sAAeSweIhrJ-6N",
-"limit": 497,
-"median": 577,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|227670425460|0": {
 "end": "2026-12-23T15:45:56+00:00",
 "name": "iPhone 16 Pro Max 256GB",
@@ -22,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|377750273613|0": {
@@ -32,7 +20,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|227664964621|0": {
 "end": "2026-12-23T17:11:05+00:00",
@@ -41,6 +31,33 @@
 "limit": 25.5,
 "median": 51,
 "ship": 6.8,
+"sent": []
+},
+"v1|820489658886|0": {
+"end": "2026-12-23T18:02:56+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/820489658886?_skw=lacoste+jacke+herren&hash=itembf08fea206:g:vrIAAeSw5cZrIsXH",
+"limit": 21.0,
+"median": 42,
+"ship": 6.19,
+"sent": []
+},
+"v1|377739050276|0": {
+"end": "2026-12-23T18:23:02+00:00",
+"name": "Tommy Hilfiger Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/377739050276?_skw=tommy+hilfiger+daunenjacke+herren&hash=item57f3007d24:g:rJkAAeSw6zhq~eup",
+"limit": 25.5,
+"median": 51,
+"ship": 6.99,
+"sent": []
+},
+"v1|820489649858|0": {
+"end": "2026-12-23T18:00:41+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/820489649858?_skw=barbour+jacke+herren&hash=itembf08fe7ec2:g:LxgAAeSw5-drIqM8",
+"limit": 41.0,
+"median": 82,
+"ship": 6.99,
 "sent": []
 }
 }
