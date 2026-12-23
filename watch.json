@@ -6,6 +6,17 @@
 "limit": 497,
 "median": 577,
 "ship": 6.19,
+"sent": [
+60
+]
+},
+"v1|206772975333|0": {
+"end": "2026-12-23T10:27:34+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/206772975333?_skw=lacoste+pullover+herren&hash=item3024a136e5:g:HUYAAeSwYPVrImbg",
+"limit": 14.5,
+"median": 29,
+"ship": 3.9,
 "sent": []
 }
 }
