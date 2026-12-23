@@ -8,7 +8,9 @@
 "ship": 3.9,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|237245876685|0": {
@@ -18,7 +20,9 @@
 "limit": 188,
 "median": 268,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|198872460194|0": {
 "end": "2026-12-23T12:13:24+00:00",
@@ -27,6 +31,24 @@
 "limit": 41.0,
 "median": 82,
 "ship": 0.0,
+"sent": []
+},
+"v1|920261907842|0": {
+"end": "2026-12-23T12:46:27+00:00",
+"name": "Lacoste Pullover Herren",
+"url": "https://www.ebay.de/itm/920261907842?_skw=lacoste+pullover+herren&hash=itemd643e25582:g:bUoAAeSw3yVrIofR",
+"limit": 14.5,
+"median": 29,
+"ship": 2.7,
+"sent": []
+},
+"v1|820488634353|0": {
+"end": "2026-12-23T12:38:18+00:00",
+"name": "iPhone 15 Pro Max 256GB",
+"url": "https://www.ebay.de/itm/820488634353?_skw=iphone+15+pro+max+256gb&hash=itembf08eefff1:g:OrgAAeSwReBrIoVU",
+"limit": 434,
+"median": 514,
+"ship": 6.19,
 "sent": []
 }
 }
