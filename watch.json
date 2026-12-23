@@ -1,16 +1,4 @@
 {
-"v1|198872460194|0": {
-"end": "2026-12-23T12:13:24+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/198872460194?_skw=barbour+jacke+herren&hash=item2e4db8eba2:g:TtwAAeSwmq1rGUSe",
-"limit": 41.0,
-"median": 82,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|920261907842|0": {
 "end": "2026-12-23T12:46:27+00:00",
 "name": "Lacoste Pullover Herren",
@@ -19,7 +7,8 @@
 "median": 29,
 "ship": 2.7,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|820488634353|0": {
@@ -30,7 +19,9 @@
 "median": 514,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|206773275381|0": {
