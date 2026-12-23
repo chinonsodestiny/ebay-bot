@@ -8,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|198872460194|0": {
@@ -18,7 +20,9 @@
 "limit": 41.0,
 "median": 82,
 "ship": 0.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|920261907842|0": {
 "end": "2026-12-23T12:46:27+00:00",
@@ -36,6 +40,15 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
+"sent": []
+},
+"v1|206773275381|0": {
+"end": "2026-12-23T13:47:32+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/206773275381?_skw=ralph+lauren+pullover+herren&hash=item3024a5caf5:g:Z6IAAeSwgYprGVvA",
+"limit": 14.0,
+"median": 28,
+"ship": 0.0,
 "sent": []
 }
 }
