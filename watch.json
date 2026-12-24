@@ -1,17 +1,4 @@
 {
-"v1|267875194072|0": {
-"end": "2026-12-24T17:24:13+00:00",
-"name": "iPhone 15 Pro 128GB",
-"url": "https://www.ebay.de/itm/267875194072?_skw=iphone+15+pro+128gb&hash=item3e5e9b14d8:g:8roAAeSwzsVrJBm-",
-"limit": 354,
-"median": 434,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|900182502232|0": {
 "end": "2026-12-24T18:19:42+00:00",
 "name": "Lacoste Jacke Herren",
@@ -19,6 +6,9 @@
 "limit": 21.0,
 "median": 42,
 "ship": 5.95,
-"sent": []
+"sent": [
+60,
+30
+]
 }
 }
