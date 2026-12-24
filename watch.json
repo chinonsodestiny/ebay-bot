@@ -1,16 +1,4 @@
 {
-"v1|377741892656|0": {
-"end": "2026-12-24T15:54:09+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/377741892656?_skw=ralph+lauren+pullover+herren&hash=item57f32bdc30:g:8skAAeSwg5NrJAWM",
-"limit": 14.0,
-"median": 28,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|327513072666|0": {
 "end": "2026-12-24T16:41:47+00:00",
 "name": "iPhone 16 Pro Max 256GB",
@@ -19,7 +7,8 @@
 "median": 683,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|407452864984|0": {
@@ -29,7 +18,12 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|267875194072|0": {
 "end": "2026-12-24T17:24:13+00:00",
@@ -38,6 +32,15 @@
 "limit": 354,
 "median": 434,
 "ship": 0.0,
+"sent": []
+},
+"v1|900182502232|0": {
+"end": "2026-12-24T18:19:42+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/900182502232?_skw=lacoste+jacke+herren&hash=itemd1970eeb58:g:gj8AAOSwZxdl5HsB",
+"limit": 21.0,
+"median": 42,
+"ship": 5.95,
 "sent": []
 }
 }
