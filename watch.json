@@ -1,18 +1,4 @@
 {
-"v1|257903541884|0": {
-"end": "2026-12-25T12:11:02+00:00",
-"name": "iPhone 15 Pro Max 256GB",
-"url": "https://www.ebay.de/itm/257903541884?_skw=iphone+15+pro+max+256gb&hash=item3c0c3fbe7c:g:~MoAAeSwKz5rJSJa",
-"limit": 434,
-"median": 514,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|267875850267|0": {
 "end": "2026-12-25T12:30:08+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -22,7 +8,9 @@
 "ship": 5.79,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|840231462688|0": {
