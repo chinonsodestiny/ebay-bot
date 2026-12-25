@@ -1,1 +1,26 @@
-{}
+{
+"v1|257903211634|0": {
+"end": "2026-12-25T07:27:29+00:00",
+"name": "Levi's Jeansjacke Herren",
+"url": "https://www.ebay.de/itm/257903211634?_skw=levis+jeansjacke+herren&hash=item3c0c3ab472:g:vz0AAeSwz9pp4PW0",
+"limit": 23.0,
+"median": 46,
+"ship": 6.19,
+"sent": [
+60,
+30
+]
+},
+"v1|820511730434|0": {
+"end": "2026-12-25T07:14:04+00:00",
+"name": "iPhone 15 128GB",
+"url": "https://www.ebay.de/itm/820511730434?_skw=iphone+15+128gb&hash=itembf0a4f6b02:g:lOwAAeSwtIlrKiC6",
+"limit": 309,
+"median": 389,
+"ship": 6.19,
+"sent": [
+60,
+30
+]
+}
+}
