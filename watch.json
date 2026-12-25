@@ -1,18 +1,4 @@
 {
-"v1|407442450945|0": {
-"end": "2026-12-25T19:07:51+00:00",
-"name": "Stone Island Pullover",
-"url": "https://www.ebay.de/itm/407442450945?_skw=stone+island+pullover&hash=item5edd766a01:g:cs0AAeSwEBprJYQU",
-"limit": 29.5,
-"median": 59,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|138016719557|0": {
 "end": "2026-12-25T20:25:03+00:00",
 "name": "Adidas Samba OG",
@@ -20,6 +6,8 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
