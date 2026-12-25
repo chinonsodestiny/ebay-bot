@@ -6,7 +6,9 @@
 "limit": 434,
 "median": 514,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|267875850267|0": {
 "end": "2026-12-25T12:30:08+00:00",
@@ -15,6 +17,26 @@
 "limit": 35.5,
 "median": 71,
 "ship": 5.79,
+"sent": [
+60
+]
+},
+"v1|840231462688|0": {
+"end": "2026-12-25T13:54:22+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/840231462688?_skw=adidas+samba+og&hash=itemc3a1b2a720:g:CgAAAeSwHohq7dmu",
+"limit": 30.0,
+"median": 60,
+"ship": 6.19,
+"sent": []
+},
+"v1|820496866148|0": {
+"end": "2026-12-25T13:47:28+00:00",
+"name": "iPhone 16 128GB",
+"url": "https://www.ebay.de/itm/820496866148?_skw=iphone+16+128gb&hash=itembf096c9b64:g:Vo8AAeSw0jhrJTcv",
+"limit": 419,
+"median": 499,
+"ship": 6.19,
 "sent": []
 }
 }
