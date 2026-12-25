@@ -1,18 +1,4 @@
 {
-"v1|267875850267|0": {
-"end": "2026-12-25T12:30:08+00:00",
-"name": "Dr. Martens 1460 Boots",
-"url": "https://www.ebay.de/itm/267875850267?_skw=dr+martens+1460&hash=item3e5ea5181b:g:4EYAAeSwPLtrI9y-",
-"limit": 35.5,
-"median": 71,
-"ship": 5.79,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|840231462688|0": {
 "end": "2026-12-25T13:54:22+00:00",
 "name": "Adidas Samba OG",
@@ -20,7 +6,9 @@
 "limit": 30.0,
 "median": 60,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|820496866148|0": {
 "end": "2026-12-25T13:47:28+00:00",
@@ -29,6 +17,8 @@
 "limit": 419,
 "median": 499,
 "ship": 6.19,
-"sent": []
+"sent": [
+60
+]
 }
 }
