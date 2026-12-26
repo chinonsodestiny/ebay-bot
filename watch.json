@@ -7,7 +7,17 @@
 "median": 60,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|860253083172|0": {
+"end": "2026-12-26T15:57:28+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/860253083172?_skw=dr+martens+1460&hash=itemc84b145624:g:ImYAAeSwdE9rAb6n",
+"limit": 35.5,
+"median": 71,
+"ship": 6.19,
+"sent": []
 }
 }
