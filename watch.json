@@ -1,16 +1,4 @@
 {
-"v1|880223003460|0": {
-"end": "2026-12-27T15:59:35+00:00",
-"name": "Ralph Lauren Steppjacke Herren",
-"url": "https://www.ebay.de/itm/880223003460?_skw=ralph+lauren+steppjacke+herren&hash=itemccf1612344:g:d7AAAeSwlGprJ~ow",
-"limit": 35.5,
-"median": 71,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|880215176267|0": {
 "end": "2026-12-27T16:06:17+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -20,7 +8,9 @@
 "ship": 3.2,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|820493409671|0": {
@@ -32,7 +22,9 @@
 "ship": 3.2,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|820493142227|0": {
@@ -42,7 +34,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 3.2,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|820493142225|0": {
 "end": "2026-12-27T17:08:00+00:00",
@@ -51,6 +45,17 @@
 "limit": 14.0,
 "median": 28,
 "ship": 3.2,
+"sent": [
+60
+]
+},
+"v1|820505767684|0": {
+"end": "2026-12-27T18:15:00+00:00",
+"name": "Hugo Boss Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/820505767684?_skw=hugo+boss+daunenjacke+herren&hash=itembf09f46f04:g:tn8AAeSwlyZrDAMh",
+"limit": 38.0,
+"median": 76,
+"ship": 0.0,
 "sent": []
 }
 }
