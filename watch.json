@@ -1,18 +1,4 @@
 {
-"v1|820505767684|0": {
-"end": "2026-12-27T18:15:00+00:00",
-"name": "Hugo Boss Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/820505767684?_skw=hugo+boss+daunenjacke+herren&hash=itembf09f46f04:g:tn8AAeSwlyZrDAMh",
-"limit": 38.0,
-"median": 76,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|307344616240|0": {
 "end": "2026-12-27T19:00:01+00:00",
 "name": "Lacoste Pullover Herren",
@@ -21,7 +7,10 @@
 "median": 29,
 "ship": 0.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|257907643193|0": {
@@ -32,7 +21,9 @@
 "median": 42,
 "ship": 5.5,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|287808959875|0": {
@@ -43,7 +34,9 @@
 "median": 434,
 "ship": 6.19,
 "sent": [
-60
+60,
+30,
+10
 ]
 },
 "v1|327521476920|0": {
@@ -53,6 +46,15 @@
 "limit": 35.5,
 "median": 71,
 "ship": 3.0,
+"sent": []
+},
+"v1|117576107922|0": {
+"end": "2026-12-27T20:46:10+00:00",
+"name": "iPhone 16 Pro 128GB",
+"url": "https://www.ebay.de/itm/117576107922?_skw=iphone+16+pro+128gb&hash=item1b60150792:g:YKcAAeSwYkdrKD2Y",
+"limit": 497,
+"median": 577,
+"ship": 8.0,
 "sent": []
 }
 }
