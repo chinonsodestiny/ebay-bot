@@ -1,44 +1,4 @@
 {
-"v1|307344616240|0": {
-"end": "2026-12-27T19:00:01+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/307344616240?_skw=lacoste+pullover+herren&hash=item478f2aab30:g:s6EAAeSw~NlrJ7Dh",
-"limit": 14.5,
-"median": 29,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
-"v1|257907643193|0": {
-"end": "2026-12-27T18:58:49+00:00",
-"name": "Lacoste Jacke Herren",
-"url": "https://www.ebay.de/itm/257907643193?_skw=lacoste+jacke+herren&hash=item3c0c7e5339:g:NIMAAeSwYoxrKCQS",
-"limit": 21.0,
-"median": 42,
-"ship": 5.5,
-"sent": [
-60,
-30,
-10
-]
-},
-"v1|287808959875|0": {
-"end": "2026-12-27T19:00:05+00:00",
-"name": "iPhone 15 Pro 128GB",
-"url": "https://www.ebay.de/itm/287808959875?_skw=iphone+15+pro+128gb&hash=item4302c03583:g:aXIAAeSwWEBrD0xC",
-"limit": 354,
-"median": 434,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10
-]
-},
 "v1|327521476920|0": {
 "end": "2026-12-27T19:52:10+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -46,7 +6,10 @@
 "limit": 35.5,
 "median": 71,
 "ship": 3.0,
-"sent": []
+"sent": [
+60,
+30
+]
 },
 "v1|117576107922|0": {
 "end": "2026-12-27T20:46:10+00:00",
