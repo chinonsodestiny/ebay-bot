@@ -1,18 +1,4 @@
 {
-"v1|147736998753|0": {
-"end": "2026-12-27T09:18:00+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/147736998753?_skw=barbour+jacke+herren&hash=item2265cfb361:g:EpAAAeSwAdpqITlK",
-"limit": 41.0,
-"median": 82,
-"ship": 4.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|377749409111|0": {
 "end": "2026-12-27T09:40:17+00:00",
 "name": "Ralph Lauren Steppjacke Herren",
@@ -22,7 +8,9 @@
 "ship": 2.9,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|327517256131|0": {
@@ -33,7 +21,8 @@
 "median": 82,
 "ship": 7.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|227670211467|0": {
@@ -61,6 +50,15 @@
 "limit": 14.0,
 "median": 28,
 "ship": 2.9,
+"sent": []
+},
+"v1|377741188241|0": {
+"end": "2026-12-27T12:09:09+00:00",
+"name": "Levi's 501 Herren",
+"url": "https://www.ebay.de/itm/377741188241?_skw=levis+501+jeans&hash=item57f3211c91:g:iPIAAeSwxjtrI87r",
+"limit": 20.5,
+"median": 41,
+"ship": 5.2,
 "sent": []
 }
 }
