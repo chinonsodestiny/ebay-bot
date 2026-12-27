@@ -1,18 +1,4 @@
 {
-"v1|377741188241|0": {
-"end": "2026-12-27T12:09:09+00:00",
-"name": "Levi's 501 Herren",
-"url": "https://www.ebay.de/itm/377741188241?_skw=levis+501+jeans&hash=item57f3211c91:g:iPIAAeSwxjtrI87r",
-"limit": 20.5,
-"median": 41,
-"ship": 5.2,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|128261447954|0": {
 "end": "2026-12-27T14:16:19+00:00",
 "name": "Dr. Martens 1460 Boots",
@@ -29,6 +15,24 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.19,
+"sent": []
+},
+"v1|377755817285|0": {
+"end": "2026-12-27T14:59:53+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/377755817285?_skw=ralph+lauren+pullover+herren&hash=item57f4005545:g:4RkAAeSwoh9rKo-P",
+"limit": 14.0,
+"median": 28,
+"ship": 3.0,
+"sent": []
+},
+"v1|138020171493|0": {
+"end": "2026-12-27T14:55:22+00:00",
+"name": "iPhone 16 128GB",
+"url": "https://www.ebay.de/itm/138020171493?_skw=iphone+16+128gb&hash=item2022a4aee5:g:cUYAAeSw8q5rJ-sc",
+"limit": 419,
+"median": 499,
+"ship": 6.19,
 "sent": []
 }
 }
