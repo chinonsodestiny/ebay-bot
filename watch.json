@@ -6,7 +6,9 @@
 "limit": 20.5,
 "median": 41,
 "ship": 2.9,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|147736998753|0": {
 "end": "2026-12-27T09:18:00+00:00",
@@ -24,6 +26,15 @@
 "limit": 35.5,
 "median": 71,
 "ship": 2.9,
+"sent": []
+},
+"v1|327517256131|0": {
+"end": "2026-12-27T10:10:37+00:00",
+"name": "Barbour Jacke Herren",
+"url": "https://www.ebay.de/itm/327517256131?_skw=barbour+jacke+herren&hash=item4c418cb9c3:g:EwEAAeSw9dpq0feZ",
+"limit": 41.0,
+"median": 82,
+"ship": 7.0,
 "sent": []
 }
 }
