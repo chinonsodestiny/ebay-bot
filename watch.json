@@ -1,18 +1,4 @@
 {
-"v1|960336724277|0": {
-"end": "2026-12-28T13:59:06+00:00",
-"name": "The North Face Nuptse Jacke",
-"url": "https://www.ebay.de/itm/960336724277?_skw=north+face+nuptse+jacke&hash=itemdf98878135:g:fuUAAeSwx4trKTBn",
-"limit": 50.5,
-"median": 101,
-"ship": 7.69,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|206783134578|0": {
 "end": "2026-12-28T14:32:26+00:00",
 "name": "Lacoste Pullover Herren",
@@ -21,7 +7,10 @@
 "median": 29,
 "ship": 5.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|960326947433|0": {
@@ -31,7 +20,12 @@
 "limit": 29.5,
 "median": 59,
 "ship": 5.19,
-"sent": []
+"sent": [
+60,
+30,
+10,
+5
+]
 },
 "v1|237264507360|0": {
 "end": "2026-12-28T15:05:29+00:00",
@@ -40,6 +34,8 @@
 "limit": 41.0,
 "median": 82,
 "ship": 7.69,
-"sent": []
+"sent": [
+60
+]
 }
 }
