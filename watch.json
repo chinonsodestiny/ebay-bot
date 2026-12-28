@@ -1,18 +1,4 @@
 {
-"v1|206783010074|0": {
-"end": "2026-12-28T13:09:49+00:00",
-"name": "Barbour Jacke Herren",
-"url": "https://www.ebay.de/itm/206783010074?_skw=barbour+jacke+herren&hash=item30253a551a:g:JPoAAeSwO3prKSTT",
-"limit": 41.0,
-"median": 82,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|960336724277|0": {
 "end": "2026-12-28T13:59:06+00:00",
 "name": "The North Face Nuptse Jacke",
@@ -21,7 +7,10 @@
 "median": 101,
 "ship": 7.69,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|206783134578|0": {
@@ -31,7 +20,9 @@
 "limit": 14.5,
 "median": 29,
 "ship": 5.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|960326947433|0": {
 "end": "2026-12-28T15:03:52+00:00",
