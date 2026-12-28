@@ -1,18 +1,4 @@
 {
-"v1|206783134578|0": {
-"end": "2026-12-28T14:32:26+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/206783134578?_skw=lacoste+pullover+herren&hash=item30253c3b72:g:-xwAAeSwYlRrGBTm",
-"limit": 14.5,
-"median": 29,
-"ship": 5.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|960326947433|0": {
 "end": "2026-12-28T15:03:52+00:00",
 "name": "Stone Island Pullover",
@@ -35,7 +21,10 @@
 "median": 82,
 "ship": 7.69,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 }
 }
