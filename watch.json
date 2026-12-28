@@ -1,18 +1,4 @@
 {
-"v1|860253352132|0": {
-"end": "2026-12-28T18:12:17+00:00",
-"name": "Levi's 501 Herren",
-"url": "https://www.ebay.de/itm/860253352132?_skw=levis+501+jeans&hash=itemc84b1870c4:g:UPsAAeSwiWRrDbrR",
-"limit": 20.5,
-"median": 41,
-"ship": 0.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|117573870048|0": {
 "end": "2026-12-28T18:23:06+00:00",
 "name": "Barbour Jacke Herren",
@@ -22,7 +8,9 @@
 "ship": 5.4,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 }
 }
