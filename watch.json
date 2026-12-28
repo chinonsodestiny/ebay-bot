@@ -1,16 +1,4 @@
 {
-"v1|168941232927|0": {
-"end": "2026-12-28T17:59:44+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/168941232927?_skw=lacoste+pullover+herren&hash=item2755aea31f:g:uwUAAeSw88ZrKWjs",
-"limit": 14.5,
-"median": 29,
-"ship": 0.0,
-"sent": [
-60,
-30
-]
-},
 "v1|860253352132|0": {
 "end": "2026-12-28T18:12:17+00:00",
 "name": "Levi's 501 Herren",
@@ -19,7 +7,10 @@
 "median": 41,
 "ship": 0.0,
 "sent": [
-60
+60,
+30,
+10,
+5
 ]
 },
 "v1|117573870048|0": {
@@ -30,7 +21,8 @@
 "median": 82,
 "ship": 5.4,
 "sent": [
-60
+60,
+30
 ]
 }
 }
