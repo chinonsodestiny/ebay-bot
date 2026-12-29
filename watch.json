@@ -1,18 +1,4 @@
 {
-"v1|287812199915|0": {
-"end": "2026-12-29T19:12:41+00:00",
-"name": "iPod nano 3. Generation",
-"url": "https://www.ebay.de/itm/287812199915?_skw=ipod+nano+3.+generation&hash=item4302f1a5eb:g:zIsAAeSwiCFrKrfW",
-"limit": 20.0,
-"median": 40,
-"ship": 6.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|920283507527|0": {
 "end": "2026-12-29T20:04:53+00:00",
 "name": "Lacoste Jacke Herren",
@@ -21,7 +7,8 @@
 "median": 42,
 "ship": 5.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|860256910705|0": {
@@ -32,7 +19,8 @@
 "median": 71,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 }
 }
