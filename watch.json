@@ -1,18 +1,4 @@
 {
-"v1|147736248562|0": {
-"end": "2026-12-29T16:31:33+00:00",
-"name": "Tommy Hilfiger Daunenjacke Herren",
-"url": "https://www.ebay.de/itm/147736248562?_skw=tommy+hilfiger+daunenjacke+herren&hash=item2265c440f2:g:OhIAAeSwMGhrJq8o",
-"limit": 25.5,
-"median": 51,
-"ship": 5.79,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|168942932579|0": {
 "end": "2026-12-29T16:33:38+00:00",
 "name": "Ralph Lauren Strickpullover Herren",
@@ -26,5 +12,14 @@
 10,
 5
 ]
+},
+"v1|287812199915|0": {
+"end": "2026-12-29T19:12:41+00:00",
+"name": "iPod nano 3. Generation",
+"url": "https://www.ebay.de/itm/287812199915?_skw=ipod+nano+3.+generation&hash=item4302f1a5eb:g:zIsAAeSwiCFrKrfW",
+"limit": 20.0,
+"median": 40,
+"ship": 6.19,
+"sent": []
 }
 }
