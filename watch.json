@@ -1,18 +1,4 @@
 {
-"v1|168942932579|0": {
-"end": "2026-12-29T16:33:38+00:00",
-"name": "Ralph Lauren Strickpullover Herren",
-"url": "https://www.ebay.de/itm/168942932579?_skw=ralph+lauren+pullover+herren&hash=item2755c89263:g:68IAAeSwsRlrEHhm",
-"limit": 14.0,
-"median": 28,
-"ship": 8.0,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|287812199915|0": {
 "end": "2026-12-29T19:12:41+00:00",
 "name": "iPod nano 3. Generation",
@@ -20,6 +6,15 @@
 "limit": 20.0,
 "median": 40,
 "ship": 6.19,
+"sent": []
+},
+"v1|920283507527|0": {
+"end": "2026-12-29T20:04:53+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/920283507527?_skw=lacoste+jacke+herren&hash=itemd6452beb47:g:eOMAAeSwnyJq14pe",
+"limit": 21.0,
+"median": 42,
+"ship": 5.19,
 "sent": []
 }
 }
