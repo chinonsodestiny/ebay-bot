@@ -1,18 +1,4 @@
 {
-"v1|920285776517|0": {
-"end": "2026-12-30T12:46:37+00:00",
-"name": "Lacoste Pullover Herren",
-"url": "https://www.ebay.de/itm/920285776517?_skw=lacoste+pullover+herren&hash=itemd6454e8a85:g:bUoAAeSw3yVrIofR",
-"limit": 14.5,
-"median": 29,
-"ship": 2.7,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|138026472714|0": {
 "end": "2026-12-30T15:27:00+00:00",
 "name": "iPhone 14 Pro Max 128GB",
@@ -20,6 +6,15 @@
 "limit": 290,
 "median": 370,
 "ship": 6.19,
+"sent": []
+},
+"v1|820517050546|0": {
+"end": "2026-12-30T16:12:34+00:00",
+"name": "Dr. Martens 1460 Boots",
+"url": "https://www.ebay.de/itm/820517050546?_skw=dr+martens+1460&hash=itembf0aa098b2:g:tzMAAeSwdCdrK~Iw",
+"limit": 35.5,
+"median": 71,
+"ship": 0.0,
 "sent": []
 }
 }
