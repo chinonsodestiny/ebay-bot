@@ -8,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|880237847342|0": {
@@ -18,7 +20,9 @@
 "limit": 20.5,
 "median": 41,
 "ship": 5.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|860262598849|0": {
 "end": "2026-12-31T17:48:50+00:00",
@@ -36,6 +40,15 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.19,
+"sent": []
+},
+"v1|336953927374|0": {
+"end": "2026-12-31T18:13:38+00:00",
+"name": "Tommy Hilfiger Daunenjacke Herren",
+"url": "https://www.ebay.de/itm/336953927374?_skw=tommy+hilfiger+daunenjacke+herren&hash=item4e7404e6ce:g:AB4AAeSwt4dpdjHP",
+"limit": 25.5,
+"median": 51,
+"ship": 5.0,
 "sent": []
 }
 }
