@@ -7,7 +7,8 @@
 "median": 71,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|880237847342|0": {
@@ -16,6 +17,24 @@
 "url": "https://www.ebay.de/itm/880237847342?_skw=ralph+lauren+hemd+herren&hash=itemccf243a32e:g:oMMAAeSwpv1rAclN",
 "limit": 20.5,
 "median": 41,
+"ship": 5.19,
+"sent": []
+},
+"v1|860262598849|0": {
+"end": "2026-12-31T17:48:50+00:00",
+"name": "Stone Island Pullover",
+"url": "https://www.ebay.de/itm/860262598849?_skw=stone+island+pullover&hash=itemc84ba588c1:g:gTcAAeSw7q9rI9QO",
+"limit": 29.5,
+"median": 59,
+"ship": 0.0,
+"sent": []
+},
+"v1|407462249453|0": {
+"end": "2026-12-31T18:06:10+00:00",
+"name": "Ralph Lauren Strickpullover Herren",
+"url": "https://www.ebay.de/itm/407462249453?_skw=ralph+lauren+pullover+herren&hash=item5edea483ed:g:qbEAAeSwszlrMqR0",
+"limit": 14.0,
+"median": 28,
 "ship": 5.19,
 "sent": []
 }
