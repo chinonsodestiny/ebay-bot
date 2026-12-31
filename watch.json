@@ -1,18 +1,4 @@
 {
-"v1|880237847342|0": {
-"end": "2026-12-31T16:48:45+00:00",
-"name": "Ralph Lauren Hemd Herren",
-"url": "https://www.ebay.de/itm/880237847342?_skw=ralph+lauren+hemd+herren&hash=itemccf243a32e:g:oMMAAeSwpv1rAclN",
-"limit": 20.5,
-"median": 41,
-"ship": 5.19,
-"sent": [
-60,
-30,
-10,
-5
-]
-},
 "v1|860262598849|0": {
 "end": "2026-12-31T17:48:50+00:00",
 "name": "Stone Island Pullover",
@@ -21,7 +7,8 @@
 "median": 59,
 "ship": 0.0,
 "sent": [
-60
+60,
+30
 ]
 },
 "v1|407462249453|0": {
@@ -31,7 +18,9 @@
 "limit": 14.0,
 "median": 28,
 "ship": 5.19,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|336953927374|0": {
 "end": "2026-12-31T18:13:38+00:00",
@@ -40,7 +29,9 @@
 "limit": 25.5,
 "median": 51,
 "ship": 5.0,
-"sent": []
+"sent": [
+60
+]
 },
 "v1|138036934782|0": {
 "end": "2026-12-31T19:10:48+00:00",
