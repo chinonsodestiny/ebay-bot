@@ -8,7 +8,9 @@
 "ship": 6.19,
 "sent": [
 60,
-30
+30,
+10,
+5
 ]
 },
 "v1|198891322700|0": {
@@ -17,6 +19,24 @@
 "url": "https://www.ebay.de/itm/198891322700?_skw=iphone+14+128gb&hash=item2e4ed8bd4c:g:DfEAAeSw~mprLmbH",
 "limit": 188,
 "median": 268,
+"ship": 0.0,
+"sent": []
+},
+"v1|168942468502|0": {
+"end": "2027-01-01T13:08:01+00:00",
+"name": "Lacoste Jacke Herren",
+"url": "https://www.ebay.de/itm/168942468502?_skw=lacoste+jacke+herren&hash=item2755c17d96:g:5a8AAeSwGEVq-dcC",
+"limit": 21.0,
+"median": 42,
+"ship": 3.1,
+"sent": []
+},
+"v1|257916170856|0": {
+"end": "2027-01-01T13:22:46+00:00",
+"name": "Ralph Lauren Polo Bear Pullover",
+"url": "https://www.ebay.de/itm/257916170856?_skw=ralph+lauren+polo+bear+pullover&hash=item3c0d007268:g:OSYAAeSwY35rLm3c",
+"limit": 81.0,
+"median": 162,
 "ship": 0.0,
 "sent": []
 }
