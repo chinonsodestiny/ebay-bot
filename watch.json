@@ -7,5 +7,23 @@
 "median": 60,
 "ship": 0.0,
 "sent": []
+},
+"v1|407456675599|0": {
+"end": "2027-01-01T19:07:59+00:00",
+"name": "Stone Island Pullover",
+"url": "https://www.ebay.de/itm/407456675599?_skw=stone+island+pullover&hash=item5ede4f770f:g:cs0AAeSwEBprJYQU",
+"limit": 29.5,
+"median": 59,
+"ship": 6.19,
+"sent": []
+},
+"v1|257923504368|0": {
+"end": "2027-01-01T19:12:37+00:00",
+"name": "iPhone 14 128GB",
+"url": "https://www.ebay.de/itm/257923504368?_skw=iphone+14+128gb&hash=item3c0d7058f0:g:IzsAAeSwCPNrNASx",
+"limit": 188,
+"median": 268,
+"ship": 6.19,
+"sent": []
 }
 }
