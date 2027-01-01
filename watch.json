@@ -7,7 +7,17 @@
 "median": 268,
 "ship": 6.19,
 "sent": [
-60
+60,
+30
 ]
+},
+"v1|198891322700|0": {
+"end": "2027-01-01T12:59:11+00:00",
+"name": "iPhone 14 128GB",
+"url": "https://www.ebay.de/itm/198891322700?_skw=iphone+14+128gb&hash=item2e4ed8bd4c:g:DfEAAeSw~mprLmbH",
+"limit": 188,
+"median": 268,
+"ship": 0.0,
+"sent": []
 }
 }
