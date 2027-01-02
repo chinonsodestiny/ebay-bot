@@ -1,16 +1,11 @@
 {
-"v1|900204015802|0": {
-"end": "2027-01-02T11:18:20+00:00",
-"name": "Canon IXUS 185",
-"url": "https://www.ebay.de/itm/900204015802?_skw=canon+ixus+185&hash=itemd1985730ba:g:6k8AAeSwccVrMkRC",
-"limit": 65.0,
-"median": 130,
-"ship": 5.99,
-"sent": [
-60,
-30,
-10,
-5
-]
+"v1|900199237338|0": {
+"end": "2027-01-02T14:22:44+00:00",
+"name": "Adidas Samba OG",
+"url": "https://www.ebay.de/itm/900199237338?_skw=adidas+samba+og&hash=itemd1980e46da:g:ml4AAeSw4gJq7y5s",
+"limit": 30.0,
+"median": 60,
+"ship": 0.0,
+"sent": []
 }
 }
